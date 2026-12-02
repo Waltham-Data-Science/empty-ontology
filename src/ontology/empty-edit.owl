@@ -484,6 +484,14 @@ Declaration(Class(obo:EMPTY_0000453))
 Declaration(Class(obo:EMPTY_0000454))
 Declaration(Class(obo:EMPTY_0000455))
 Declaration(Class(obo:EMPTY_0000456))
+Declaration(Class(obo:EMPTY_0000457))
+Declaration(Class(obo:EMPTY_0000458))
+Declaration(Class(obo:EMPTY_0000459))
+Declaration(Class(obo:EMPTY_0000460))
+Declaration(Class(obo:EMPTY_0000461))
+Declaration(Class(obo:EMPTY_0000462))
+Declaration(Class(obo:EMPTY_0000463))
+Declaration(Class(obo:EMPTY_0000464))
 Declaration(Class(obo:MCO_0000030))
 Declaration(Class(obo:MCO_0000059))
 Declaration(Class(obo:NCBITaxon_637912))
@@ -4049,5 +4057,53 @@ AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000456 "NDI-compress encode metho
 AnnotationAssertion(rdfs:comment obo:EMPTY_0000456 "Names the compressor of an ingested metadata archive. Written by NDI-matlab src/ndi/+ndi/+daq/metadatareader.m ingest_epochfiles (compress_metadata). Code: Waltham-Data-Science/NDI-compress 650b308 +ndi/+compress/compress_metadata.m (encode_method 2, payload char, jsonencodenan). No ontology term found (OLS4, 2026-11-19; class search, queries NDI compression, data compression, compression method, linear predictive coding, linear prediction compression, bit packing, run-length encoding, delta encoding, JSON): NCIT Data Compression (C64347) is the general class, and its children (Lossy Compression, Deflate Algorithm, zlib Compression, Compress Algorithm, bzip2 Algorithm) are other schemes; MS-Numpress linear prediction compression (MS:1002312) is a different, fixed-point scheme for mass spectrometry; EDAM JSON (format_3464) is a format, not a compression scheme; no term in the NDI term registry has the meaning. The file it writes is EMPTY:0000367 NDI binary format. Under NCIT Data Compression (C64347). Source: did-schema did_v2_go_forward_class_audit.md [compression settings without bit size] (Jess Haley, 2026-11-19: 'yes, drop bits per sample'; one EMPTY term per NDI-compress scheme, under NCIT Data Compression), amending [ingested compression settings] (Jess Haley, 2026-11-01).")
 AnnotationAssertion(rdfs:label obo:EMPTY_0000456 "NDI metadata compression"@en)
 SubClassOf(obo:EMPTY_0000456 obo:NCIT_C64347)
+
+# Class: obo:EMPTY_0000457 (detection refractory period)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000457 "A setting of an event detector: the shortest interval after a detected event within which no further event is accepted.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000457 "The detector setting, not a property of a cell. Written by NDI-matlab ndi.app.spikeextractor (+app/spikeextractor.m) into spike_extraction_parameters.refractory_time, and by VH-Lab/vhlab-publishedstudies roy_et_al_2020/intracell_strf_binnedspikeratevm.m into vmspikefilteringparameters.refract. No ontology term found (OLS4, 2026-12-02; class search on label and synonym; queries detection refractory period, refractory period, dead time, lockout period: 0 hits for detection refractory period and lockout period; the refractory-period hits, e.g. MeSH Refractory Period, Electrophysiological (D012032) and SNOMED Nerve refractory period (251570008), describe the cell, not a detector setting; dead time hits are unrelated). Source: did-schema did_v2_go_forward_class_audit.md [spike extractor settings terms] (Jess Haley, 2026-12-01: '1. Ok', '3. Ok', '6. Ok', '4. Ok'; new EMPTY terms registered staged until minted). Item F1. No parent: none was decided (written like EMPTY:0000446).")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000457 "detection refractory period"@en)
+
+# Class: obo:EMPTY_0000458 (processing segment duration)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000458 "A setting of a method that processes a long signal in pieces: the duration of the piece of the signal it reads and processes at one time.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000458 "Written by NDI-matlab ndi.app.spikeextractor (+app/spikeextractor.m) into spike_extraction_parameters.read_time. No ontology term found (OLS4, 2026-12-02; class search on label and synonym; queries processing segment duration, segment duration, chunk size: 0 hits for processing segment duration and chunk size; the segment duration hits are ECG intervals, e.g. NCIT ST Segment Duration Aggregate (C117803)). Source: did-schema did_v2_go_forward_class_audit.md [spike extractor settings terms] (Jess Haley, 2026-12-01: '1. Ok', '3. Ok', '6. Ok', '4. Ok'; new EMPTY terms registered staged until minted). Item F3. No parent: none was decided (written like EMPTY:0000446).")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000458 "processing segment duration"@en)
+
+# Class: obo:EMPTY_0000459 (standard-deviation threshold)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000459 "A detection threshold given as a multiple of the standard deviation of the signal it is applied to (dimensionless).")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000459 "Written by NDI-matlab ndi.app.spikeextractor (+app/spikeextractor.m) into spike_extraction_parameters.threshold_parameter when threshold_method is standard_deviation; when threshold_method is absolute the value is NCIT:C48228 Threshold. No ontology term found (OLS4, 2026-12-02; class search on label and synonym; queries standard deviation threshold, sigma threshold, detection threshold, threshold, standard deviation: 0 hits for standard deviation threshold and sigma threshold; NCIT Threshold (C48228) and PATO threshold (0000152) are general, and detection threshold hits are other domains, e.g. CHEMINF odor detection threshold descriptor (000441)). Source: did-schema did_v2_go_forward_class_audit.md [spike extractor settings terms] (Jess Haley, 2026-12-01: '1. Ok', '3. Ok', '6. Ok', '4. Ok'; new EMPTY terms registered staged until minted). Item F6. No parent: none was decided (written like EMPTY:0000446).")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000459 "standard-deviation threshold"@en)
+
+# Class: obo:EMPTY_0000460 (threshold crossing direction)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000460 "A setting of an event detector: the direction in which a signal must cross the detection threshold for an event to be detected, -1 for a crossing from above to below and 1 for a crossing from below to above.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000460 "Written by NDI-matlab ndi.app.spikeextractor (+app/spikeextractor.m) into spike_extraction_parameters.threshold_sign. No ontology term found (OLS4, 2026-12-02; class search on label and synonym; queries threshold crossing direction, threshold crossing, threshold polarity: 0 hits for threshold crossing direction and threshold polarity; threshold crossing hits are unrelated, e.g. NCIT Threshold Cycle (C161328)). Source: did-schema did_v2_go_forward_class_audit.md [spike extractor settings terms] (Jess Haley, 2026-12-01: '1. Ok', '3. Ok', '6. Ok', '4. Ok'; new EMPTY terms registered staged until minted). Item F6. No parent: none was decided (written like EMPTY:0000446).")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000460 "threshold crossing direction"@en)
+
+# Class: obo:EMPTY_0000461 (peak search window duration)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000461 "A setting of an event detector: the duration, starting at a threshold crossing, within which it searches for the extremum of the event to align the event on.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000461 "Written by NDI-matlab ndi.app.spikeextractor (+app/spikeextractor.m) into spike_extraction_parameters.center_range_time (one number, seconds). No ontology term found (OLS4, 2026-12-02; class search on label and synonym; queries peak search window, search window, peak alignment: 0 hits for peak search window and search window; peak alignment (NMR:1000073) is a spectral processing step, not a window setting). Source: did-schema did_v2_go_forward_class_audit.md [fixture terms F2 and F13-F16] (Jess Haley, 2026-12-01: '2. Ok', '14. A', '15. A'; new EMPTY terms registered staged until minted). Item F2. No parent: none was decided (written like EMPTY:0000446).")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000461 "peak search window duration"@en)
+
+# Class: obo:EMPTY_0000462 (Priebe speed tuning function)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000462 "A model of a neuron's response to a moving grating as a function of the grating's spatial and temporal frequency (Priebe, Lisberger and Movshon 2006): a peak response times a Gaussian in log spatial frequency and a skewed Gaussian in log temporal frequency, whose preferred temporal frequency changes with spatial frequency through a speed tuning exponent, 0 when spatial and temporal frequency tuning are independent and 1 when the response is tuned for speed.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000462 "The model term of a migrated v1 speedtuning_calc fit, fit_no_speed and fit_fullspeed (NDIcalc-vis-matlab 8d95413 ndi.calc.vis.speed_tuning; the equation is +vis/+speed/tuningfunc.m); the three fits are one equation and differ only in how the speed tuning exponent is held, which the statement records as method parameters (did-schema [Priebe fits are one function], Jess Haley, 2026-10-27). No ontology term found (OLS4, 2026-12-02; class search on label and synonym; queries Priebe, speed tuning, speed tuning function, spatiotemporal frequency tuning: 0 hits). Source: did-schema did_v2_go_forward_class_audit.md [fixture terms F2 and F13-F16] (Jess Haley, 2026-12-01: '2. Ok', '14. A', '15. A'; new EMPTY terms registered staged until minted). Item F14; definition checked against the writer. No parent: none was decided (written like EMPTY:0000446).")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000462 "Priebe speed tuning function"@en)
+
+# Class: obo:EMPTY_0000463 (minimum speed tuning exponent)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000463 "A setting of a fit of the Priebe speed tuning function: the lowest value the fit may give its speed tuning exponent.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000463 "Written by NDIcalc-vis-matlab 8d95413 ndi.calc.vis.speed_tuning into speedtuning_calc.input_parameters.min_xi; a setting of a fit of EMPTY:0000462 Priebe speed tuning function. No ontology term found (OLS4, 2026-12-02; class search on label and synonym; queries speed tuning exponent, tuning exponent, minimum exponent, exponent: 0 hits for the first three; NCIT Exponent (C48923) is the general mathematical term). Source: did-schema did_v2_go_forward_class_audit.md [fixture terms F2 and F13-F16] (Jess Haley, 2026-12-01: '2. Ok', '14. A', '15. A'; new EMPTY terms registered staged until minted). Item F15. No parent: none was decided (written like EMPTY:0000446).")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000463 "minimum speed tuning exponent"@en)
+
+# Class: obo:EMPTY_0000464 (maximum speed tuning exponent)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000464 "A setting of a fit of the Priebe speed tuning function: the highest value the fit may give its speed tuning exponent.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000464 "Written by NDIcalc-vis-matlab 8d95413 ndi.calc.vis.speed_tuning into speedtuning_calc.input_parameters.max_xi; a setting of a fit of EMPTY:0000462 Priebe speed tuning function. No ontology term found (OLS4, 2026-12-02; class search on label and synonym; queries speed tuning exponent, tuning exponent, maximum exponent, exponent: 0 hits for the first three; NCIT Exponent (C48923) is the general mathematical term). Source: did-schema did_v2_go_forward_class_audit.md [fixture terms F2 and F13-F16] (Jess Haley, 2026-12-01: '2. Ok', '14. A', '15. A'; new EMPTY terms registered staged until minted). Item F15. No parent: none was decided (written like EMPTY:0000446).")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000464 "maximum speed tuning exponent"@en)
 
 )
