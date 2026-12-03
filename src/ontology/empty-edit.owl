@@ -531,6 +531,7 @@ Declaration(Class(obo:NCIT_C64347))
 Declaration(Class(obo:NCIT_C69244))
 Declaration(Class(obo:NCIT_C70815))
 Declaration(Class(obo:NCIT_C70830))
+Declaration(Class(obo:NCIT_C70831))
 Declaration(Class(obo:NCIT_C85776))
 Declaration(Class(obo:NCIT_C85845))
 Declaration(Class(obo:NCIT_C88206))
@@ -1944,12 +1945,13 @@ AnnotationAssertion(rdfs:comment obo:EMPTY_0000161 "From the empty-ontology git 
 AnnotationAssertion(rdfs:label obo:EMPTY_0000161 "bacterial measurement"@en)
 SubClassOf(obo:EMPTY_0000161 obo:EMPTY_0000001)
 
-# Class: obo:EMPTY_0000162 (amplitude)
+# Class: obo:EMPTY_0000162 (obsolete amplitude)
 
 AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000162 "The amplitude of a periodic variable is a measure of its change in a single period (such as time or spatial period). The amplitude of a non-periodic signal is its magnitude compared with a reference value.")
-AnnotationAssertion(rdfs:comment obo:EMPTY_0000162 "From the empty-ontology git history: added in empty-ontology bb853f5 (2025-07-29): Update empty-edit.owl (PR #13: Haley terms with uberon, NCIT, NCBITaxon terms imported), as EMPTY_00000259.")
-AnnotationAssertion(rdfs:label obo:EMPTY_0000162 "amplitude"@en)
-SubClassOf(obo:EMPTY_0000162 obo:EMPTY_0000001)
+AnnotationAssertion(oboInOwl:consider obo:EMPTY_0000162 "NCIT:C70831")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000162 "Obsolete: replaced by Amplitude (NCIT:C70831); a duplicate of the NCIT term that no v2 document writes, and a count of the v1 corpora (2026-12-03) found no v1 document holding it or its old id EMPTY_00000259 (Jess Haley, 2026-12-03, did-schema did_v2_go_forward_class_audit.md [EMPTY amplitude made obsolete]). Use Amplitude (NCIT:C70831). Before: From the empty-ontology git history: added in empty-ontology bb853f5 (2025-07-29): Update empty-edit.owl (PR #13: Haley terms with uberon, NCIT, NCBITaxon terms imported), as EMPTY_00000259.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000162 "obsolete amplitude"@en)
+AnnotationAssertion(owl:deprecated obo:EMPTY_0000162 "true"^^xsd:boolean)
 
 # Class: obo:EMPTY_0000163 (obsolete contextual fear conditioning measurement)
 
@@ -3825,9 +3827,9 @@ SubClassOf(obo:EMPTY_0000421 obo:EMPTY_0000084)
 # Class: obo:EMPTY_0000422 (amplitude at analysis window onset)
 
 AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000422 "The amplitude of a recorded response signal at the start of the time window over which the response is analysed.")
-AnnotationAssertion(rdfs:comment obo:EMPTY_0000422 "General term for the more specific term EMPTY:0000062, now obsolete with consider this term (Jess Haley, 2026-10-30, did-schema did_v2_go_forward_class_audit.md [assay labels batch 5]; one new general term per label instead of a relabel, Jess Haley, 2026-11-01). No ontology term found (OLS4, 2026-11-01; queries amplitude at analysis window onset, window onset amplitude, onset amplitude, baseline amplitude: no matching term). Wikidata, 2026-11-01: query amplitude at analysis window onset: no item. Definition drafted 2026-11-01 from the replaced term's definition, with the assay and units removed (conventions rule 3). Replaced label: 'acoustic startle response: startle window onset amplitude'.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000422 "General term for the more specific term EMPTY:0000062, now obsolete with consider this term (Jess Haley, 2026-10-30, did-schema did_v2_go_forward_class_audit.md [assay labels batch 5]; one new general term per label instead of a relabel, Jess Haley, 2026-11-01). No ontology term found (OLS4, 2026-11-01; queries amplitude at analysis window onset, window onset amplitude, onset amplitude, baseline amplitude: no matching term). Wikidata, 2026-11-01: query amplitude at analysis window onset: no item. Definition drafted 2026-11-01 from the replaced term's definition, with the assay and units removed (conventions rule 3). Replaced label: 'acoustic startle response: startle window onset amplitude'. Parent moved from EMPTY:0000162 amplitude, now obsolete, to Amplitude (NCIT:C70831) (Jess Haley, 2026-12-03, did-schema did_v2_go_forward_class_audit.md [EMPTY amplitude made obsolete]).")
 AnnotationAssertion(rdfs:label obo:EMPTY_0000422 "amplitude at analysis window onset"@en)
-SubClassOf(obo:EMPTY_0000422 obo:EMPTY_0000162)
+SubClassOf(obo:EMPTY_0000422 obo:NCIT_C70831)
 
 # Class: obo:EMPTY_0000423 (encounter identifier)
 
