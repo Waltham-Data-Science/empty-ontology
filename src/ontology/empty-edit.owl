@@ -518,6 +518,64 @@ Declaration(Class(obo:EMPTY_0000487))
 Declaration(Class(obo:EMPTY_0000488))
 Declaration(Class(obo:EMPTY_0000489))
 Declaration(Class(obo:EMPTY_0000490))
+Declaration(Class(obo:EMPTY_0000491))
+Declaration(Class(obo:EMPTY_0000492))
+Declaration(Class(obo:EMPTY_0000493))
+Declaration(Class(obo:EMPTY_0000494))
+Declaration(Class(obo:EMPTY_0000495))
+Declaration(Class(obo:EMPTY_0000496))
+Declaration(Class(obo:EMPTY_0000497))
+Declaration(Class(obo:EMPTY_0000498))
+Declaration(Class(obo:EMPTY_0000499))
+Declaration(Class(obo:EMPTY_0000500))
+Declaration(Class(obo:EMPTY_0000501))
+Declaration(Class(obo:EMPTY_0000502))
+Declaration(Class(obo:EMPTY_0000503))
+Declaration(Class(obo:EMPTY_0000504))
+Declaration(Class(obo:EMPTY_0000505))
+Declaration(Class(obo:EMPTY_0000506))
+Declaration(Class(obo:EMPTY_0000507))
+Declaration(Class(obo:EMPTY_0000508))
+Declaration(Class(obo:EMPTY_0000509))
+Declaration(Class(obo:EMPTY_0000510))
+Declaration(Class(obo:EMPTY_0000511))
+Declaration(Class(obo:EMPTY_0000512))
+Declaration(Class(obo:EMPTY_0000513))
+Declaration(Class(obo:EMPTY_0000514))
+Declaration(Class(obo:EMPTY_0000515))
+Declaration(Class(obo:EMPTY_0000516))
+Declaration(Class(obo:EMPTY_0000517))
+Declaration(Class(obo:EMPTY_0000518))
+Declaration(Class(obo:EMPTY_0000519))
+Declaration(Class(obo:EMPTY_0000520))
+Declaration(Class(obo:EMPTY_0000521))
+Declaration(Class(obo:EMPTY_0000522))
+Declaration(Class(obo:EMPTY_0000523))
+Declaration(Class(obo:EMPTY_0000524))
+Declaration(Class(obo:EMPTY_0000525))
+Declaration(Class(obo:EMPTY_0000526))
+Declaration(Class(obo:EMPTY_0000527))
+Declaration(Class(obo:EMPTY_0000528))
+Declaration(Class(obo:EMPTY_0000529))
+Declaration(Class(obo:EMPTY_0000530))
+Declaration(Class(obo:EMPTY_0000531))
+Declaration(Class(obo:EMPTY_0000532))
+Declaration(Class(obo:EMPTY_0000533))
+Declaration(Class(obo:EMPTY_0000534))
+Declaration(Class(obo:EMPTY_0000535))
+Declaration(Class(obo:EMPTY_0000536))
+Declaration(Class(obo:EMPTY_0000537))
+Declaration(Class(obo:EMPTY_0000538))
+Declaration(Class(obo:EMPTY_0000539))
+Declaration(Class(obo:EMPTY_0000540))
+Declaration(Class(obo:EMPTY_0000541))
+Declaration(Class(obo:EMPTY_0000542))
+Declaration(Class(obo:EMPTY_0000543))
+Declaration(Class(obo:EMPTY_0000544))
+Declaration(Class(obo:EMPTY_0000545))
+Declaration(Class(obo:EMPTY_0000546))
+Declaration(Class(obo:EMPTY_0000547))
+Declaration(Class(obo:EMPTY_0000548))
 Declaration(Class(obo:MCO_0000030))
 Declaration(Class(obo:MCO_0000059))
 Declaration(Class(obo:NCBITaxon_637912))
@@ -532,13 +590,18 @@ Declaration(Class(obo:NCIT_C201530))
 Declaration(Class(obo:NCIT_C207913))
 Declaration(Class(obo:NCIT_C25164))
 Declaration(Class(obo:NCIT_C25167))
+Declaration(Class(obo:NCIT_C25257))
 Declaration(Class(obo:NCIT_C25285))
+Declaration(Class(obo:NCIT_C25330))
 Declaration(Class(obo:NCIT_C25335))
 Declaration(Class(obo:NCIT_C25364))
 Declaration(Class(obo:NCIT_C25365))
 Declaration(Class(obo:NCIT_C25616))
+Declaration(Class(obo:NCIT_C25677))
+Declaration(Class(obo:NCIT_C25681))
 Declaration(Class(obo:NCIT_C25709))
 Declaration(Class(obo:NCIT_C32221))
+Declaration(Class(obo:NCIT_C37927))
 Declaration(Class(obo:NCIT_C42677))
 Declaration(Class(obo:NCIT_C42699))
 Declaration(Class(obo:NCIT_C43578))
@@ -574,7 +637,11 @@ Declaration(Class(obo:OBI_0001404))
 Declaration(Class(obo:OBI_0200106))
 Declaration(Class(obo:OBI_0302893))
 Declaration(Class(obo:PATO_0000040))
+Declaration(Class(obo:PATO_0000140))
 Declaration(Class(obo:PATO_0001470))
+Declaration(Class(obo:PATO_0002326))
+Declaration(Class(obo:PATO_0002390))
+Declaration(Class(obo:PATO_0002436))
 Declaration(Class(obo:STATO_0000633))
 Declaration(Class(obo:UBERON_0000033))
 Declaration(Class(obo:UBERON_0000061))
@@ -4315,5 +4382,411 @@ AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000490 "A parameter of a fitted m
 AnnotationAssertion(rdfs:comment obo:EMPTY_0000490 "The coefficient a of the Haley import's joint border amplitude fit, f = a*OD600 + b*t (NDI-matlab +ndi/+setup/+conv/+haley/densityDocuments.m), with OD600 the target seeding OD600 (EMPTY:0000105) and t the bacteria growth duration after seeding (EMPTY:0000119): a*OD600 is the border fluorescence intensity at seeding. To be written by the NDI-matlab Haley import as a fit coefficient's term, with the writer's symbol (did-schema #474). Not STATO:0000565 regression coefficient, which is generic and would fit every linear coefficient ([fit terms name their meaning]); not EMPTY:0000469 response scale, since a multiplies OD600, not the whole function's shape; not NCIT:C69285 Calibration Factor or NCIT:C70774 Unit Conversion Factor, which convert a measured value or a unit of one quantity. No ontology term found (OLS4, 2026-12-05; queries proportionality constant, fluorescence per OD600: 0 hits, specific fluorescence, calibration factor, conversion factor, response per unit dose: none with this meaning; Wikidata, 2026-12-05; queries proportionality constant: Q10858537 scale and Q125930297 coefficient of proportionality, mathematics only); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [Haley border amplitude fit terms] (Jess Haley, 2026-12-07: \"Yes\", confirming 'A, A, A, A'); label and definition as decided. Under parameter (EMPTY:0000080), with the other fit and analysis parameters.")
 AnnotationAssertion(rdfs:label obo:EMPTY_0000490 "initial value per unit target seeding OD600"@en)
 SubClassOf(obo:EMPTY_0000490 obo:EMPTY_0000080)
+
+# Class: obo:EMPTY_0000491 (stimulus rectangle)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000491 "A rectangular region of a display, given by the positions of two opposite corners, in which a visual stimulus is drawn.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000491 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields stochasticgridstim,blinkingstim,glidergridstim:rect; shapemoviestim:rect; grating,periodicstim_bars,periodicstim_other,hartley_generator:rect; polygonstim:rect; imageseq:rect; flashimageseqstim:rect; imagebufferstim:rect; quicktimestim:rect. No ontology term found (OLS4, 2026-12-04; queries stimulus rectangle, display region, stimulus window, stimulus position: no term with this meaning; Wikidata, 2026-12-04; queries stimulus rectangle: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [display region and color rows] (Jess Haley, 2026-12-07); label and definition as decided. Under position (PATO:0000140), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000491 "stimulus rectangle"@en)
+SubClassOf(obo:EMPTY_0000491 obo:PATO_0000140)
+
+# Class: obo:EMPTY_0000492 (stimulus background color)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000492 "A color or luminance shown inside the region of a visual stimulus, about which its pattern or figure is drawn, and which the region shows where the pattern or figure is absent.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000492 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields stochasticgridstim,blinkingstim,glidergridstim:BG; shapemoviestim:BG; centersurroundstim:BG; polygonstim:background; wavsound:background; imageseq:BG; flashimageseqstim:BG; quicktimestim:background; grating,periodicstim_bars,periodicstim_other,hartley_generator:background (scalar fraction 0..1 between low and high colour); imagebufferstim:background. Field list includes wavsound:background (a sound stimulus) from the 2026-12-04 table; no decision line names wavsound. No ontology term found (OLS4, 2026-12-04; queries background colour, background, background color, background luminance: no term with this meaning; Wikidata, 2026-12-04; queries background color: no item with this meaning); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [display region and color rows], [stimulus parameter terms batch 2] (Jess Haley, 2026-12-04 and 2026-12-07); label and definition as decided. Under Color (NCIT:C37927), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000492 "stimulus background color"@en)
+SubClassOf(obo:EMPTY_0000492 obo:NCIT_C37927)
+
+# Class: obo:EMPTY_0000493 (stimulus backdrop color)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000493 "A color or luminance of a display at the positions outside the region in which a visual stimulus is drawn.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000493 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields polygonstim:backdrop; grating,periodicstim_bars,periodicstim_other,hartley_generator:backdrop (scalar fraction, or RGB); imagebufferstim:backdrop. No ontology term found (OLS4, 2026-12-04; queries backdrop colour, backdrop, surround luminance: no term with this meaning; Wikidata, 2026-12-04; queries backdrop: no item with this meaning); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [display region and color rows], [stimulus parameter terms batch 2] (Jess Haley, 2026-12-04 and 2026-12-07); label and definition as decided. Under Color (NCIT:C37927), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000493 "stimulus backdrop color"@en)
+SubClassOf(obo:EMPTY_0000493 obo:NCIT_C37927)
+
+# Class: obo:EMPTY_0000494 (pattern high color)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000494 "A colour that a visual stimulus pattern shows at the maximum of its luminance modulation.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000494 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields grating,periodicstim_bars,periodicstim_other,hartley_generator:chromhigh; imagebufferstim:chromhigh. No ontology term found (OLS4, 2026-12-04; queries high colour, maximum luminance, peak luminance: no term with this meaning; Wikidata, 2026-12-04; queries maximum luminance: no item with this meaning); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [display region and color rows] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under Color (NCIT:C37927), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000494 "pattern high color"@en)
+SubClassOf(obo:EMPTY_0000494 obo:NCIT_C37927)
+
+# Class: obo:EMPTY_0000495 (pattern low color)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000495 "A colour that a visual stimulus pattern shows at the minimum of its luminance modulation.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000495 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields grating,periodicstim_bars,periodicstim_other,hartley_generator:chromlow; imagebufferstim:chromlow. No ontology term found (OLS4, 2026-12-04; queries low colour, minimum luminance: no term with this meaning; Wikidata, 2026-12-04; queries minimum luminance: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [display region and color rows] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under Color (NCIT:C37927), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000495 "pattern low color"@en)
+SubClassOf(obo:EMPTY_0000495 obo:NCIT_C37927)
+
+# Class: obo:EMPTY_0000496 (viewing distance)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000496 "A distance between an observer's eyes and the display on which a visual stimulus is presented.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000496 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields grating,periodicstim_bars,periodicstim_other,hartley_generator:distance; polygonstim:distance. No ontology term found (OLS4, 2026-12-04; queries viewing distance: no term with this meaning; Wikidata, 2026-12-04; queries viewing distance: no item with this meaning); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [distance, phase, smoothing and background time rows] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under distance (PATO:0000040), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000496 "viewing distance"@en)
+SubClassOf(obo:EMPTY_0000496 obo:PATO_0000040)
+
+# Class: obo:EMPTY_0000497 (spatial phase)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000497 "A phase setting of a spatially periodic pattern: the angle by which the pattern is shifted from its reference position, a full spatial cycle being 360 degrees.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000497 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields grating,periodicstim_bars,periodicstim_other,hartley_generator:sPhaseShift; Hartley basis; rcgratingstim:spatialphases. Stored as written even where NewStim applies it only to counterphase stimuli. No ontology term found (OLS4, 2026-12-04; queries spatial phase, spatial phases, phase: no term with this meaning); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [distance, phase, smoothing and background time rows] (Jess Haley, 2026-12-07); label and definition as decided. Under Phase (NCIT:C25257), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000497 "spatial phase"@en)
+SubClassOf(obo:EMPTY_0000497 obo:NCIT_C25257)
+
+# Class: obo:EMPTY_0000498 (profile smoothing width)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000498 "A width of the window with which the luminance profile of one spatial cycle of a periodic visual stimulus is smoothed, as a part of that cycle.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000498 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields grating,periodicstim_bars,periodicstim_other,hartley_generator:nSmoothPixels. No ontology term found (OLS4, 2026-12-04; queries smoothing width, smoothing kernel width: no term with this meaning; Wikidata, 2026-12-04; queries smoothing kernel width: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [distance, phase, smoothing and background time rows], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label and definition as decided. Under parameter (EMPTY:0000080) ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000498 "profile smoothing width"@en)
+SubClassOf(obo:EMPTY_0000498 obo:EMPTY_0000080)
+
+# Class: obo:EMPTY_0000499 (image smoothing width)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000499 "A width, in pixels, of the square window with which a visual stimulus image is smoothed after it is drawn.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000499 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields polygonstim:smooth. No ontology term found (OLS4, 2026-12-04; queries smoothing width, smoothing kernel width: no term with this meaning; Wikidata, 2026-12-04; queries smoothing kernel width: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [distance, phase, smoothing and background time rows], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label and definition as decided. Under parameter (EMPTY:0000080) ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000499 "image smoothing width"@en)
+SubClassOf(obo:EMPTY_0000499 obo:EMPTY_0000080)
+
+# Class: obo:EMPTY_0000500 (background duration before stimulus)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000500 "A duration for which a display shows only the stimulus background before a stimulus starts.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000500 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields every kind:dispprefs BGpretime. No ontology term found (OLS4, 2026-12-04; queries background duration before stimulus, prestimulus interval, pre-stimulus period: no term with this meaning; Wikidata, 2026-12-04; queries prestimulus interval: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [distance, phase, smoothing and background time rows] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under Duration (NCIT:C25330), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000500 "background duration before stimulus"@en)
+SubClassOf(obo:EMPTY_0000500 obo:NCIT_C25330)
+
+# Class: obo:EMPTY_0000501 (background duration after stimulus)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000501 "A duration for which a display shows only the stimulus background after a stimulus ends.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000501 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields every kind:dispprefs BGposttime. No ontology term found (OLS4, 2026-12-04; queries background duration after stimulus, poststimulus interval, post-stimulus period: no term with this meaning; Wikidata, 2026-12-04; queries poststimulus interval: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [distance, phase, smoothing and background time rows] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under Duration (NCIT:C25330), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000501 "background duration after stimulus"@en)
+SubClassOf(obo:EMPTY_0000501 obo:NCIT_C25330)
+
+# Class: obo:EMPTY_0000502 (spatial waveform)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000502 "A waveform of the luminance of a periodic visual stimulus across one spatial cycle.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000502 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields grating:imageType; periodicstim_bars/other,hartley_generator:imageType. The grating's written value \"sinusoid\" becomes sine wave ([waveform values from Wikidata]). No ontology term found (OLS4, 2026-12-04; queries periodic pattern profile, image type, waveform, wave shape: no term with this meaning; Wikidata, 2026-12-04; queries waveform: no item with this meaning); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [grating and bar setting rows], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label and definition as decided. Under Shape (NCIT:C25677) ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000502 "spatial waveform"@en)
+SubClassOf(obo:EMPTY_0000502 obo:NCIT_C25677)
+
+# Class: obo:EMPTY_0000503 (stimulus aperture shape)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000503 "A shape of the aperture through which a visual stimulus is shown within its stimulus rectangle.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000503 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields grating,periodicstim_bars,periodicstim_other,hartley_generator:windowShape. Values: shape only (Rectangle, Oval, Gaussian window); alignment and hole are separate variables ([aperture shape split three ways]). Code -1 carried as v1. No ontology term found (OLS4, 2026-12-04; queries window shape, aperture shape: no term with this meaning; Wikidata, 2026-12-04; queries aperture shape: no item with this meaning); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [grating and bar setting rows], [aperture shape split three ways], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under Shape (NCIT:C25677) ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000503 "stimulus aperture shape"@en)
+SubClassOf(obo:EMPTY_0000503 obo:NCIT_C25677)
+
+# Class: obo:EMPTY_0000504 (bar width)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000504 "A width of each bar of a bar-pattern visual stimulus, as a part of one spatial cycle of the pattern.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000504 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields grating,periodicstim_bars,periodicstim_other,hartley_generator:barWidth. No ontology term found (OLS4, 2026-12-04; queries bar width: no term with this meaning; Wikidata, 2026-12-04; queries bar width: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [grating and bar setting rows], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label and definition as decided. Under parameter (EMPTY:0000080) ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000504 "bar width"@en)
+SubClassOf(obo:EMPTY_0000504 obo:EMPTY_0000080)
+
+# Class: obo:EMPTY_0000505 (bar color)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000505 "A colour of the bars of a bar-pattern visual stimulus.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000505 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields grating,periodicstim_bars,periodicstim_other,hartley_generator:barColor. No ontology term found (OLS4, 2026-12-04; queries bar colour: no term with this meaning; Wikidata, 2026-12-04; queries bar colour: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [grating and bar setting rows] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under Color (NCIT:C37927), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000505 "bar color"@en)
+SubClassOf(obo:EMPTY_0000505 obo:NCIT_C37927)
+
+# Class: obo:EMPTY_0000506 (temporal cycle count)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000506 "A count of the temporal cycles of a periodic visual stimulus that are shown in one presentation.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000506 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields grating,periodicstim_bars,periodicstim_other,hartley_generator:nCycles; imagebufferstim:nCycles. No ontology term found (OLS4, 2026-12-04; queries cycle count, number of cycles: no term with this meaning; Wikidata, 2026-12-04; queries number of cycles: no item with this meaning); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [grating and bar setting rows], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under parameter (EMPTY:0000080) ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000506 "temporal cycle count"@en)
+SubClassOf(obo:EMPTY_0000506 obo:EMPTY_0000080)
+
+# Class: obo:EMPTY_0000507 (motion reversal count)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000507 "A count of the times a drifting visual stimulus reverses its direction of motion in one presentation.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000507 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields grating,periodicstim_bars,periodicstim_other,hartley_generator:loops; imagebufferstim:loops. No ontology term found (OLS4, 2026-12-04; queries loop count: no term with this meaning; Wikidata, 2026-12-04; queries loop count: no item with this meaning); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [grating and bar setting rows], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under parameter (EMPTY:0000080) ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000507 "motion reversal count"@en)
+SubClassOf(obo:EMPTY_0000507 obo:EMPTY_0000080)
+
+# Class: obo:EMPTY_0000508 (grid square size)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000508 "A width and height of each square of the grid on which a grid visual stimulus is drawn.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000508 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields stochasticgridstim,blinkingstim,glidergridstim:pixSize. A `pixSize` below 1 (fraction of the rectangle) is a sentinel, carried ([stimulus parameter terms batch 2] V3). No ontology term found (OLS4, 2026-12-04; queries grid square size, pixel size, check size: no term with this meaning; Wikidata, 2026-12-04; queries grid square size: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [grid noise and flashed-grid rows] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under Size (NCIT:C25681), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000508 "grid square size"@en)
+SubClassOf(obo:EMPTY_0000508 obo:NCIT_C25681)
+
+# Class: obo:EMPTY_0000509 (grid color set)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000509 "A set of colours from which the colour of each square of a random-grid visual stimulus is drawn.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000509 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields stochasticgridstim:values. No ontology term found (OLS4, 2026-12-04; queries grid colour set, colour palette, color palette: no term with this meaning; Wikidata, 2026-12-04; queries color palette: no item with this meaning); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [grid noise and flashed-grid rows] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under Color (NCIT:C37927), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000509 "grid color set"@en)
+SubClassOf(obo:EMPTY_0000509 obo:NCIT_C37927)
+
+# Class: obo:EMPTY_0000510 (grid color weights)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000510 "A set of relative weights, one for each color of a grid color set, in proportion to which each square takes that color; a color's probability is its weight divided by the sum of the weights.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000510 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields stochasticgridstim:dist. Drafted parent NCIT:C54154 Probability dropped ([grid noise and flashed-grid rows]). No ontology term found (OLS4, 2026-12-04; queries grid colour probabilities, colour weights, probability distribution: no term with this meaning; Wikidata, 2026-12-04; queries probability distribution: no item with this meaning); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [grid noise and flashed-grid rows], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label and definition as decided. Under parameter (EMPTY:0000080) ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000510 "grid color weights"@en)
+SubClassOf(obo:EMPTY_0000510 obo:EMPTY_0000080)
+
+# Class: obo:EMPTY_0000511 (grid rotation)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000511 "An angle by which the grid of a grid visual stimulus is rotated in the plane of the display.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000511 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields stochasticgridstim:angle; glidergridstim:angle. A blank's `angle` is not mapped here: carried ([a blank's angle carried with its grid keys]). No ontology term found (OLS4, 2026-12-04; queries grid rotation, rotation angle: no term with this meaning; Wikidata, 2026-12-04; queries rotation angle: no item with this meaning); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [grid noise and flashed-grid rows] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under angle (PATO:0002326), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000511 "grid rotation"@en)
+SubClassOf(obo:EMPTY_0000511 obo:PATO_0002326)
+
+# Class: obo:EMPTY_0000512 (flashed square color)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000512 "A colour that a grid square shows while it is flashed.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000512 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields blinkingstim:value. No ontology term found (OLS4, 2026-12-04; queries flashed square colour, square colour: no term with this meaning; Wikidata, 2026-12-04; queries flashed square colour: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [grid noise and flashed-grid rows] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under Color (NCIT:C37927), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000512 "flashed square color"@en)
+SubClassOf(obo:EMPTY_0000512 obo:NCIT_C37927)
+
+# Class: obo:EMPTY_0000513 (presentation order)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000513 "A setting of a stimulus that says the order in which its elements are presented.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000513 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields blinkingstim:random; rcgratingstim:order. No ontology term found (OLS4, 2026-12-04; queries random presentation order, random order, randomized order: no term with this meaning; Wikidata, 2026-12-04; queries random order: no item with this meaning); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [grid noise and flashed-grid rows], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under categorical identifier (EMPTY:0000084) ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000513 "presentation order"@en)
+SubClassOf(obo:EMPTY_0000513 obo:EMPTY_0000084)
+
+# Class: obo:EMPTY_0000514 (repetition count)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000514 "A count of the times a stimulus, or each element of it, is presented.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000514 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields blinkingstim:repeat; hartley_generator:reps; flashimageseqstim:repeat; rcgratingstim:reps. No ontology term found (OLS4, 2026-12-04; queries repetition count, repetitions, number of repetitions: no term with this meaning; Wikidata, 2026-12-04; queries number of repetitions: no item with this meaning); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [grid noise and flashed-grid rows], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under parameter (EMPTY:0000080) ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000514 "repetition count"@en)
+SubClassOf(obo:EMPTY_0000514 obo:EMPTY_0000080)
+
+# Class: obo:EMPTY_0000515 (inter-flash background duration)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000515 "A duration for which only the background is shown between successive flashes of a flashed-grid stimulus.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000515 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields blinkingstim:bgpause when fps > 0 (frames); blinkingstim:bgpause(2) when fps < 0 (seconds). `bgpause(1)` when fps < 0 is element duration (EMPTY:0000522) ([sequence timing and image rows]); the \"flash duration\" term of [grid noise and flashed-grid rows] is not minted. How many of B's 129 blinkingstims have fps < 0: not measured. No ontology term found (OLS4, 2026-12-04; queries background pause: no term with this meaning; Wikidata, 2026-12-04; queries background pause: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [grid noise and flashed-grid rows] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under Duration (NCIT:C25330), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000515 "inter-flash background duration"@en)
+SubClassOf(obo:EMPTY_0000515 obo:NCIT_C25330)
+
+# Class: obo:EMPTY_0000516 (glider grid color for value -1)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000516 "A colour of the squares of a glider noise stimulus whose grid value is -1.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000516 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields glidergridstim:FG1. No ontology term found (OLS4, 2026-12-04; queries glider colour for -1: no term with this meaning; Wikidata, 2026-12-04; queries glider colour for -1: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [grid noise and flashed-grid rows] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under Color (NCIT:C37927), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000516 "glider grid color for value -1"@en)
+SubClassOf(obo:EMPTY_0000516 obo:NCIT_C37927)
+
+# Class: obo:EMPTY_0000517 (glider grid color for value +1)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000517 "A colour of the squares of a glider noise stimulus whose grid value is +1.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000517 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields glidergridstim:FG2. No ontology term found (OLS4, 2026-12-04; queries glider colour for +1: no term with this meaning; Wikidata, 2026-12-04; queries glider colour for +1: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [grid noise and flashed-grid rows] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under Color (NCIT:C37927), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000517 "glider grid color for value +1"@en)
+SubClassOf(obo:EMPTY_0000517 obo:NCIT_C37927)
+
+# Class: obo:EMPTY_0000518 (glider correlator)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000518 "A setting of a glider noise stimulus that says which spatiotemporal correlation its grid carries: two-point, or three-point converging or diverging, to the left or right.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000518 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields glidergridstim:correlator. No ontology term found (OLS4, 2026-12-04; queries glider correlator, glider, glider stimulus: no term with this meaning; Wikidata, 2026-12-04; queries glider: no item with this meaning); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [grid noise and flashed-grid rows], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under categorical identifier (EMPTY:0000084) ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000518 "glider correlator"@en)
+SubClassOf(obo:EMPTY_0000518 obo:EMPTY_0000084)
+
+# Class: obo:EMPTY_0000519 (glider correlator sign)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000519 "A sign, positive or negative, of the correlation a glider noise stimulus imposes on its grid.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000519 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields glidergridstim:correlator_sign. No ontology term found (OLS4, 2026-12-04; queries glider correlator sign, correlator sign: no term with this meaning; Wikidata, 2026-12-04; queries glider correlator sign: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [grid noise and flashed-grid rows], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under categorical identifier (EMPTY:0000084) ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000519 "glider correlator sign"@en)
+SubClassOf(obo:EMPTY_0000519 obo:EMPTY_0000084)
+
+# Class: obo:EMPTY_0000520 (pause between repetitions)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000520 "A duration of the pause between successive repetitions of a stimulus sequence.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000520 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields flashimageseqstim:repeat_interval; rcgratingstim:pausebetweenreps. No ontology term found (OLS4, 2026-12-04; queries pause between repetitions, inter-trial interval, intertrial interval: no term with this meaning; Wikidata, 2026-12-04; queries inter-trial interval: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [sequence timing and image rows] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under Duration (NCIT:C25330), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000520 "pause between repetitions"@en)
+SubClassOf(obo:EMPTY_0000520 obo:NCIT_C25330)
+
+# Class: obo:EMPTY_0000521 (virtual pixel scale)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000521 "An integer factor between the virtual pixels in which a shape movie is specified and the display pixels in which it is drawn.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000521 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields shapemoviestim:scale. No ontology term found (OLS4, 2026-12-04; queries virtual pixel scale, scale, scale factor: no term with this meaning; Wikidata, 2026-12-04; queries scale factor: no item with this meaning); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [sequence timing and image rows], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under parameter (EMPTY:0000080) ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000521 "virtual pixel scale"@en)
+SubClassOf(obo:EMPTY_0000521 obo:EMPTY_0000080)
+
+# Class: obo:EMPTY_0000522 (element duration)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000522 "A duration for which each element of a sequence stimulus, such as one image or one flashed grating, is shown.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000522 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields flashimageseqstim:durations; imagebufferstim:pause; rcgratingstim:dur; blinkingstim:bgpause(1) when fps < 0 (seconds). No ontology term found (OLS4, 2026-12-04; queries image duration, image durations, flash duration: no term with this meaning; Wikidata, 2026-12-04; queries image duration: nothing; flash duration: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [sequence timing and image rows] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under Duration (NCIT:C25330), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000522 "element duration"@en)
+SubClassOf(obo:EMPTY_0000522 obo:NCIT_C25330)
+
+# Class: obo:EMPTY_0000523 (blank duration between images)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000523 "A duration of the blank display shown between successive images of an image-sequence stimulus.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000523 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields imagebufferstim:blankpause. No ontology term found (OLS4, 2026-12-04; queries blank duration between images: no term with this meaning; Wikidata, 2026-12-04; queries blank duration between images: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [sequence timing and image rows] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under Duration (NCIT:C25330), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000523 "blank duration between images"@en)
+SubClassOf(obo:EMPTY_0000523 obo:NCIT_C25330)
+
+# Class: obo:EMPTY_0000524 (image count)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000524 "A count of the images that an image-sequence stimulus shows.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000524 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields imageseq:number_of_images; imagebufferstim:imgnumber. No ontology term found (OLS4, 2026-12-04; queries image count, number of images: no term with this meaning; Wikidata, 2026-12-04; queries number of images: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [sequence timing and image rows], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under parameter (EMPTY:0000080) ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000524 "image count"@en)
+SubClassOf(obo:EMPTY_0000524 obo:EMPTY_0000080)
+
+# Class: obo:EMPTY_0000525 (image buffer size)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000525 "A count of the images that a buffered image-sequence stimulus holds in memory at once.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000525 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields imagebufferstim:buffer. No ontology term found (OLS4, 2026-12-04; queries image buffer size: no term with this meaning; Wikidata, 2026-12-04; queries image buffer size: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [sequence timing and image rows], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under parameter (EMPTY:0000080) ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000525 "image buffer size"@en)
+SubClassOf(obo:EMPTY_0000525 obo:EMPTY_0000080)
+
+# Class: obo:EMPTY_0000526 (image intensity factor)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000526 "A factor, from 0 to 1, by which the pixel values of the images of an image-sequence stimulus are multiplied.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000526 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields flashimageseqstim:intensity. No ontology term found (OLS4, 2026-12-04; queries image intensity scale, intensity: no term with this meaning; Wikidata, 2026-12-04; queries image intensity scale: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [sequence timing and image rows], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under parameter (EMPTY:0000080) ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000526 "image intensity factor"@en)
+SubClassOf(obo:EMPTY_0000526 obo:EMPTY_0000080)
+
+# Class: obo:EMPTY_0000527 (single-element test mode)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000527 "A setting of a stimulus that says whether it shows only its first element, for testing.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000527 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields rcgratingstim:test. No ontology term found (OLS4, 2026-12-04; queries test mode: no term with this meaning; Wikidata, 2026-12-04; queries test mode: no item with this meaning); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [sequence timing and image rows], [a yes/no setting is logical, a version is a term], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under flag (EMPTY:0000085) ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000527 "single-element test mode"@en)
+SubClassOf(obo:EMPTY_0000527 obo:EMPTY_0000085)
+
+# Class: obo:EMPTY_0000528 (stimulus center position)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000528 "A position on a display of the centre of a visual stimulus.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000528 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields centersurroundstim:center. No ontology term found (OLS4, 2026-12-04; queries centre position, stimulus center position: no term with this meaning; Wikidata, 2026-12-04; queries stimulus center position: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [center-surround and polygon rows] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under position (PATO:0000140), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000528 "stimulus center position"@en)
+SubClassOf(obo:EMPTY_0000528 obo:PATO_0000140)
+
+# Class: obo:EMPTY_0000529 (center radius)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000529 "A radius of the central disc of a centre-surround stimulus.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000529 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields centersurroundstim:radius. No ontology term found (OLS4, 2026-12-04; queries centre radius, center radius: no term with this meaning; Wikidata, 2026-12-04; queries center radius: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [center-surround and polygon rows] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under radius (PATO:0002390), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000529 "center radius"@en)
+SubClassOf(obo:EMPTY_0000529 obo:PATO_0002390)
+
+# Class: obo:EMPTY_0000530 (surround radius)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000530 "An outer radius of the annulus that surrounds the central disc of a centre-surround stimulus.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000530 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields centersurroundstim:surrradius. A surround radius below 0 (no surround) is a sentinel, carried (V3). No ontology term found (OLS4, 2026-12-04; queries surround radius: no term with this meaning; Wikidata, 2026-12-04; queries surround radius: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [center-surround and polygon rows] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under radius (PATO:0002390), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000530 "surround radius"@en)
+SubClassOf(obo:EMPTY_0000530 obo:PATO_0002390)
+
+# Class: obo:EMPTY_0000531 (center color)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000531 "A color of the central disc of a center-surround stimulus at full contrast; the color shown lies between it and the mean of the center and surround colors, as the stimulus's contrast sets.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000531 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields centersurroundstim:FGc. No ontology term found (OLS4, 2026-12-04; queries centre colour: no term with this meaning; Wikidata, 2026-12-04; queries centre colour: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [center-surround and polygon rows] (Jess Haley, 2026-12-07); label and definition as decided. Under Color (NCIT:C37927), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000531 "center color"@en)
+SubClassOf(obo:EMPTY_0000531 obo:NCIT_C37927)
+
+# Class: obo:EMPTY_0000532 (center onset lag)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000532 "A time from the start of a centre-surround stimulus to the appearance of its central disc.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000532 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields centersurroundstim:lagon. No ontology term found (OLS4, 2026-12-04; queries centre onset lag, onset latency: no term with this meaning; Wikidata, 2026-12-04; queries onset latency: no item with this meaning); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [center-surround and polygon rows], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under Duration (NCIT:C25330) ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000532 "center onset lag"@en)
+SubClassOf(obo:EMPTY_0000532 obo:NCIT_C25330)
+
+# Class: obo:EMPTY_0000533 (center offset lag)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000533 "A time from the start of a centre-surround stimulus to the disappearance of its central disc.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000533 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields centersurroundstim:lagoff. An offset lag of 0 or below (never) is a sentinel, carried (V3). No ontology term found (OLS4, 2026-12-04; queries centre offset lag: no term with this meaning; Wikidata, 2026-12-04; queries centre offset lag: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [center-surround and polygon rows], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under Duration (NCIT:C25330) ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000533 "center offset lag"@en)
+SubClassOf(obo:EMPTY_0000533 obo:NCIT_C25330)
+
+# Class: obo:EMPTY_0000534 (surround onset lag)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000534 "A time from the start of a centre-surround stimulus to the appearance of its surround.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000534 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields centersurroundstim:surrlagon. No ontology term found (OLS4, 2026-12-04; queries surround onset lag: no term with this meaning; Wikidata, 2026-12-04; queries surround onset lag: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [center-surround and polygon rows], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under Duration (NCIT:C25330) ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000534 "surround onset lag"@en)
+SubClassOf(obo:EMPTY_0000534 obo:NCIT_C25330)
+
+# Class: obo:EMPTY_0000535 (surround offset lag)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000535 "A time from the start of a centre-surround stimulus to the disappearance of its surround.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000535 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields centersurroundstim:surrlagoff. An offset lag of 0 or below (never) is a sentinel, carried (V3). No ontology term found (OLS4, 2026-12-04; queries surround offset lag: no term with this meaning; Wikidata, 2026-12-04; queries surround offset lag: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [center-surround and polygon rows], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under Duration (NCIT:C25330) ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000535 "surround offset lag"@en)
+SubClassOf(obo:EMPTY_0000535 obo:NCIT_C25330)
+
+# Class: obo:EMPTY_0000536 (polygon figure type)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000536 "A setting of a polygon stimulus that says whether its figure is a rectangle or a general polygon.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000536 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields polygonstim:shape. No ontology term found (OLS4, 2026-12-04; queries polygon shape: no term with this meaning; Wikidata, 2026-12-04; queries polygon shape: no item with this meaning); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [center-surround and polygon rows], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under categorical identifier (EMPTY:0000084) ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000536 "polygon figure type"@en)
+SubClassOf(obo:EMPTY_0000536 obo:EMPTY_0000084)
+
+# Class: obo:EMPTY_0000537 (polygon figure points)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000537 "A set of points that define the figure of a polygon stimulus: its vertices, or for a rectangle its half width and half height.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000537 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields polygonstim:points. No ontology term found (OLS4, 2026-12-04; queries polygon vertices, polygon points, polygon vertex: no term with this meaning; Wikidata, 2026-12-04; queries polygon vertex: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [center-surround and polygon rows], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under parameter (EMPTY:0000080) ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000537 "polygon figure points"@en)
+SubClassOf(obo:EMPTY_0000537 obo:EMPTY_0000080)
+
+# Class: obo:EMPTY_0000538 (figure offset)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000538 "A displacement of the figure of a visual stimulus from the centre of its stimulus rectangle, horizontally and vertically.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000538 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields polygonstim:offsetxy. Unit from `units` (degrees of visual angle or pixels). No ontology term found (OLS4, 2026-12-04; queries figure offset, offset, stimulus offset: no term with this meaning; Wikidata, 2026-12-04; queries stimulus offset: no item with this meaning); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [center-surround and polygon rows] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under offset (PATO:0002436), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000538 "figure offset"@en)
+SubClassOf(obo:EMPTY_0000538 obo:PATO_0002436)
+
+# Class: obo:EMPTY_0000539 (figure offset across orientation)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000539 "A displacement of the figure of a visual stimulus from the centre of its stimulus rectangle along the axis perpendicular to its orientation.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000539 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields polygonstim:offsettheta. NewStim `drawpoly` adds `xo` to both coordinates (`y=round(y+yCtr+oy+xo)`), so a nonzero `offsettheta` was not drawn perpendicular to the orientation as documented; this term keeps the documented, requested meaning (VH-Lab/vhlab-NewStim-matlab#6). No ontology term found (OLS4, 2026-12-04; queries offset along orientation, orthogonal offset: no term with this meaning; Wikidata, 2026-12-04; queries offset along orientation: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [center-surround and polygon rows] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under offset (PATO:0002436), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000539 "figure offset across orientation"@en)
+SubClassOf(obo:EMPTY_0000539 obo:PATO_0002436)
+
+# Class: obo:EMPTY_0000540 (removed figure points)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000540 "A set of display positions filled with the background colour after the figure of a polygon stimulus is drawn.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000540 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields polygonstim:remove. No ontology term found (OLS4, 2026-12-04; queries removed points: no term with this meaning; Wikidata, 2026-12-04; queries removed points: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [center-surround and polygon rows], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label as decided; definition as drafted in STIMULUS_PARAMETER_TERMS.md (2026-12-04) and decided \"as drafted\". Under parameter (EMPTY:0000080) ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000540 "removed figure points"@en)
+SubClassOf(obo:EMPTY_0000540 obo:EMPTY_0000080)
+
+# Class: obo:EMPTY_0000541 (line stimulus offset from receptive field centre)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000541 "The signed distance of the centre of a line-shaped visual stimulus from the centre of a receptive field, measured along the direction perpendicular to the line's long axis.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000541 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim fields periodicstim (B):lineoffset (vhlab-RunExperiment-matlab makelineweighting.m, makelongpositiontuning.m). No ontology term found (OLS4, 2026-12-04; queries line offset: no term with this meaning; Wikidata, 2026-12-04; queries line offset: nothing); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [B line offset and depth offset terms] (Jess Haley, 2026-12-04); label and definition as decided. Under distance (PATO:0000040), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000541 "line stimulus offset from receptive field centre"@en)
+SubClassOf(obo:EMPTY_0000541 obo:PATO_0000040)
+
+# Class: obo:EMPTY_0000542 (Gaussian window)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000542 "An aperture through which a stimulus is shown with a weight that falls off as a two-dimensional Gaussian from the centre of its region.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000542 "A value of stimulus aperture shape (EMPTY:0000503), to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim code windowShape 8 (vhlab-NewStim-matlab 0ae6822). Code 8 records grating-aligned; note that the color-table path has no code 8. No ontology term found (OLS4, 2026-12-04; queries Gaussian window: no term with this meaning); no Wikidata search is recorded for this value. Source: did-schema did_v2_go_forward_class_audit.md [aperture shape split three ways], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label as decided; definition the 2026-12-04 draft in STIMULUS_PARAMETER_TERMS.md section 3b (the decision names the value, not the text). Under stimulus aperture shape (EMPTY:0000503), the setting it is a value of ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000542 "Gaussian window"@en)
+SubClassOf(obo:EMPTY_0000542 obo:EMPTY_0000503)
+
+# Class: obo:EMPTY_0000543 (negative correlation)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000543 "A glider correlation whose product of square values is -1.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000543 "A value of glider correlator sign (EMPTY:0000519), to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim code glidergridstim correlator_sign -1 (vhlab-NewStim-matlab 0ae6822). No ontology term found (OLS4, 2026-12-04; queries negative correlation: no term with this meaning); no Wikidata search is recorded for this value. Source: did-schema did_v2_go_forward_class_audit.md [glider, order, figure and bar profile values], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label as decided; definition the 2026-12-04 draft in STIMULUS_PARAMETER_TERMS.md section 3b (the decision names the value, not the text). Under glider correlator sign (EMPTY:0000519), the setting it is a value of ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000543 "negative correlation"@en)
+SubClassOf(obo:EMPTY_0000543 obo:EMPTY_0000519)
+
+# Class: obo:EMPTY_0000544 (positive correlation)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000544 "A glider correlation whose product of square values is +1.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000544 "A value of glider correlator sign (EMPTY:0000519), to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim code glidergridstim correlator_sign 1 (vhlab-NewStim-matlab 0ae6822). No ontology term found (OLS4, 2026-12-04; queries positive correlation: no term with this meaning); no Wikidata search is recorded for this value. Source: did-schema did_v2_go_forward_class_audit.md [glider, order, figure and bar profile values], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label as decided; definition the 2026-12-04 draft in STIMULUS_PARAMETER_TERMS.md section 3b (the decision names the value, not the text). Under glider correlator sign (EMPTY:0000519), the setting it is a value of ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000544 "positive correlation"@en)
+SubClassOf(obo:EMPTY_0000544 obo:EMPTY_0000519)
+
+# Class: obo:EMPTY_0000545 (sequential order)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000545 "An order of presentation in which the elements of a stimulus are shown in their listed sequence.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000545 "A value of presentation order (EMPTY:0000513), to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim code blinkingstim random 0, rcgratingstim order 0 (vhlab-NewStim-matlab 0ae6822). No ontology term found (OLS4, 2026-12-04; queries sequential order: no term with this meaning); no Wikidata search is recorded for this value. Source: did-schema did_v2_go_forward_class_audit.md [glider, order, figure and bar profile values], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label as decided; definition the 2026-12-04 draft in STIMULUS_PARAMETER_TERMS.md section 3b (the decision names the value, not the text). Under presentation order (EMPTY:0000513), the setting it is a value of ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000545 "sequential order"@en)
+SubClassOf(obo:EMPTY_0000545 obo:EMPTY_0000513)
+
+# Class: obo:EMPTY_0000546 (bar pattern profile)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000546 "A spatial luminance profile of bars of one width, repeating at the pattern's spatial frequency on the background.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000546 "A value of spatial waveform (EMPTY:0000502), to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim code imageType 6 (vhlab-NewStim-matlab 0ae6822). No ontology term found (OLS4, 2026-12-04; queries bar pattern profile, bar pattern: no term with this meaning); no Wikidata search is recorded for this value. Source: did-schema did_v2_go_forward_class_audit.md [glider, order, figure and bar profile values], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label and definition as decided. Under spatial waveform (EMPTY:0000502), the setting it is a value of ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000546 "bar pattern profile"@en)
+SubClassOf(obo:EMPTY_0000546 obo:EMPTY_0000502)
+
+# Class: obo:EMPTY_0000547 (edge profile)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000547 "A spatial luminance profile in which each cycle holds a bar and a linear ramp between the bar color and the background.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000547 "A value of spatial waveform (EMPTY:0000502), to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim code imageType 7 (vhlab-NewStim-matlab 0ae6822). The color-table path ramps within the bar and the Movie path across the rest of the cycle; the Movie path ignores `barColor`. No ontology term found (OLS4, 2026-12-04; queries edge profile, edge: no term with this meaning); no Wikidata search is recorded for this value. Source: did-schema did_v2_go_forward_class_audit.md [glider, order, figure and bar profile values], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label and definition as decided. Under spatial waveform (EMPTY:0000502), the setting it is a value of ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000547 "edge profile"@en)
+SubClassOf(obo:EMPTY_0000547 obo:EMPTY_0000502)
+
+# Class: obo:EMPTY_0000548 (bump profile)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000548 "A spatial luminance profile of bars, each with a smooth rise and fall of luminance inside it.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000548 "A value of spatial waveform (EMPTY:0000502), to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim code imageType 8 (vhlab-NewStim-matlab 0ae6822). The Movie path ignores `barColor`. No ontology term found (OLS4, 2026-12-04; queries bump profile, bump: no term with this meaning); no Wikidata search is recorded for this value. Source: did-schema did_v2_go_forward_class_audit.md [glider, order, figure and bar profile values], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label and definition as decided. Under spatial waveform (EMPTY:0000502), the setting it is a value of ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000548 "bump profile"@en)
+SubClassOf(obo:EMPTY_0000548 obo:EMPTY_0000502)
 
 )
