@@ -285,6 +285,7 @@ Declaration(Class(obo:EMPTY_0000257))
 Declaration(Class(obo:EMPTY_0000258))
 Declaration(Class(obo:EMPTY_0000406))
 Declaration(Class(obo:EMPTY_0000407))
+Declaration(Class(obo:EMPTY_0000549))
 Declaration(Class(obo:format_1929))
 Declaration(Class(obo:NCBITaxon:637912))
 Declaration(Class(obo:NCIT_C14240))
@@ -2018,5 +2019,12 @@ AnnotationAssertion(oboInOwl:hasDbXref obo:EMPTY_0000407 "DOI:10.1523/JNEUROSCI.
 AnnotationAssertion(rdfs:comment obo:EMPTY_0000407 "The purpose of the reverse correlation stimuli (preRC and postRC) in the Stacy et al. (2023) LGN experiments, as imported by ndi.setup.conv.vhlab.doStacyImport (NDI-matlab, ApproachMappings.json). Named for the method rather than for receptive field mapping, which can be done in many ways. OLS4 not yet searched for an existing term (the search could not be run when the term was written); queries to run before merging: reverse correlation, spike-triggered average, white noise stimulus. Under purpose (EMPTY:0000205), with the other visual stimulus purposes (EMPTY:0000206-0000210). Steve Van Hooser, 2026-10-26.")
 AnnotationAssertion(rdfs:label obo:EMPTY_0000407 "purpose: reverse correlation"@en)
 SubClassOf(obo:EMPTY_0000407 obo:EMPTY_0000205)
+
+# Class: obo:EMPTY_0000549 (treatment: flashed grating visual stimulation)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000549 "Training was provided for several hours with stationary gratings that were flashed, that is, whose contrast was modulated in time between the grating and a uniform gray screen without any drift (provided in hours)")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000549 "The flash training of Li, Van Hooser, Mazurek, White and Fitzpatrick (2008) Nature 456:952-956, the control for the motion training described by EMPTY:0000199: the same schedule of stimulation, but the grating did not drift, its contrast was modulated sinusoidally between the grating and a gray screen, and its spatial phase was chosen at random for each stimulus. Used by ndi.setup.conv.vhlab.importLi2008Experiment (NDI-matlab, li2008TreatmentTable). OLS4 not yet searched for an existing term (the search could not be run when the term was written); queries to run before merging: flashed grating, counterphase grating, contrast-reversing grating, visual stimulation. Under treatment (EMPTY:0000189), beside EMPTY:0000199. The ID follows the highest ID in use on any branch (EMPTY_0000547 on V2; EMPTY_0000548 was minted and then parked there, so it is skipped). Steve Van Hooser, 2026-12-08.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000549 "treatment: flashed grating visual stimulation"@en)
+SubClassOf(obo:EMPTY_0000549 obo:EMPTY_0000189)
 
 )
