@@ -287,6 +287,7 @@ Declaration(Class(obo:EMPTY_0000406))
 Declaration(Class(obo:EMPTY_0000407))
 Declaration(Class(obo:EMPTY_0000549))
 Declaration(Class(obo:EMPTY_0000550))
+Declaration(Class(obo:EMPTY_0000551))
 Declaration(Class(obo:format_1929))
 Declaration(Class(obo:NCBITaxon:637912))
 Declaration(Class(obo:NCIT_C14240))
@@ -2030,9 +2031,16 @@ SubClassOf(obo:EMPTY_0000549 obo:EMPTY_0000189)
 
 # Class: obo:EMPTY_0000550 (treatment: head roll for imaging)
 
-AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000550 "The subject's head was held rolled about its rostral-caudal axis during the experiment, for example so that the imaged region of cortex was horizontal (provided in degrees, positive for a roll that is clockwise from the subject's point of view)")
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000550 "The subject's head was held rolled about its rostral-caudal axis during the experiment, for example so that the imaged region of cortex was horizontal. The roll is measured in the subject's own frame of reference, that is, as the subject, looking forward, would describe it, relative to the upright position of the head (provided in degrees, positive for a roll that is clockwise from the subject's point of view and counterclockwise for an observer facing the subject)")
 AnnotationAssertion(rdfs:comment obo:EMPTY_0000550 "Records the roll of the head relative to upright so that angles of visual stimuli given in monitor coordinates can be converted to angles relative to the subject: with compass angles, angle relative to the subject = angle on the monitor - head roll. In the two-photon imaging experiments of Li, Van Hooser, Mazurek, White and Fitzpatrick (2008) Nature 456:952-956, ferrets imaged in left visual cortex had a head roll of +45 degrees and ferrets imaged in right visual cortex a head roll of -45 degrees. Used by ndi.setup.conv.vhlab.importLi2008Experiment (NDI-matlab, li2008TreatmentTable). OLS4 not searched for an existing term; queries to run before merging: head roll, head tilt, head orientation, head position. Under treatment (EMPTY:0000189). Steve Van Hooser, 2026-12-09.")
 AnnotationAssertion(rdfs:label obo:EMPTY_0000550 "treatment: head roll for imaging"@en)
 SubClassOf(obo:EMPTY_0000550 obo:EMPTY_0000189)
+
+# Class: obo:EMPTY_0000551 (treatment: visual stimulation direction of motion)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000551 "A direction of motion of the visual stimulus that was used for a visual stimulation treatment, such as training with drifting gratings. The direction is given in the subject's frame of reference, that is, relative to the subject's head, after taking into account any roll of the head relative to the display (provided in compass degrees: 0 is upward for the subject, 90 is rightward for the subject, increasing clockwise from the subject's point of view)")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000551 "Accompanies a visual stimulation treatment such as EMPTY:0000199 (grating direction-of-motion visual stimulation). A stimulus that moved back and forth along one axis is described by two instances of this treatment, one for each direction. If the head was rolled (EMPTY:0000550), the direction relative to the subject is the direction on the display minus the head roll. Used by ndi.setup.conv.vhlab.importLi2008Experiment (NDI-matlab, li2008TreatmentTable) for the motion training of Li, Van Hooser, Mazurek, White and Fitzpatrick (2008) Nature 456:952-956. OLS4 not searched for an existing term; queries to run before merging: direction of motion, stimulus direction, motion direction. Under treatment (EMPTY:0000189). Steve Van Hooser, 2026-12-09.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000551 "treatment: visual stimulation direction of motion"@en)
+SubClassOf(obo:EMPTY_0000551 obo:EMPTY_0000189)
 
 )
