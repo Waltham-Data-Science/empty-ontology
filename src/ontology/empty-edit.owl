@@ -286,6 +286,7 @@ Declaration(Class(obo:EMPTY_0000258))
 Declaration(Class(obo:EMPTY_0000406))
 Declaration(Class(obo:EMPTY_0000407))
 Declaration(Class(obo:EMPTY_0000549))
+Declaration(Class(obo:EMPTY_0000550))
 Declaration(Class(obo:format_1929))
 Declaration(Class(obo:NCBITaxon:637912))
 Declaration(Class(obo:NCIT_C14240))
@@ -2026,5 +2027,12 @@ AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000549 "Training was provided for
 AnnotationAssertion(rdfs:comment obo:EMPTY_0000549 "The flash training of Li, Van Hooser, Mazurek, White and Fitzpatrick (2008) Nature 456:952-956, the control for the motion training described by EMPTY:0000199: the same schedule of stimulation, but the grating did not drift, its contrast was modulated sinusoidally between the grating and a gray screen, and its spatial phase was chosen at random for each stimulus. Used by ndi.setup.conv.vhlab.importLi2008Experiment (NDI-matlab, li2008TreatmentTable). OLS4 not yet searched for an existing term (the search could not be run when the term was written); queries to run before merging: flashed grating, counterphase grating, contrast-reversing grating, visual stimulation. Under treatment (EMPTY:0000189), beside EMPTY:0000199. The ID follows the highest ID in use on any branch (EMPTY_0000547 on V2; EMPTY_0000548 was minted and then parked there, so it is skipped). Steve Van Hooser, 2026-12-08.")
 AnnotationAssertion(rdfs:label obo:EMPTY_0000549 "treatment: flashed grating visual stimulation"@en)
 SubClassOf(obo:EMPTY_0000549 obo:EMPTY_0000189)
+
+# Class: obo:EMPTY_0000550 (treatment: head roll for imaging)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000550 "The subject's head was held rolled about its rostral-caudal axis during the experiment, for example so that the imaged region of cortex was horizontal (provided in degrees, positive for a roll that is clockwise from the subject's point of view)")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000550 "Records the roll of the head relative to upright so that angles of visual stimuli given in monitor coordinates can be converted to angles relative to the subject: with compass angles, angle relative to the subject = angle on the monitor - head roll. In the two-photon imaging experiments of Li, Van Hooser, Mazurek, White and Fitzpatrick (2008) Nature 456:952-956, ferrets imaged in left visual cortex had a head roll of +45 degrees and ferrets imaged in right visual cortex a head roll of -45 degrees. Used by ndi.setup.conv.vhlab.importLi2008Experiment (NDI-matlab, li2008TreatmentTable). OLS4 not searched for an existing term; queries to run before merging: head roll, head tilt, head orientation, head position. Under treatment (EMPTY:0000189). Steve Van Hooser, 2026-12-09.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000550 "treatment: head roll for imaging"@en)
+SubClassOf(obo:EMPTY_0000550 obo:EMPTY_0000189)
 
 )
