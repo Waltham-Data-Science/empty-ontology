@@ -1,4 +1,7 @@
 http://edamontology.org/format_1915
 http://edamontology.org/format_1929
+http://edamontology.org/format_2330
 http://edamontology.org/format_2333
+http://edamontology.org/format_3475
+http://edamontology.org/format_3626
 http://edamontology.org/format_3915

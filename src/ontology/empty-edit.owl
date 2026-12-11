@@ -33,7 +33,10 @@ Annotation(owl:versionInfo "Release 2025-07-10")
 
 Declaration(Class(<http://edamontology.org/format_1915>))
 Declaration(Class(<http://edamontology.org/format_1929>))
+Declaration(Class(<http://edamontology.org/format_2330>))
 Declaration(Class(<http://edamontology.org/format_2333>))
+Declaration(Class(<http://edamontology.org/format_3475>))
+Declaration(Class(<http://edamontology.org/format_3626>))
 Declaration(Class(<http://edamontology.org/format_3915>))
 Declaration(Class(obo:CHEBI_131527))
 Declaration(Class(obo:COB_0000110))
@@ -575,6 +578,46 @@ Declaration(Class(obo:EMPTY_0000544))
 Declaration(Class(obo:EMPTY_0000545))
 Declaration(Class(obo:EMPTY_0000546))
 Declaration(Class(obo:EMPTY_0000547))
+Declaration(Class(obo:EMPTY_0000548))
+Declaration(Class(obo:EMPTY_0000549))
+Declaration(Class(obo:EMPTY_0000550))
+Declaration(Class(obo:EMPTY_0000551))
+Declaration(Class(obo:EMPTY_0000552))
+Declaration(Class(obo:EMPTY_0000553))
+Declaration(Class(obo:EMPTY_0000554))
+Declaration(Class(obo:EMPTY_0000555))
+Declaration(Class(obo:EMPTY_0000556))
+Declaration(Class(obo:EMPTY_0000557))
+Declaration(Class(obo:EMPTY_0000558))
+Declaration(Class(obo:EMPTY_0000559))
+Declaration(Class(obo:EMPTY_0000560))
+Declaration(Class(obo:EMPTY_0000561))
+Declaration(Class(obo:EMPTY_0000562))
+Declaration(Class(obo:EMPTY_0000563))
+Declaration(Class(obo:EMPTY_0000564))
+Declaration(Class(obo:EMPTY_0000565))
+Declaration(Class(obo:EMPTY_0000566))
+Declaration(Class(obo:EMPTY_0000567))
+Declaration(Class(obo:EMPTY_0000568))
+Declaration(Class(obo:EMPTY_0000569))
+Declaration(Class(obo:EMPTY_0000570))
+Declaration(Class(obo:EMPTY_0000571))
+Declaration(Class(obo:EMPTY_0000572))
+Declaration(Class(obo:EMPTY_0000573))
+Declaration(Class(obo:EMPTY_0000574))
+Declaration(Class(obo:EMPTY_0000575))
+Declaration(Class(obo:EMPTY_0000576))
+Declaration(Class(obo:EMPTY_0000577))
+Declaration(Class(obo:EMPTY_0000578))
+Declaration(Class(obo:EMPTY_0000579))
+Declaration(Class(obo:EMPTY_0000580))
+Declaration(Class(obo:EMPTY_0000581))
+Declaration(Class(obo:EMPTY_0000582))
+Declaration(Class(obo:EMPTY_0000583))
+Declaration(Class(obo:EMPTY_0000584))
+Declaration(Class(obo:EMPTY_0000585))
+Declaration(Class(obo:EMPTY_0000586))
+Declaration(Class(obo:EMPTY_0000587))
 Declaration(Class(obo:MCO_0000030))
 Declaration(Class(obo:MCO_0000059))
 Declaration(Class(obo:NCBITaxon_637912))
@@ -657,6 +700,7 @@ Declaration(ObjectProperty(obo:EMPTY_0000381))
 Declaration(ObjectProperty(obo:EMPTY_0000382))
 Declaration(ObjectProperty(obo:EMPTY_0000386))
 Declaration(ObjectProperty(obo:EMPTY_0000440))
+Declaration(AnnotationProperty(<http://edamontology.org/file_extension>))
 Declaration(AnnotationProperty(obo:OMO_0003000))
 Declaration(AnnotationProperty(obo:OMO_0003008))
 Declaration(AnnotationProperty(dcterms:description))
@@ -669,6 +713,11 @@ Declaration(AnnotationProperty(oboInOwl:hasSynonymType))
 ############################
 #   Annotation Properties
 ############################
+
+# Annotation Property: <http://edamontology.org/file_extension> (File extension)
+
+AnnotationAssertion(rdfs:comment <http://edamontology.org/file_extension> "EDAM's annotation property for the usual file extensions of a format (separated by bar, without a dot prefix), declared here so that an EMPTY format term can record its extension as EDAM's own format terms do. Declared for EMPTY:0000549 Intan RHD format. Source: did-schema did_v2_go_forward_class_audit.md [Intan RHD format term] (Jess Haley, 2026-12-11).")
+AnnotationAssertion(rdfs:label <http://edamontology.org/file_extension> "File extension")
 
 # Annotation Property: obo:OMO_0003000 (abbreviation)
 
@@ -738,8 +787,8 @@ AnnotationAssertion(rdfs:label obo:EMPTY_0000386 "orthologous gene mapping"@en)
 
 # Object Property: obo:EMPTY_0000440 (temporally aligned with)
 
-AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000440 "A relation between two time references in which the times of the first are mapped onto the times of the second by a clock alignment.")
-AnnotationAssertion(rdfs:comment obo:EMPTY_0000440 "The node of the did-schema relation clock_alignment (from the timeline mapped from, input_id, to the timeline mapped to, output_id; both relative time references). Not symmetric: the mapping has a direction. No ontology relation found (OLS4, 2026-11-10, property search; queries temporally aligned with: 0 hits, clock alignment: 0 hits, time alignment: 0 hits, aligned with, temporally related to, synchronized with): RO temporally related to (RO:0002222) and its Allen relations such as simultaneous with (RO:0002082) hold between occurrents, and a time reference is not one; RO aligned with (RO:0002001) is an undefined spatial relation marked for possible obsoletion; RO is sequentially aligned with (RO:0002521) relates sequences. No parent. Source: Jess Haley, 2026-11-10 [culture and alignment nodes], did-schema did_v2_go_forward_class_audit.md.")
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000440 "A relation in which times on the clock of the first are mapped onto times on the clock of the second.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000440 "Definition widened on 2026-12-11 from \"A relation between two time references in which the times of the first are mapped onto the times of the second by a clock alignment\", so that the relation also holds between two rigs (data acquisition system devices) whose clocks are aligned: did-schema did_v2_go_forward_class_audit.md [clock alignment terms] (Jess Haley, 2026-12-11), under [rig clock alignment shape]; no \"clock aligned with\" term is minted. The rig relation (a directed_relation, device to device) takes its method term from shared recording file clock alignment (EMPTY:0000557) or synchronization file clock alignment (EMPTY:0000558). Tracked in did-schema #414. Before: The node of the did-schema relation clock_alignment (from the timeline mapped from, input_id, to the timeline mapped to, output_id; both relative time references). Not symmetric: the mapping has a direction. No ontology relation found (OLS4, 2026-11-10, property search; queries temporally aligned with: 0 hits, clock alignment: 0 hits, time alignment: 0 hits, aligned with, temporally related to, synchronized with): RO temporally related to (RO:0002222) and its Allen relations such as simultaneous with (RO:0002082) hold between occurrents, and a time reference is not one; RO aligned with (RO:0002001) is an undefined spatial relation marked for possible obsoletion; RO is sequentially aligned with (RO:0002521) relates sequences. No parent. Source: Jess Haley, 2026-11-10 [culture and alignment nodes], did-schema did_v2_go_forward_class_audit.md.")
 AnnotationAssertion(rdfs:label obo:EMPTY_0000440 "temporally aligned with"@en)
 
 
@@ -4780,5 +4829,288 @@ AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000547 "A spatial luminance profi
 AnnotationAssertion(rdfs:comment obo:EMPTY_0000547 "A value of spatial waveform (EMPTY:0000502), to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim code imageType 8 (vhlab-NewStim-matlab 0ae6822). The Movie path ignores `barColor`. No ontology term found (OLS4, 2026-12-04; queries bump profile, bump: no term with this meaning); no Wikidata search is recorded for this value. Source: did-schema did_v2_go_forward_class_audit.md [glider, order, figure and bar profile values], [parents of the stimulus setting terms] (Jess Haley, 2026-12-07); label and definition as decided. Under spatial waveform (EMPTY:0000502), the setting it is a value of ([parents of the stimulus setting terms]). Tracked in did-schema #89.")
 AnnotationAssertion(rdfs:label obo:EMPTY_0000547 "bump profile"@en)
 SubClassOf(obo:EMPTY_0000547 obo:EMPTY_0000502)
+
+# Class: obo:EMPTY_0000548 (epoch file format)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000548 "The format of one kind of file that the epochs of a data acquisition system contain.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000548 "Used as the `variable` of a rig `device`'s epoch file format assertions (one per kind of file its epochs contain). No ontology term found (OLS4, 2026-12-11; queries acquisition data format, recording format, data acquisition file format, raw data format, recording file format: no term for the property, as the decision records). It replaces the drafted 'output file format': a rig's epochs also hold files the rig did not write, such as a stimulus program's stims.mat. Source: did-schema did_v2_go_forward_class_audit.md [epoch file format variable] (2026-12-11), [rig output file format assertions] (2026-12-11), decided by Jess Haley; label and definition as decided. Under categorical identifier (EMPTY:0000084), as decided ([grating defined; stims.mat start; four parents], Jess Haley, 2026-12-11). Tracked in did-schema #414.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000548 "epoch file format"@en)
+SubClassOf(obo:EMPTY_0000548 obo:EMPTY_0000084)
+
+# Class: obo:EMPTY_0000549 (Intan RHD format)
+
+AnnotationAssertion(<http://edamontology.org/file_extension> obo:EMPTY_0000549 "rhd")
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000549 "A binary recording file format of Intan Technologies whose files begin with the Standard Intan RHD Header, written by Intan RHD recording controllers and interface boards.")
+AnnotationAssertion(oboInOwl:hasExactSynonym obo:EMPTY_0000549 "rhd"@en)
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000549 "Used as the `term` of a rig's epoch file format assertion (the B, Dab and 20211116 rigs read by ndi.daq.reader.mfdaq.intan). Definition from Intan Technologies, 'Application Note: Data File Formats'. openMINDS content type application/vnd.intan.technology (fileExtension .rhd and .rhs) covers both RHD and RHS files and is broader, so it is not this term's parent or equivalent (an openMINDS content type is an instance, not a class). The extension is recorded with EDAM's file_extension annotation and as the exact synonym 'rhd', as decided. Source: did-schema did_v2_go_forward_class_audit.md [Intan RHD format term] (2026-12-11), decided by Jess Haley; label and definition as decided. Under Binary format (EDAM:format_2333), as decided. Tracked in did-schema #414.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000549 "Intan RHD format"@en)
+SubClassOf(obo:EMPTY_0000549 <http://edamontology.org/format_2333>)
+
+# Class: obo:EMPTY_0000550 (VH-Lab reference list format)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000550 "A tab-separated text format, with the header row name, ref, type, that lists the signals acquired in one epoch of a VH-Lab recording: one row per signal, giving its name, its reference number and its record type.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000550 "Used as the `term` of a rig's epoch file format assertion for reference.txt (vhlab-toolbox-matlab reference_txt.m; written by vhlab-RunExperiment-matlab RunScriptRemote.m). No ontology term found (OLS4, 2026-12-11; queries channel map, probe map, electrode map, channel grouping, and the 425 openMINDS content types: no term with this meaning, as the decision records). No file_extension and no extension synonym: its files carry only the generic .txt extension, which the parent format carries ([rig file questions settled]). Source: did-schema did_v2_go_forward_class_audit.md [VH-Lab and NDI probe list formats] (2026-12-11), decided by Jess Haley; label and definition as decided. Under TSV (EDAM:format_3475), as decided. Tracked in did-schema #414.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000550 "VH-Lab reference list format"@en)
+SubClassOf(obo:EMPTY_0000550 <http://edamontology.org/format_3475>)
+
+# Class: obo:EMPTY_0000551 (VH-Lab channel grouping format)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000551 "A tab-separated text format, with the header row name, ref, channel_list, that assigns the channels of a recording to the name and reference number pairs of a VH-Lab reference list: one row per pair, with its channel numbers written as a MATLAB vector such as [1 2].")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000551 "Used as the `term` of a rig's epoch file format assertion for vhintan_channelgrouping.txt and vhspike2_channelgrouping.txt (read by one branch of NDI epochprobemap_daqsystem_vhlab.m). No ontology term found (OLS4, 2026-12-11; queries channel map, probe map, electrode map, channel grouping, and the 425 openMINDS content types: no term with this meaning, as the decision records). No file_extension and no extension synonym: its files carry only the generic .txt extension, which the parent format carries ([rig file questions settled]). Source: did-schema did_v2_go_forward_class_audit.md [VH-Lab and NDI probe list formats] (2026-12-11), decided by Jess Haley; label and definition as decided. Under TSV (EDAM:format_3475), as decided. Tracked in did-schema #414.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000551 "VH-Lab channel grouping format"@en)
+SubClassOf(obo:EMPTY_0000551 <http://edamontology.org/format_3475>)
+
+# Class: obo:EMPTY_0000552 (NDI epoch probe map format)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000552 "A tab-separated text format, with the header row name, reference, type, devicestring, subjectstring, that lists the probes recorded in one epoch: one row per probe, giving its name, reference number and probe type, the acquisition system channels it was recorded on, and its subject's local identifier or document identifier.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000552 "Used as the `term` of a rig's epoch file format assertion for <stem>.epochprobemap.txt (NDI +epoch/epochprobemap_daqsystem.m). No ontology term found (OLS4, 2026-12-11; queries channel map, probe map, electrode map, channel grouping, and the 425 openMINDS content types: no term with this meaning, as the decision records). No file_extension and no extension synonym: its files carry only the generic .txt extension, which the parent format carries ([rig file questions settled]). Source: did-schema did_v2_go_forward_class_audit.md [VH-Lab and NDI probe list formats] (2026-12-11), decided by Jess Haley; label and definition as decided. Under TSV (EDAM:format_3475), as decided. Tracked in did-schema #414.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000552 "NDI epoch probe map format"@en)
+SubClassOf(obo:EMPTY_0000552 <http://edamontology.org/format_3475>)
+
+# Class: obo:EMPTY_0000553 (VH-Lab stimulus trigger times format)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000553 "A text format of the stimulus triggers recorded in one epoch: one line per stimulus presentation, holding the stimulus code (the stimulus number modulo 256), the onset time in seconds and the times of the display frame triggers during that presentation, separated by spaces.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000553 "Used as the `term` of the stimulus rig's epoch file format assertion for stimtimes.txt (written by vhlab-Spike2Scripts-Spike2 vhlab_spike2_v10.s2s and vhlab-library-matlab write_stimtimes_txt.m; read by NDI vhlabvisspike2.m). No file_extension and no extension synonym: its files carry only the generic .txt extension, which the parent format carries ([rig file questions settled]). Checked against its writer and NDI's reader, as the decision records. Source: did-schema did_v2_go_forward_class_audit.md [VH-Lab stimulus file formats] (2026-12-11), decided by Jess Haley; label and definition as decided. Under Textual format (EDAM:format_2330), as decided. Tracked in did-schema #414.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000553 "VH-Lab stimulus trigger times format"@en)
+SubClassOf(obo:EMPTY_0000553 <http://edamontology.org/format_2330>)
+
+# Class: obo:EMPTY_0000554 (VH-Lab vertical blanking times format)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000554 "A text format of the times, in seconds and separated by white space, of every vertical blanking (refresh) of the stimulus monitor recorded in one epoch.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000554 "Used as the `term` of the stimulus rig's epoch file format assertion for verticalblanking.txt (read by NDI vhlabvisspike2.m). No file_extension and no extension synonym: its files carry only the generic .txt extension, which the parent format carries ([rig file questions settled]). Checked against its writer and NDI's reader, as the decision records. Source: did-schema did_v2_go_forward_class_audit.md [VH-Lab stimulus file formats] (2026-12-11), decided by Jess Haley; label and definition as decided. Under Textual format (EDAM:format_2330), as decided. Tracked in did-schema #414.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000554 "VH-Lab vertical blanking times format"@en)
+SubClassOf(obo:EMPTY_0000554 <http://edamontology.org/format_2330>)
+
+# Class: obo:EMPTY_0000555 (linear clock mapping text format)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000555 "A text format of two numbers separated by white space, a shift and then a scale, that map times on the clock of one recording to times on the clock of another: the second time is the shift plus the scale times the first.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000555 "Used as the `term` of the Intan rig's epoch file format assertion for its clock file vhintan_intan2spike2time.txt (written by vhintan_sync2spike2.m; read by NDI's generic ndi.time.syncrule.filefind); B's 13 sessions each hold a filefind syncrule naming it. No file_extension and no extension synonym ([rig file questions settled]). Source: did-schema did_v2_go_forward_class_audit.md [rig clock alignment shape] (2026-12-11), decided by Jess Haley; label and definition as decided. Under Textual format (EDAM:format_2330), as decided ([grating defined; stims.mat start; four parents], Jess Haley, 2026-12-11). Tracked in did-schema #414.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000555 "linear clock mapping text format"@en)
+SubClassOf(obo:EMPTY_0000555 <http://edamontology.org/format_2330>)
+
+# Class: obo:EMPTY_0000556 (Dabrowska lab MAT layout)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000556 "A layout of a recording in a MATLAB MAT file used by the Dabrowska lab: a variable Pars that holds the trigger time, duration and sampling rate of each step of the recording, and variables inputData and outputData that hold the recorded input and output signals of each step, one column per step.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000556 "Used as the format of the Dab rig's (.+)\\.mat files (epoch file format assertion). Checked against NDR-matlab fa61378 +ndr/+format/+dabrowska/read.m (required variables Pars, inputData, outputData; required Pars fields triggerTime, stepsNo, duration, sampleRate; step i read as inputData(:,i)); the lab's writer was not found. No file_extension and no extension synonym ([rig file questions settled]). Source: did-schema did_v2_go_forward_class_audit.md [image formats are the EDAM rows; Dab MAT layout] (2026-12-11), decided by Jess Haley; label and definition as decided. Under MAT (EDAM:format_3626), as decided. Tracked in did-schema #414.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000556 "Dabrowska lab MAT layout"@en)
+SubClassOf(obo:EMPTY_0000556 <http://edamontology.org/format_3626>)
+
+# Class: obo:EMPTY_0000557 (shared recording file clock alignment)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000557 "A data transformation that maps times on one device's clock onto another's unchanged, with no shift or scaling, for an epoch of each device when the two epochs share at least a set number of recording files.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000557 "Used as the `method.term` of the rig-to-rig 'temporally aligned with' (EMPTY:0000440) relation migrated from a v1 ndi.time.syncrule.filematch rule; its setting is the parameter minimum matching file paths (EMPTY:0000431). Corpus counts in the decision: filematch and filefind sync rules 1/13/13/0/1/32 and 1/13/13/0/0/32 in 20211116/B/Dab/JH/PRED/Soph. Source: did-schema did_v2_go_forward_class_audit.md [clock alignment terms] (2026-12-11), [rig clock alignment shape] (2026-12-11), decided by Jess Haley; label and definition as decided. Under data transformation (OBI:0200000), as decided. Tracked in did-schema #414.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000557 "shared recording file clock alignment"@en)
+SubClassOf(obo:EMPTY_0000557 obo:OBI_0200000)
+
+# Class: obo:EMPTY_0000558 (synchronization file clock alignment)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000558 "A data transformation that maps times on one device's clock onto another's by a shift and a scale read from a synchronization file stored with the first device's epoch.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000558 "Used as the `method.term` of the rig-to-rig 'temporally aligned with' (EMPTY:0000440) relation migrated from a v1 ndi.time.syncrule.filefind rule (which reads the file from daqsystem1's epoch); its setting is the parameter minimum matching file paths (EMPTY:0000431). Corpus counts in the decision: filematch and filefind sync rules 1/13/13/0/1/32 and 1/13/13/0/0/32 in 20211116/B/Dab/JH/PRED/Soph. Source: did-schema did_v2_go_forward_class_audit.md [clock alignment terms] (2026-12-11), [rig clock alignment shape] (2026-12-11), decided by Jess Haley; label and definition as decided. Under data transformation (OBI:0200000), as decided. Tracked in did-schema #414.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000558 "synchronization file clock alignment"@en)
+SubClassOf(obo:EMPTY_0000558 obo:OBI_0200000)
+
+# Class: obo:EMPTY_0000559 (animation type)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000559 "A setting of a periodic visual stimulus that says how its pattern changes over the course of a presentation.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000559 "A stimulus setting (T25) written by the NDI-matlab stimulus recipe for the v1 NewStim periodicstim field animType; its values are Uniform (NCIT:C73944), square wave, sine wave, sawtooth wave (Wikidata) and drifting motion. No ontology term found (OLS4 'animation type': 36 hits, all unrelated). Corpus uses (20211116/B/Dab/Soph): 224/51,133/51,133/14,292. Definition checked against VH-Lab/vhlab-NewStim-matlab 0ae6822 @periodicstim/animate.m. Source: did-schema did_v2_go_forward_class_audit.md [animation and flicker definitions] (2026-12-11), [grating and bar setting rows] (2026-12-07), [parents of the stimulus setting terms] (2026-12-07), decided by Jess Haley; label and definition as decided. Under categorical identifier (EMPTY:0000084), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000559 "animation type"@en)
+SubClassOf(obo:EMPTY_0000559 obo:EMPTY_0000084)
+
+# Class: obo:EMPTY_0000560 (drifting motion)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000560 "A temporal course in which a stimulus pattern moves steadily across its region, perpendicular to its orientation, at the stimulus's temporal frequency.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000560 "A value of animation type (EMPTY:0000559) for the v1 NewStim code animType 4 (VH-Lab/vhlab-NewStim-matlab 0ae6822 @periodicstim/animate.m lines 67-73). No ontology term found (OLS4 'drifting grating': 0 hits). Corpus uses (20211116/B/Dab/Soph): 224/7,809/7,809/14,292. Source: did-schema did_v2_go_forward_class_audit.md [animation and flicker definitions] (2026-12-11), [animation and flicker values] (2026-12-07), [parents of the stimulus setting terms] (2026-12-07), decided by Jess Haley; label and definition as decided. Under animation type (EMPTY:0000559), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000560 "drifting motion"@en)
+SubClassOf(obo:EMPTY_0000560 obo:EMPTY_0000559)
+
+# Class: obo:EMPTY_0000561 (flicker type)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000561 "A setting of a flickering visual stimulus that says which two images its flicker alternates between.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000561 "A stimulus setting (T26) written by the NDI-matlab stimulus recipe for the v1 NewStim periodicstim field flickerType (VH-Lab/vhlab-NewStim-matlab 0ae6822 @periodicstim/animate.m line 22). No ontology term found (OLS4 'flicker type': 0 hits). Corpus uses (20211116/B/Dab/Soph): 224/51,133/51,133/14,292. Source: did-schema did_v2_go_forward_class_audit.md [animation and flicker definitions] (2026-12-11), [grating and bar setting rows] (2026-12-07), [parents of the stimulus setting terms] (2026-12-07), decided by Jess Haley; label and definition as decided. Under categorical identifier (EMPTY:0000084), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000561 "flicker type"@en)
+SubClassOf(obo:EMPTY_0000561 obo:EMPTY_0000084)
+
+# Class: obo:EMPTY_0000562 (pattern-background flicker)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000562 "A flicker sequence that alternates between a stimulus pattern and its uniform background.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000562 "A value of flicker type (EMPTY:0000561) for the v1 NewStim code flickerType 0 (VH-Lab/vhlab-NewStim-matlab 0ae6822 @periodicstim/animate.m line 22, loadstim.m lines 210-219). Corpus uses measured on 2026-12-11 from the corpus zips (flickerType values in stimulus parameters, 20211116/B/Dab/Soph): 224/42,167/42,167/14,292. Source: did-schema did_v2_go_forward_class_audit.md [animation and flicker values] (2026-12-07), [animation and flicker definitions] (2026-12-11), [parents of the stimulus setting terms] (2026-12-07), decided by Jess Haley; label and definition as decided. Under flicker type (EMPTY:0000561), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000562 "pattern-background flicker"@en)
+SubClassOf(obo:EMPTY_0000562 obo:EMPTY_0000561)
+
+# Class: obo:EMPTY_0000563 (reversed pattern-background flicker)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000563 "A flicker sequence that alternates between the contrast-reversed stimulus pattern and its uniform background.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000563 "A value of flicker type (EMPTY:0000561) for the v1 NewStim code flickerType 1 (VH-Lab/vhlab-NewStim-matlab 0ae6822 @periodicstim/animate.m line 22, loadstim.m lines 210-219). Note: the Movie path does not reverse a drifting grating. Corpus uses measured on 2026-12-11 from the corpus zips (flickerType values in stimulus parameters, 20211116/B/Dab/Soph): 0/8,630/8,630/0. Source: did-schema did_v2_go_forward_class_audit.md [animation and flicker values] (2026-12-07), [animation and flicker definitions] (2026-12-11), [parents of the stimulus setting terms] (2026-12-07), decided by Jess Haley; label and definition as decided. Under flicker type (EMPTY:0000561), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000563 "reversed pattern-background flicker"@en)
+SubClassOf(obo:EMPTY_0000563 obo:EMPTY_0000561)
+
+# Class: obo:EMPTY_0000564 (counterphase flicker)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000564 "A flicker sequence that alternates between a stimulus pattern and its contrast-reversed pattern.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000564 "A value of flicker type (EMPTY:0000561) for the v1 NewStim code flickerType 2 (VH-Lab/vhlab-NewStim-matlab 0ae6822 @periodicstim/animate.m line 22). No ontology term found (OLS4 'counterphase', 'counterphase flicker': 0 hits). 'counterphase' alone also names a counterphase grating, so it is not a synonym. Corpus uses (20211116/B/Dab/Soph): 0/336/336/0. Source: did-schema did_v2_go_forward_class_audit.md [animation and flicker definitions] (2026-12-11), [animation and flicker values] (2026-12-07), [parents of the stimulus setting terms] (2026-12-07), decided by Jess Haley; label and definition as decided. Under flicker type (EMPTY:0000561), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000564 "counterphase flicker"@en)
+SubClassOf(obo:EMPTY_0000564 obo:EMPTY_0000561)
+
+# Class: obo:EMPTY_0000565 (aperture alignment)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000565 "A setting of a visual stimulus that says what the axes of its aperture are aligned with: the display, or the stimulus's orientation.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000565 "A stimulus setting written by the NDI-matlab stimulus recipe from the v1 NewStim code windowShape (VH-Lab/vhlab-NewStim-matlab 0ae6822 @periodicstim/makeclippingrgn.m). No ontology term found (OLS4 'aperture alignment': 0 hits). Corpus uses (20211116/B/Dab/Soph): 234/51,133/51,133/14,292. Source: did-schema did_v2_go_forward_class_audit.md [aperture alignment definitions] (2026-12-11), [aperture shape split three ways] (2026-12-07), [parents of the stimulus setting terms] (2026-12-07), decided by Jess Haley; label and definition as decided. Under categorical identifier (EMPTY:0000084), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000565 "aperture alignment"@en)
+SubClassOf(obo:EMPTY_0000565 obo:EMPTY_0000084)
+
+# Class: obo:EMPTY_0000566 (screen-aligned)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000566 "An aperture alignment in which the axes of the aperture are parallel to the edges of the display, whatever the stimulus's orientation.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000566 "A value of aperture alignment (EMPTY:0000565) for the v1 NewStim codes windowShape 0-1 (VH-Lab/vhlab-NewStim-matlab 0ae6822 @periodicstim/makeclippingrgn.m). Corpus uses (20211116/B/Dab/Soph): 234/33,681/33,681/14,292. Source: did-schema did_v2_go_forward_class_audit.md [aperture alignment definitions] (2026-12-11), [aperture shape split three ways] (2026-12-07), [parents of the stimulus setting terms] (2026-12-07), decided by Jess Haley; label and definition as decided. Under aperture alignment (EMPTY:0000565), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000566 "screen-aligned"@en)
+SubClassOf(obo:EMPTY_0000566 obo:EMPTY_0000565)
+
+# Class: obo:EMPTY_0000567 (orientation-aligned)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000567 "An aperture alignment in which the aperture turns with the stimulus's orientation, so that its axes keep one angle to the pattern at every orientation.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000567 "A value of aperture alignment (EMPTY:0000565) for the v1 NewStim codes windowShape 2-3 and 6-8 (VH-Lab/vhlab-NewStim-matlab 0ae6822 @periodicstim/makeclippingrgn.m; NewStim turns the aperture with the stimulus's angle whatever its pattern, and B's 17,260 code-2 stimuli are bars). Codes 6-7 record this value, the Movie path's reading; the color-table path drew 6-7 square to the screen and has no code 8. Renamed from the decided 'grating-aligned' by [aperture alignment definitions]. Corpus uses (20211116/B/Dab/Soph): 0/17,452/17,452/0. Source: did-schema did_v2_go_forward_class_audit.md [aperture alignment definitions] (2026-12-11), [aperture shape split three ways] (2026-12-07), [parents of the stimulus setting terms] (2026-12-07), decided by Jess Haley; label and definition as decided. Under aperture alignment (EMPTY:0000565), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000567 "orientation-aligned"@en)
+SubClassOf(obo:EMPTY_0000567 obo:EMPTY_0000565)
+
+# Class: obo:EMPTY_0000568 (central region removed)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000568 "A setting of a visual stimulus aperture that says whether a central region of the aperture is cut out, so that the stimulus is not shown there.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000568 "A logical stimulus setting written by the NDI-matlab stimulus recipe, true only for the v1 NewStim codes windowShape 6-7 (VH-Lab/vhlab-NewStim-matlab 0ae6822 @periodicstim/makeclippingrgn.m); the size of the removed region stays in the v1 aperture field. The 2026-12-10 draft of these terms (posted on did-schema#89) found no existing term with this meaning. Source: did-schema did_v2_go_forward_class_audit.md [aperture alignment definitions] (2026-12-11), [aperture shape split three ways] (2026-12-07), decided by Jess Haley; label and definition as decided. Under flag (EMPTY:0000085), as decided ([grating defined; stims.mat start; four parents], Jess Haley, 2026-12-11). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000568 "central region removed"@en)
+SubClassOf(obo:EMPTY_0000568 obo:EMPTY_0000085)
+
+# Class: obo:EMPTY_0000569 (line stimulus offset from receptive field center)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000569 "The signed distance of the center of a line-shaped visual stimulus from the center of a receptive field, measured along the direction perpendicular to the line's long axis.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000569 "A stimulus setting (T72) for the v1 NewStim field periodicstim lineoffset (B; written by vhlab-RunExperiment-matlab makelineweighting.m and makelongpositiontuning.m). No ontology term found (OLS4, 2026-12-04, 30 queries; 2026-12-10 'line offset': 0 hits). Wikidata 'depth offset': 0 items; Wikidata 'binocular disparity' gives Q11681118, a depth cue, a different meaning (rechecked 2026-12-11). Spelled 'center' (US), as the other stimulus terms ([offset terms minted and color range unit] item 2). Corpus uses (20211116/B/Dab/Soph): 0/17,260/17,260/0. Source: did-schema did_v2_go_forward_class_audit.md [offset terms minted and color range unit] (2026-12-11), [B line offset and depth offset terms] (2026-12-04), decided by Jess Haley; label and definition as decided. Under distance (PATO:0000040), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000569 "line stimulus offset from receptive field center"@en)
+SubClassOf(obo:EMPTY_0000569 obo:PATO_0000040)
+
+# Class: obo:EMPTY_0000570 (stereoscopic depth offset from screen plane)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000570 "The signed distance along the line of sight between the plane of a display screen and the point at which a stimulus shown separately to the two eyes appears, positive behind the screen and negative in front of it.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000570 "A stimulus setting (T73) for the v1 field disparity on stimuli written by vhlab-RunExperiment-matlab makebardisparity.m (through vhlab-toolbox stereopoint.m, in cm); not mapped by field name. No ontology term found (OLS4, 2026-12-04; 2026-12-10 'stereoscopic depth': 1 hit, mesh:D003867 Depth Perception). Wikidata, rechecked 2026-12-11: Q11681118 'binocular disparity' is a depth cue, a different meaning; Q7611257 'Stereoscopic Depth Rendition' has no description and its article is about depth reproduction, a ratio; 'depth offset' has no hits. Corpus uses (20211116/B/Dab/Soph): 0/473/473/0. Source: did-schema did_v2_go_forward_class_audit.md [offset terms minted and color range unit] (2026-12-11), [B line offset and depth offset terms] (2026-12-04), decided by Jess Haley; label and definition as decided. Under distance (PATO:0000040), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000570 "stereoscopic depth offset from screen plane"@en)
+SubClassOf(obo:EMPTY_0000570 obo:PATO_0000040)
+
+# Class: obo:EMPTY_0000571 (fraction of the low-to-high color range)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000571 "A unit of a level given as the fraction of the way from a pattern's low color, at 0, to its high color, at 1.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000571 "Used as the unit the NDI-matlab stimulus recipe writes on a periodicstim or imagebufferstim background, a one-number backdrop and bar color; the value is stored as written, not converted to a color. No existing unit has this meaning: its 0 and 1 are the stimulus's own low and high colors (chromlow, chromhigh). Corpus uses (20211116/B/Dab/Soph): 234/51,133/51,133/14,292 documents. Source: did-schema did_v2_go_forward_class_audit.md [offset terms minted and color range unit] (2026-12-11), [display region and color rows] (2026-12-07), [grating and bar setting rows] (2026-12-07), decided by Jess Haley; label and definition as decided. Under Unit of Measure (NCIT:C25709), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000571 "fraction of the low-to-high color range"@en)
+SubClassOf(obo:EMPTY_0000571 obo:NCIT_C25709)
+
+# Class: obo:EMPTY_0000572 (grid square flash)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000572 "A visual stimulus in which the squares of an imaginary grid on the display are shown one at a time in a highlight color against the background.")
+AnnotationAssertion(oboInOwl:hasRelatedSynonym obo:EMPTY_0000572 "sparse noise"@en)
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000572 "Used as the `method.term` of a stimulus method for the v1 NewStim blinkingstim (VH-Lab/vhlab-NewStim-matlab 0ae6822 class help); its order stays the presentation order parameter, and 'sparse noise' and 'sequential grid flash' are not minted as kinds. Wikidata searched 2026-12-11 (EntitySearch, the wbsearchentities backend, through query.wikidata.org because www.wikidata.org answered HTTP 429): 'grid square flash' 0 items; 'sparse noise' 1 item, Q64017135, a scholarly article. Corpus uses: B 129, Dab 129. Source: did-schema did_v2_go_forward_class_audit.md [stimulus kinds defined] (2026-12-11), decided by Jess Haley; label and definition as decided. Under Stimulation (NCIT:C61406), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000572 "grid square flash"@en)
+SubClassOf(obo:EMPTY_0000572 obo:NCIT_C61406)
+
+# Class: obo:EMPTY_0000573 (dense noise)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000573 "A visual stimulus in which each square of a grid on the display takes, on every frame, a color chosen at random and independently of the other squares from a set of colors with given weights.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000573 "Used as the `method.term` of a stimulus method for the v1 NewStim stochasticgridstim (VH-Lab/vhlab-NewStim-matlab 0ae6822 class help). Wikidata searched 2026-12-11 (EntitySearch, the wbsearchentities backend, through query.wikidata.org because www.wikidata.org answered HTTP 429): 'dense noise' 0 items; 'white noise stimulus' 0 items. Corpus uses: Soph 1,140. Source: did-schema did_v2_go_forward_class_audit.md [stimulus kinds defined] (2026-12-11), decided by Jess Haley; label and definition as decided. Under Stimulation (NCIT:C61406), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000573 "dense noise"@en)
+SubClassOf(obo:EMPTY_0000573 obo:NCIT_C61406)
+
+# Class: obo:EMPTY_0000574 (shape movie)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000574 "A visual stimulus made of short movies in which simple shapes are drawn on each frame, each shape lasting a set number of frames.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000574 "Used as the `method.term` of a stimulus method for the v1 NewStim shapemoviestim (VH-Lab/vhlab-NewStim-matlab 0ae6822 class help). Wikidata searched 2026-12-11 (EntitySearch, the wbsearchentities backend, through query.wikidata.org because www.wikidata.org answered HTTP 429): 'shape movie' 0 items. Corpus uses: B 769, Dab 769. Source: did-schema did_v2_go_forward_class_audit.md [stimulus kinds defined] (2026-12-11), decided by Jess Haley; label and definition as decided. Under Stimulation (NCIT:C61406), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000574 "shape movie"@en)
+SubClassOf(obo:EMPTY_0000574 obo:NCIT_C61406)
+
+# Class: obo:EMPTY_0000575 (blank screen)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000575 "A visual stimulus presentation in which the display shows only the stimulus background and no pattern, used as a control.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000575 "Used as the `method.term` of a blank stimulus (v1 isblank 1), and the value of control stimulus kind. Wikidata searched 2026-12-11 (EntitySearch, the wbsearchentities backend, through query.wikidata.org because www.wikidata.org answered HTTP 429): 'blank screen' 1 item, Q4925136 'Blank Screens', an album; 'blank stimulus' 0 items. Corpus uses: 20211116 1, B 1,113, Dab 1,113, Soph 118. Source: did-schema did_v2_go_forward_class_audit.md [stimulus kinds defined] (2026-12-11), decided by Jess Haley; label and definition as decided. Under Stimulation (NCIT:C61406), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000575 "blank screen"@en)
+SubClassOf(obo:EMPTY_0000575 obo:NCIT_C61406)
+
+# Class: obo:EMPTY_0000576 (cycles per degree)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000576 "The number of cycles of a periodic pattern per degree of visual angle (a spatial frequency).")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000576 "Used as the `unit` of Spatial Frequency on stimulus methods and of spatial-frequency tuning results; staged since 2026-10-22 ([calculator units]) with no node. No ontology term found (OLS4, 2026-12-11: 'cycles per degree' no term; 'spatial frequency unit' gives only NCIT:C42573 Reciprocal Meter). Corpus uses: 20211116 224, B 33,873, Dab 33,873, Soph 14,292. Source: did-schema did_v2_go_forward_class_audit.md [Hartley gratings and spatial frequency units] (2026-12-11), decided by Jess Haley; label and definition as decided. Under Unit of Measure (NCIT:C25709), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000576 "cycles per degree"@en)
+SubClassOf(obo:EMPTY_0000576 obo:NCIT_C25709)
+
+# Class: obo:EMPTY_0000577 (cycles per pixel)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000577 "The number of cycles of a periodic pattern per pixel of a display (a spatial frequency).")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000577 "Used as the `unit` of Spatial Frequency on the Hartley basis gratings NDI-matlab hartleyBasisGratings.m writes. No ontology term found (OLS4, 2026-12-11: 'cycles per pixel' no term). Corpus uses: 20211116 3,360. Source: did-schema did_v2_go_forward_class_audit.md [Hartley gratings and spatial frequency units] (2026-12-11), decided by Jess Haley; label and definition as decided. Under Unit of Measure (NCIT:C25709), as decided. Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000577 "cycles per pixel"@en)
+SubClassOf(obo:EMPTY_0000577 obo:NCIT_C25709)
+
+# Class: obo:EMPTY_0000578 (same-repetition control trial pairing)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000578 "A data transformation that pairs each trial of a stimulus presentation with a control trial from the same repetition of the stimulus set, or the nearest control trial when the repetitions are incomplete.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000578 "Used as the `method.term` of the control pairing calculation (NDI +app/+stimulus/tuning_response.m control_stimulus, method pseudorandom); replaces the drafted 'control stimulus pairing'. Every corpus control_stimulus_ids records {method: psuedorandom, controlid: isblank, controlid_value: 1}; corpus presentations 20211116 11, B 1,242, Dab 1,242, Soph 175. Source: did-schema did_v2_go_forward_class_audit.md [presentation and control method terms] (2026-12-11), decided by Jess Haley; label and definition as decided. Under data transformation (OBI:0200000), as decided ([grating defined; stims.mat start; four parents], Jess Haley, 2026-12-11). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000578 "same-repetition control trial pairing"@en)
+SubClassOf(obo:EMPTY_0000578 obo:OBI_0200000)
+
+# Class: obo:EMPTY_0000579 (setup start time)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000579 "The time at which the setup before the thing a position stands for (a stimulus, an event) begins, such as the start of a background shown before a stimulus.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000579 "A covariate of a stimulus presentation along the presentation dimension (v1 stimopen; NDI stimulator.m STIMOPENCLOSE), written only when setup differs from onset. Wikidata searched 2026-12-11 (EntitySearch through query.wikidata.org): 'setup start time' 0 items. OLS4 2026-12-11 as the decision records. Source: did-schema did_v2_go_forward_class_audit.md [terms owed by today's decisions] (2026-12-11), [presentation setup and events placed] (2026-12-11), decided by Jess Haley; label and definition as decided. Under timepoint (EMPTY:0000091), as decided. Tracked in did-schema #414.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000579 "setup start time"@en)
+SubClassOf(obo:EMPTY_0000579 obo:EMPTY_0000091)
+
+# Class: obo:EMPTY_0000580 (shutdown end time)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000580 "The time at which the shutdown after the thing a position stands for (a stimulus, an event) ends, such as the end of a background shown after a stimulus.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000580 "A covariate of a stimulus presentation along the presentation dimension (v1 stimclose; NDI stimulator.m STIMOPENCLOSE), written only when shutdown differs from offset. Wikidata searched 2026-12-11 (EntitySearch through query.wikidata.org): 'shutdown end time' 0 items. OLS4 2026-12-11 as the decision records. Source: did-schema did_v2_go_forward_class_audit.md [terms owed by today's decisions] (2026-12-11), [presentation setup and events placed] (2026-12-11), decided by Jess Haley; label and definition as decided. Under timepoint (EMPTY:0000091), as decided. Tracked in did-schema #414.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000580 "shutdown end time"@en)
+SubClassOf(obo:EMPTY_0000580 obo:EMPTY_0000091)
+
+# Class: obo:EMPTY_0000581 (display frame time)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000581 "A time at which a display starts showing a new frame of an image sequence.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000581 "Used as the `variable` of the stimulator's event observation for v1 stimevents channel 1 (display frame updates). Wikidata searched 2026-12-11 (EntitySearch through query.wikidata.org): 'display frame time' 0 items; 'frame time' 0 items. OLS4 2026-12-11 as the decision records. Source: did-schema did_v2_go_forward_class_audit.md [terms owed by today's decisions] (2026-12-11), [presentation setup and events placed] (2026-12-11), decided by Jess Haley; label and definition as decided. Under timepoint (EMPTY:0000091), as decided. Tracked in did-schema #414.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000581 "display frame time"@en)
+SubClassOf(obo:EMPTY_0000581 obo:EMPTY_0000091)
+
+# Class: obo:EMPTY_0000582 (display refresh time)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000582 "A time at which a display starts a new refresh cycle, its vertical blanking, whether or not the image shown changes.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000582 "Used as the `variable` of the stimulator's event observation for v1 stimevents channel 2 (monitor refresh). Wikidata searched 2026-12-11 (EntitySearch through query.wikidata.org): 'display refresh time' 0 items; 'vertical blanking interval' 1 item, Q626978, a duration, not a time point. OLS4 2026-12-11: 'vertical refresh' and 'display refresh' 0 hits. Source: did-schema did_v2_go_forward_class_audit.md [terms owed by today's decisions] (2026-12-11), [presentation setup and events placed] (2026-12-11), decided by Jess Haley; label and definition as decided. Under timepoint (EMPTY:0000091), as decided. Tracked in did-schema #414.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000582 "display refresh time"@en)
+SubClassOf(obo:EMPTY_0000582 obo:EMPTY_0000091)
+
+# Class: obo:EMPTY_0000583 (control stimulus kind)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000583 "A setting of a control trial pairing that says which kind of stimulus serves as the control.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000583 "Used as the method parameter of the control pairing calculation that replaces v1 controlid = isblank, controlid_value = 1; its value is blank screen (EMPTY:0000575). Wikidata searched 2026-12-11 (EntitySearch through query.wikidata.org): 'control stimulus kind' 0 items; 'control stimulus' 0 items. Source: did-schema did_v2_go_forward_class_audit.md [terms owed by today's decisions] (2026-12-11), [presentation and control method terms] (2026-12-11), decided by Jess Haley; label and definition as decided. Under categorical identifier (EMPTY:0000084), as decided. Tracked in did-schema #414.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000583 "control stimulus kind"@en)
+SubClassOf(obo:EMPTY_0000583 obo:EMPTY_0000084)
+
+# Class: obo:EMPTY_0000584 (grating)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000584 "A visual stimulus whose luminance varies periodically across space along one direction.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000584 "Used as the `method.term` of every NewStim grating (periodicstim) and Hartley basis function; its motion and waveform are the parameters animation type and spatial waveform ([one grating kind], [Hartley gratings and spatial frequency units]). Wikidata searched 2026-12-11, no same-meaning item, as the decision records; OLS4 holds none ([one grating kind]). Source: did-schema did_v2_go_forward_class_audit.md [grating defined; stims.mat start; four parents] (2026-12-11), [one grating kind] (2026-12-11), decided by Jess Haley; label and definition as decided. Under Stimulation (NCIT:C61406), as decided. Tracked in did-schema #89 and #414.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000584 "grating"@en)
+SubClassOf(obo:EMPTY_0000584 obo:NCIT_C61406)
+
+# Class: obo:EMPTY_0000585 (NewStim stimulus record MAT layout)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000585 "A layout of a MATLAB MAT file written by the NewStim stimulus software for one run of a stimulus script: a variable saveScript holding the script and the parameters of its stimuli, a variable MTI2 holding, for each presentation in display order, the stimulus number and the measured frame, onset and offset times on the stimulus computer's clock, and a variable start holding the stimulus computer's time of the script's start trigger, which is empty under some trigger drivers.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000585 "Used as the `term` of the stimulus rig's epoch file format assertion for stims.mat (written by vhlab-RunExperiment-matlab RunScriptRemote.m; read by NDI ndi.daq.metadatareader.NewStimStims). The meaning of start was checked against NewStim: vhlab-RunExperiment-matlab 3f1aabd RunScriptRemote.m, [MTI2,start]=DisplayStimScript(...); vhlab-NewStim-matlab 0ae6822 DisplayStimScript.m, startTrig = StimTriggerAct('Script_Start_trigger'), no time under VHTrig. No file_extension and no extension synonym ([rig file questions settled]). Source: did-schema did_v2_go_forward_class_audit.md [VH-Lab stimulus file formats] (2026-12-11), [grating defined; stims.mat start; four parents] (2026-12-11, the corrected ending of the definition), decided by Jess Haley; label and definition as decided. Under MAT (EDAM:format_3626), as decided. Tracked in did-schema #414.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000585 "NewStim stimulus record MAT layout"@en)
+SubClassOf(obo:EMPTY_0000585 <http://edamontology.org/format_3626>)
+
+# Class: obo:EMPTY_0000586 (stimulus marker signal)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000586 "A setting of an acquisition system that says how the onsets and offsets of stimulus presentations are marked on one of its input channels.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000586 "Used as the `variable` of the assertion by which a stimulus rig states how its stimulus presentations are marked (PRED's rayolab_intanseries rig; NDI-matlab +setup/+daq/+reader/+mfdaq/+stimulus/rayolab_intanseries.m: \"Digital input 1 idles high (logical 1) and pulses low (logical 0) during a stimulus presentation\"); the input channel is its condition, variable digital input channel (EMPTY:0000372). OLS4 2026-12-11: 'active low', 'TTL pulse', 'trigger signal', 'signal polarity' found no such term, as the decision records. Wikidata searched 2026-12-11 (wbsearchentities): 'stimulus marker signal' 0 items; 'stimulus marker' 0 items. Source: did-schema did_v2_go_forward_class_audit.md [stimulus marker signal terms] (2026-12-11), [PRED rigs settled] (3) (2026-12-11), decided by Jess Haley; label and definition as decided. Under categorical identifier (EMPTY:0000084), as decided. Tracked in did-schema #414.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000586 "stimulus marker signal"@en)
+SubClassOf(obo:EMPTY_0000586 obo:EMPTY_0000084)
+
+# Class: obo:EMPTY_0000587 (active-low pulse)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000587 "A two-state signal that rests high and goes low for as long as the marked event lasts, so that its falling edge marks the event's onset and its rising edge its offset.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000587 "Used as the `term` value of the stimulus marker signal assertion (EMPTY:0000586) of PRED's rayolab_intanseries rig, whose digital input 1 idles high and pulses low during each stimulus presentation. Wikidata searched 2026-12-11 (wbsearchentities): 'active-low pulse' 0 items; 'active low pulse' 0 items; 'active-low' and 'active low' 10 items each, the only non-publication one Q173378 'logic level' (one of a finite number of states that a signal can have), a broader notion and not this convention. Source: did-schema did_v2_go_forward_class_audit.md [stimulus marker signal terms] (2026-12-11), decided by Jess Haley; label and definition as decided. Under stimulus marker signal (EMPTY:0000586), as decided. Tracked in did-schema #414.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000587 "active-low pulse"@en)
+SubClassOf(obo:EMPTY_0000587 obo:EMPTY_0000586)
 
 )
