@@ -7,14 +7,16 @@ Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 
 
 Ontology(<http://purl.obolibrary.org/obo/empty/imports/edam_import.owl>
-<http://purl.obolibrary.org/obo/empty/releases/2026-11-09/imports/edam_import.owl>
+<http://purl.obolibrary.org/obo/empty/releases/2026-12-11/imports/edam_import.owl>
 Annotation(<http://purl.org/dc/elements/1.1/source> <http://edamontology.org/EDAM_1.25-20260626T1230Z>)
-Annotation(owl:versionInfo "2026-11-09")
+Annotation(owl:versionInfo "2026-12-11")
 
 Declaration(Class(<http://edamontology.org/data_0006>))
 Declaration(Class(<http://edamontology.org/data_0849>))
 Declaration(Class(<http://edamontology.org/data_0863>))
+Declaration(Class(<http://edamontology.org/data_0892>))
 Declaration(Class(<http://edamontology.org/data_0928>))
+Declaration(Class(<http://edamontology.org/data_1499>))
 Declaration(Class(<http://edamontology.org/data_1916>))
 Declaration(Class(<http://edamontology.org/data_2044>))
 Declaration(Class(<http://edamontology.org/data_2082>))
@@ -33,6 +35,9 @@ Declaration(Class(<http://edamontology.org/format_2350>))
 Declaration(Class(<http://edamontology.org/format_2546>))
 Declaration(Class(<http://edamontology.org/format_2554>))
 Declaration(Class(<http://edamontology.org/format_3033>))
+Declaration(Class(<http://edamontology.org/format_3475>))
+Declaration(Class(<http://edamontology.org/format_3626>))
+Declaration(Class(<http://edamontology.org/format_3751>))
 Declaration(Class(<http://edamontology.org/format_3915>))
 Declaration(Class(<http://edamontology.org/operation_0004>))
 Declaration(Class(<http://edamontology.org/topic_0003>))
@@ -50,11 +55,20 @@ Declaration(ObjectProperty(<http://edamontology.org/is_topic_of>))
 Declaration(NamedIndividual(<http://edamontology.org>))
 Declaration(NamedIndividual(<http://edamontology.org/format_2197>))
 Declaration(NamedIndividual(<http://edamontology.org/format_3261>))
+Declaration(AnnotationProperty(<http://edamontology.org/file_extension>))
 Declaration(AnnotationProperty(<http://purl.org/dc/elements/1.1/source>))
 Declaration(AnnotationProperty(<http://purl.org/dc/terms/license>))
 Declaration(AnnotationProperty(<http://www.geneontology.org/formats/oboInOwl#consider>))
 Declaration(AnnotationProperty(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym>))
 Declaration(AnnotationProperty(<http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym>))
+############################
+#   Annotation Properties
+############################
+
+# Annotation Property: <http://edamontology.org/file_extension> (File extension)
+
+AnnotationAssertion(rdfs:label <http://edamontology.org/file_extension> "File extension")
+
 
 ############################
 #   Object Properties
@@ -112,11 +126,21 @@ AnnotationAssertion(rdfs:label <http://edamontology.org/data_0863> "Sequence ali
 SubClassOf(<http://edamontology.org/data_0863> <http://edamontology.org/data_1916>)
 SubClassOf(<http://edamontology.org/data_0863> ObjectSomeValuesFrom(<http://edamontology.org/has_topic> <http://edamontology.org/topic_0080>))
 
+# Class: <http://edamontology.org/data_0892> (Protein sequence-structure scoring matrix)
+
+AnnotationAssertion(rdfs:label <http://edamontology.org/data_0892> "Protein sequence-structure scoring matrix")
+SubClassOf(<http://edamontology.org/data_0892> <http://edamontology.org/data_2082>)
+
 # Class: <http://edamontology.org/data_0928> (Gene expression profile)
 
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> <http://edamontology.org/data_0928> "Gene expression pattern")
 AnnotationAssertion(rdfs:label <http://edamontology.org/data_0928> "Gene expression profile")
 SubClassOf(<http://edamontology.org/data_0928> <http://edamontology.org/data_2603>)
+
+# Class: <http://edamontology.org/data_1499> (3D-1D scoring matrix)
+
+AnnotationAssertion(rdfs:label <http://edamontology.org/data_1499> "3D-1D scoring matrix")
+SubClassOf(<http://edamontology.org/data_1499> <http://edamontology.org/data_0892>)
 
 # Class: <http://edamontology.org/data_1916> (Alignment)
 
@@ -236,8 +260,36 @@ AnnotationAssertion(rdfs:label <http://edamontology.org/format_3033> "Matrix for
 SubClassOf(<http://edamontology.org/format_3033> <http://edamontology.org/format_2350>)
 SubClassOf(<http://edamontology.org/format_3033> ObjectSomeValuesFrom(<http://edamontology.org/is_format_of> <http://edamontology.org/data_2082>))
 
+# Class: <http://edamontology.org/format_3475> (TSV)
+
+AnnotationAssertion(<http://edamontology.org/file_extension> <http://edamontology.org/format_3475> "tab")
+AnnotationAssertion(<http://edamontology.org/file_extension> <http://edamontology.org/format_3475> "tsv")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://edamontology.org/format_3475> "Tab-delimited")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://edamontology.org/format_3475> "Tab-separated values")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://edamontology.org/format_3475> "tab")
+AnnotationAssertion(rdfs:label <http://edamontology.org/format_3475> "TSV")
+SubClassOf(<http://edamontology.org/format_3475> <http://edamontology.org/format_3751>)
+
+# Class: <http://edamontology.org/format_3626> (MAT)
+
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://edamontology.org/format_3626> ".mat file format")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://edamontology.org/format_3626> "MAT file format")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://edamontology.org/format_3626> "MATLAB file format")
+AnnotationAssertion(rdfs:label <http://edamontology.org/format_3626> "MAT")
+SubClassOf(<http://edamontology.org/format_3626> <http://edamontology.org/format_3033>)
+SubClassOf(<http://edamontology.org/format_3626> ObjectSomeValuesFrom(<http://edamontology.org/is_format_of> <http://edamontology.org/data_1499>))
+
+# Class: <http://edamontology.org/format_3751> (DSV)
+
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://edamontology.org/format_3751> "Delimiter-separated values")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://edamontology.org/format_3751> "Tabular format")
+AnnotationAssertion(rdfs:label <http://edamontology.org/format_3751> "DSV")
+SubClassOf(<http://edamontology.org/format_3751> <http://edamontology.org/format_2330>)
+
 # Class: <http://edamontology.org/format_3915> (Zarr)
 
+AnnotationAssertion(<http://edamontology.org/file_extension> <http://edamontology.org/format_3915> "zarray")
+AnnotationAssertion(<http://edamontology.org/file_extension> <http://edamontology.org/format_3915> "zgroup")
 AnnotationAssertion(rdfs:label <http://edamontology.org/format_3915> "Zarr")
 SubClassOf(<http://edamontology.org/format_3915> <http://edamontology.org/format_2058>)
 SubClassOf(<http://edamontology.org/format_3915> <http://edamontology.org/format_2333>)
@@ -311,6 +363,7 @@ AnnotationAssertion(rdfs:label <http://edamontology.org/format_2197> "OWL format
 
 # Individual: <http://edamontology.org/format_3261> (RDF/XML)
 
+AnnotationAssertion(<http://edamontology.org/file_extension> <http://edamontology.org/format_3261> "rdf")
 AnnotationAssertion(rdfs:label <http://edamontology.org/format_3261> "RDF/XML")
 
 
