@@ -288,6 +288,7 @@ Declaration(Class(obo:EMPTY_0000407))
 Declaration(Class(obo:EMPTY_0000549))
 Declaration(Class(obo:EMPTY_0000550))
 Declaration(Class(obo:EMPTY_0000551))
+Declaration(Class(obo:EMPTY_0000588))
 Declaration(Class(obo:format_1929))
 Declaration(Class(obo:NCBITaxon:637912))
 Declaration(Class(obo:NCIT_C14240))
@@ -2042,5 +2043,12 @@ AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000551 "A direction of motion of 
 AnnotationAssertion(rdfs:comment obo:EMPTY_0000551 "Accompanies a visual stimulation treatment such as EMPTY:0000199 (grating direction-of-motion visual stimulation). A stimulus that moved back and forth along one axis is described by two instances of this treatment, one for each direction. If the head was rolled (EMPTY:0000550), the direction relative to the subject is the direction on the display minus the head roll. Used by ndi.setup.conv.vhlab.importLi2008Experiment (NDI-matlab, li2008TreatmentTable) for the motion training of Li, Van Hooser, Mazurek, White and Fitzpatrick (2008) Nature 456:952-956. OLS4 not searched for an existing term; queries to run before merging: direction of motion, stimulus direction, motion direction. Under treatment (EMPTY:0000189). Steve Van Hooser, 2026-12-09.")
 AnnotationAssertion(rdfs:label obo:EMPTY_0000551 "treatment: visual stimulation direction of motion"@en)
 SubClassOf(obo:EMPTY_0000551 obo:EMPTY_0000189)
+
+# Class: obo:EMPTY_0000588 (treatment: dark rearing)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000588 "The subject was raised in complete darkness for a period of its development, so that it had no visual experience during that period (the period is provided as text, for example the ages at which the dark rearing began and ended)")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000588 "In the two-photon imaging experiments of Van Hooser, Li, Christensson, Smith, White and Fitzpatrick (2012) J Neurosci 32:7258-7266, ferrets were raised in complete darkness from postnatal day 14-17 until the day of the experiment. Used by ndi.setup.conv.vhlab.importVanHooser2012Study (NDI-matlab, li2008TreatmentTable). The identifier follows EMPTY:0000587, the highest in use on the V2 branch when the term was added. OLS4 not searched for an existing term; queries to run before merging: dark rearing, dark reared, visual deprivation, light deprivation. Under treatment (EMPTY:0000189). Steve Van Hooser, 2026-12-15.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000588 "treatment: dark rearing"@en)
+SubClassOf(obo:EMPTY_0000588 obo:EMPTY_0000189)
 
 )
