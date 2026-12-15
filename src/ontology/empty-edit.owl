@@ -618,6 +618,7 @@ Declaration(Class(obo:EMPTY_0000584))
 Declaration(Class(obo:EMPTY_0000585))
 Declaration(Class(obo:EMPTY_0000586))
 Declaration(Class(obo:EMPTY_0000587))
+Declaration(Class(obo:EMPTY_0000589))
 Declaration(Class(obo:MCO_0000030))
 Declaration(Class(obo:MCO_0000059))
 Declaration(Class(obo:NCBITaxon_637912))
@@ -5112,5 +5113,12 @@ AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000587 "A two-state signal that r
 AnnotationAssertion(rdfs:comment obo:EMPTY_0000587 "Used as the `term` value of the stimulus marker signal assertion (EMPTY:0000586) of PRED's rayolab_intanseries rig, whose digital input 1 idles high and pulses low during each stimulus presentation. Wikidata searched 2026-12-11 (wbsearchentities): 'active-low pulse' 0 items; 'active low pulse' 0 items; 'active-low' and 'active low' 10 items each, the only non-publication one Q173378 'logic level' (one of a finite number of states that a signal can have), a broader notion and not this convention. Source: did-schema did_v2_go_forward_class_audit.md [stimulus marker signal terms] (2026-12-11), decided by Jess Haley; label and definition as decided. Under stimulus marker signal (EMPTY:0000586), as decided. Tracked in did-schema #414.")
 AnnotationAssertion(rdfs:label obo:EMPTY_0000587 "active-low pulse"@en)
 SubClassOf(obo:EMPTY_0000587 obo:EMPTY_0000586)
+
+# Class: obo:EMPTY_0000589 (filter window width)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000589 "The number of samples in a filter's window (a count).")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000589 "Used as the `variable` of the window parameter of the median filter step (wikidata:Q304247) of the vmspike pipeline (DID-matlab +did2/+convert/+migrators_j/private/jVmspikeFilterSteps.m), from v1 vmspikefilteringparameters filter_algorithm_parameters MedFilterWidth, in samples (written by VH-Lab/vhlab-publishedstudies roy_et_al_2020/intracell_strf_binnedspikeratevm.m). It replaces the staged 'median filter window width': the label names no particular filter (T19). OLS4 searched 2026-12-01 ('filter width', 'filter window', 'window length': nothing for a filter window), as the did-schema term registry records. Wikidata searched 2026-12-15 (wbsearchentities): 'filter window width', 'filter window', 'filter width', 'median filter window', 'filter length' 0 items; 'window width', 'window length', 'window size', 'kernel size' only scholarly articles. Source: did-schema did_v2_go_forward_class_audit.md [median filter is Wikidata's] (2026-12-15), [vmspike resampling target is one interval] (2026-12-01), decided by Jess Haley; label, definition and parent as decided. Under parameter (EMPTY:0000080), as decided. The identifier follows EMPTY:0000588, allocated on the development branch (PR #64). Tracked in did-schema #537.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000589 "filter window width"@en)
+SubClassOf(obo:EMPTY_0000589 obo:EMPTY_0000080)
 
 )
