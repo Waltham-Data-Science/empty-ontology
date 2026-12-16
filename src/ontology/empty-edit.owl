@@ -619,6 +619,8 @@ Declaration(Class(obo:EMPTY_0000585))
 Declaration(Class(obo:EMPTY_0000586))
 Declaration(Class(obo:EMPTY_0000587))
 Declaration(Class(obo:EMPTY_0000589))
+Declaration(Class(obo:EMPTY_0000590))
+Declaration(Class(obo:EMPTY_0000591))
 Declaration(Class(obo:MCO_0000030))
 Declaration(Class(obo:MCO_0000059))
 Declaration(Class(obo:NCBITaxon_637912))
@@ -5120,5 +5122,19 @@ AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000589 "The number of samples in 
 AnnotationAssertion(rdfs:comment obo:EMPTY_0000589 "Used as the `variable` of the window parameter of the median filter step (wikidata:Q304247) of the vmspike pipeline (DID-matlab +did2/+convert/+migrators_j/private/jVmspikeFilterSteps.m), from v1 vmspikefilteringparameters filter_algorithm_parameters MedFilterWidth, in samples (written by VH-Lab/vhlab-publishedstudies roy_et_al_2020/intracell_strf_binnedspikeratevm.m). It replaces the staged 'median filter window width': the label names no particular filter (T19). OLS4 searched 2026-12-01 ('filter width', 'filter window', 'window length': nothing for a filter window), as the did-schema term registry records. Wikidata searched 2026-12-15 (wbsearchentities): 'filter window width', 'filter window', 'filter width', 'median filter window', 'filter length' 0 items; 'window width', 'window length', 'window size', 'kernel size' only scholarly articles. Source: did-schema did_v2_go_forward_class_audit.md [median filter is Wikidata's] (2026-12-15), [vmspike resampling target is one interval] (2026-12-01), decided by Jess Haley; label, definition and parent as decided. Under parameter (EMPTY:0000080), as decided. The identifier follows EMPTY:0000588, allocated on the development branch (PR #64). Tracked in did-schema #537.")
 AnnotationAssertion(rdfs:label obo:EMPTY_0000589 "filter window width"@en)
 SubClassOf(obo:EMPTY_0000589 obo:EMPTY_0000080)
+
+# Class: obo:EMPTY_0000590 (surround color)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000590 "A color of the annulus that surrounds the central disc of a center-surround stimulus at full contrast; the color shown lies between it and the mean of the center and surround colors, as the stimulus's contrast sets.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000590 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim field centersurroundstim:FGs. No ontology term found (OLS4, 2026-12-16; queries surround color, surround colour: no term with this meaning; Wikidata, 2026-12-16 (wbsearchentities); queries surround color, surround colour: 0 items); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [center-surround and polygon rows] (Jess Haley, 2026-12-07); label as decided; the decision gives T58 center color's definition and says T59 is defined the same way, so this definition is T58's with the surround (the annulus around the central disc, as surround radius EMPTY:0000530 words it) in place of the central disc. Under Color (NCIT:C37927), as center color (EMPTY:0000531). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000590 "surround color"@en)
+SubClassOf(obo:EMPTY_0000590 obo:NCIT_C37927)
+
+# Class: obo:EMPTY_0000591 (foreground color)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000591 "A color of the figure of a polygon stimulus at full contrast; the color shown lies between it and the mean of the foreground and background colors, as the stimulus's contrast sets.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000591 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim field polygonstim:foreground. No ontology term found (OLS4, 2026-12-16; queries foreground color, foreground colour: no term with this meaning; Wikidata, 2026-12-16 (wbsearchentities); queries foreground color, foreground colour: 0 items); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [center-surround and polygon rows] (Jess Haley, 2026-12-07); label as decided; the decision gives T58 center color's definition and says T64 is defined the same way, citing NewStim polygonstim (\"The bar color will be this fraction between the mean of the foreground and background color and the foreground color\"), so this definition is T58's with the polygon's figure and the mean of its foreground and background colors. Under Color (NCIT:C37927), as center color (EMPTY:0000531). Tracked in did-schema #89.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000591 "foreground color"@en)
+SubClassOf(obo:EMPTY_0000591 obo:NCIT_C37927)
 
 )
