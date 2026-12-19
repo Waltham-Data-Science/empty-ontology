@@ -703,6 +703,8 @@ Declaration(ObjectProperty(obo:EMPTY_0000381))
 Declaration(ObjectProperty(obo:EMPTY_0000382))
 Declaration(ObjectProperty(obo:EMPTY_0000386))
 Declaration(ObjectProperty(obo:EMPTY_0000440))
+Declaration(ObjectProperty(obo:EMPTY_0000593))
+Declaration(ObjectProperty(obo:EMPTY_0000594))
 Declaration(AnnotationProperty(<http://edamontology.org/file_extension>))
 Declaration(AnnotationProperty(obo:OMO_0003000))
 Declaration(AnnotationProperty(obo:OMO_0003008))
@@ -793,6 +795,18 @@ AnnotationAssertion(rdfs:label obo:EMPTY_0000386 "orthologous gene mapping"@en)
 AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000440 "A relation in which times on the clock of the first are mapped onto times on the clock of the second.")
 AnnotationAssertion(rdfs:comment obo:EMPTY_0000440 "Definition widened on 2026-12-11 from \"A relation between two time references in which the times of the first are mapped onto the times of the second by a clock alignment\", so that the relation also holds between two rigs (data acquisition system devices) whose clocks are aligned: did-schema did_v2_go_forward_class_audit.md [clock alignment terms] (Jess Haley, 2026-12-11), under [rig clock alignment shape]; no \"clock aligned with\" term is minted. The rig relation (a directed_relation, device to device) takes its method term from shared recording file clock alignment (EMPTY:0000557) or synchronization file clock alignment (EMPTY:0000558). Tracked in did-schema #414. Before: The node of the did-schema relation clock_alignment (from the timeline mapped from, input_id, to the timeline mapped to, output_id; both relative time references). Not symmetric: the mapping has a direction. No ontology relation found (OLS4, 2026-11-10, property search; queries temporally aligned with: 0 hits, clock alignment: 0 hits, time alignment: 0 hits, aligned with, temporally related to, synchronized with): RO temporally related to (RO:0002222) and its Allen relations such as simultaneous with (RO:0002082) hold between occurrents, and a time reference is not one; RO aligned with (RO:0002001) is an undefined spatial relation marked for possible obsoletion; RO is sequentially aligned with (RO:0002521) relates sequences. No parent. Source: Jess Haley, 2026-11-10 [culture and alignment nodes], did-schema did_v2_go_forward_class_audit.md.")
 AnnotationAssertion(rdfs:label obo:EMPTY_0000440 "temporally aligned with"@en)
+
+# Object Property: obo:EMPTY_0000593 (alternative for)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000593 "A relation between one of several results produced for the same thing and the entity whose data was analysed to produce it.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000593 "The node of the did-schema relation alternative for: an ordered directed relation whose child is one of several alternative results (for example a calculation from one of three spike-sorting methods) and whose parent is the entity whose data was analysed; the relation's order is the rank, rank 1 being the preferred result, and unranked is allowed; the reason is given on the relation. There is no separate preferred term. No ontology relation found: the decision records a T19 search on OLS (OBI, SIO, RO, PROV, NCIT, STATO, IAO, BFO and others, relation properties included) and the NDI term registry, which found no relation with either meaning, only DCTERMS:alternative (an alternative title), NCIT:C25415 Alternative (a concept) and OBI:0500028 / SIO:000143 exclusion criterion (a rule). Not symmetric. No parent. Source: did-schema did_v2_go_forward_class_audit.md [alternatives are ranked relations] (Jess Haley, 2026-12-18); it refines [documents are versioned] (2026-12-18). Tracked in did-schema #420.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000593 "alternative for"@en)
+
+# Object Property: obo:EMPTY_0000594 (excluded from)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000594 "A relation between something an analysis leaves out and that analysis.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000594 "The node of the did-schema relation excluded from: a directed relation whose child is the epoch, trial or other document left out and whose parent is the analysis; the reason is given on the relation, typed as exclusion criterion (OBI:0500028) when it is a stated rule, else as free text. No ontology relation found: the decision records a T19 search on OLS (OBI, SIO, RO, PROV, NCIT, STATO, IAO, BFO and others, relation properties included) and the NDI term registry, which found no relation with either meaning, only DCTERMS:alternative (an alternative title), NCIT:C25415 Alternative (a concept) and OBI:0500028 / SIO:000143 exclusion criterion (a rule). Not symmetric. No parent. Source: did-schema did_v2_go_forward_class_audit.md [alternatives are ranked relations] (Jess Haley, 2026-12-18); it refines [documents are versioned] (2026-12-18). Tracked in did-schema #420.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000594 "excluded from"@en)
 
 
 
