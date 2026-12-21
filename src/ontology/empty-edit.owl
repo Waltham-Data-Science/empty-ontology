@@ -621,6 +621,8 @@ Declaration(Class(obo:EMPTY_0000587))
 Declaration(Class(obo:EMPTY_0000589))
 Declaration(Class(obo:EMPTY_0000590))
 Declaration(Class(obo:EMPTY_0000591))
+Declaration(Class(obo:EMPTY_0000595))
+Declaration(Class(obo:EMPTY_0000596))
 Declaration(Class(obo:MCO_0000030))
 Declaration(Class(obo:MCO_0000059))
 Declaration(Class(obo:NCBITaxon_637912))
@@ -5150,5 +5152,19 @@ AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000591 "A color of the figure of 
 AnnotationAssertion(rdfs:comment obo:EMPTY_0000591 "A stimulus setting, to be written by the NDI-matlab stimulus recipe (stimulusRecipe.m) for the v1 NewStim field polygonstim:foreground. No ontology term found (OLS4, 2026-12-16; queries foreground color, foreground colour: no term with this meaning; Wikidata, 2026-12-16 (wbsearchentities); queries foreground color, foreground colour: 0 items); no term in the NDI term registry has the meaning. Source: did-schema did_v2_go_forward_class_audit.md [center-surround and polygon rows] (Jess Haley, 2026-12-07); label as decided; the decision gives T58 center color's definition and says T64 is defined the same way, citing NewStim polygonstim (\"The bar color will be this fraction between the mean of the foreground and background color and the foreground color\"), so this definition is T58's with the polygon's figure and the mean of its foreground and background colors. Under Color (NCIT:C37927), as center color (EMPTY:0000531). Tracked in did-schema #89.")
 AnnotationAssertion(rdfs:label obo:EMPTY_0000591 "foreground color"@en)
 SubClassOf(obo:EMPTY_0000591 obo:NCIT_C37927)
+
+# Class: obo:EMPTY_0000595 (anti-aliased decimation)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000595 "A data transformation that reduces the sampling rate of a signal by an integer factor n by first applying a low-pass filter whose cutoff follows from n, so that the signal holds no frequency the reduced rate cannot represent, and then keeping every nth sample.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000595 "The reduction of a pyramid level (the value of its data body's statistic condition, STATO:0000039) made by anti-aliased decimation; the filter is named in the same body's conditions by filter type (EMPTY:0000596), filter order (EMPTY:0000394) and filter cutoff frequency (NCIT:C94895). No ontology term found (OLS4, 2026-12-21, ontologies STATO, OBI, NCIT, EDAM, PATO, OM, IAO, SWO; queries decimation, downsampling, downsample, down-sampling, subsampling, resampling, anti-aliasing, sampling rate reduction: no term with this meaning; the NDI term registry has none either). Wikidata (2026-12-21, wbsearchentities; queries decimation, downsampling, anti-aliased decimation): downsampling (Q1253346, alias decimation, \"process of reducing the sampling rate of a signal\") is broader, since it also covers keeping every nth sample with no filter and the block reductions (mean, maximum, minimum) a pyramid level may use, so it is a cross-reference, not this term's node; anti-aliasing (Q858325) names the filter alone. Under data transformation (OBI:0200000), as the filter designs (EMPTY:0000387). Source: did-schema did_v2_go_forward_class_audit.md [anti-aliased decimation is a reduction] and [pyramid levels are coarser versions of the signal they sit on] (Jess Haley, 2026-12-22). Tracked in did-schema #628.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000595 "anti-aliased decimation"@en)
+SubClassOf(obo:EMPTY_0000595 obo:OBI_0200000)
+
+# Class: obo:EMPTY_0000596 (filter type)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000596 "A parameter that names the design of a filter, such as Butterworth, Chebyshev type I or finite impulse response, which sets the shape of its frequency response.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000596 "The variable whose values are the filter designs in the NDI term registry: Butterworth filter (wikidata:Q1018162), Chebyshev type I filter (EMPTY:0000387), Chebyshev type II filter (EMPTY:0000388), elliptic filter (wikidata:Q1051541), Bessel filter (wikidata:Q830123) and finite impulse response filter (wikidata:Q117785). It names the anti-aliasing filter of a pyramid level made by anti-aliased decimation (EMPTY:0000595), in that level's data body conditions; any other filter is the method of its own statement. It is not filter band (EMPTY:0000389), which says which frequencies a filter passes. No ontology term found (OLS4, 2026-12-21; queries filter type, filter design, filter order: NCIT Reconstruction Filter Type (C106564) is about image reconstruction; NCIT Filter (C45801) is a programming function); Wikidata (2026-12-21, wbsearchentities; queries filter type, filter design): Filter design (Q5449227) is the process of designing a filter, not a filter's design; no term in the NDI term registry has the meaning. Under parameter, as filter band and filter order. Source: did-schema did_v2_go_forward_class_audit.md [anti-aliased decimation is a reduction] (Jess Haley, 2026-12-22): \"for decimation the filter type, order and cutoff\". Tracked in did-schema #628.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000596 "filter type"@en)
+SubClassOf(obo:EMPTY_0000596 obo:EMPTY_0000080)
 
 )
