@@ -625,6 +625,7 @@ Declaration(Class(obo:EMPTY_0000591))
 Declaration(Class(obo:EMPTY_0000595))
 Declaration(Class(obo:EMPTY_0000596))
 Declaration(Class(obo:EMPTY_0000597))
+Declaration(Class(obo:EMPTY_0000598))
 Declaration(Class(obo:MCO_0000030))
 Declaration(Class(obo:MCO_0000059))
 Declaration(Class(obo:NCBITaxon_637912))
@@ -5175,5 +5176,12 @@ AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000597 "A synthetic vasotocin ana
 AnnotationAssertion(rdfs:comment obo:EMPTY_0000597 "The chemical the Dab corpus names in 79 bath mixtures, under this name and with no ontology node (DID-matlab corpus run 50941397965, Dab job, UNREGISTERED TERMS); in the literature it is also written desGly-NH2,d(CH2)5[D-Tyr2,Thr4]OVT. No ontology term found for this exact compound (OLS4, 2026-12-22, all ontologies; queries vasotocin, vasotocin antagonist, vasotocin trifluoroacetate, des-Gly-NH2 vasotocin, Orn8 vasotocin, d(CH2)5 Tyr(Me) vasotocin, OVTA, oxytocin antagonist, oxytocin receptor antagonist, vasopressin receptor antagonist): ChEBI vasotocin (CHEBI:78364) is the native hormone; ChEBI vasopressin receptor antagonist (CHEBI:59680) and NCIT Oxytocin Antagonist (C98292) are roles, not compounds; MeSH C074541 (vasotocin, desGly(NH2)(9)d(CH2)5-Tyr(Me)(2)-Thr(4)-Orn(8)-) has O-methyl-L-tyrosine at position 2, not D-tyrosine, so it is a different compound; the NDI term registry has none. A PubChem or ChEBI id found later is added as an equivalent. Under heterodetic cyclic peptide (CHEBI:24533), the class of vasotocin, since the analogue keeps its disulfide ring. Source: did-schema did_v2_go_forward_class_audit.md [the Dab vasotocin antagonist is a staged EMPTY term] (Jess Haley, 2026-12-22). Tracked in VH-Lab/DID-matlab #730.")
 AnnotationAssertion(rdfs:label obo:EMPTY_0000597 "[d(CH2)5(1), D-Tyr(2), Thr(4), Orn(8), des-Gly-NH2(9)]-Vasotocin trifluoroacetate salt"@en)
 SubClassOf(obo:EMPTY_0000597 obo:CHEBI_24533)
+
+# Class: obo:EMPTY_0000598 (spherical treadmill)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000598 "An air-supported ball an animal walks on, whose rotation records the animal's movement.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000598 "A device kind: the apparatus on which a tethered animal, such as a fruit fly, walks while its rotation records the animal's movement, for example the walking fly of the did-schema web library's comparison examples. No ontology term found (OLS4, 2026-12-22, all ontologies; queries spherical treadmill, ball treadmill, air-supported ball, air cushioned ball, floating ball, styrofoam ball, locomotion compensator, trackball, treadmill): NCIT Treadmill (C88163) is exercise equipment for walking or running for cardiovascular training or testing; NCIT Trackball Device (C50224) is an electronic pointing device; the NDI term registry has none. Under OBI device (0000968), as the other device kinds (EMPTY:0000413-0000415). Source: did-schema did_v2_go_forward_class_audit.md [terms for the library's comparison examples] (Jess Haley, 2026-12-22). Tracked in did-schema #605.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000598 "spherical treadmill"@en)
+SubClassOf(obo:EMPTY_0000598 obo:OBI_0000968)
 
 )
