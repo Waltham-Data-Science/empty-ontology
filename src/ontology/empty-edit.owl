@@ -623,6 +623,7 @@ Declaration(Class(obo:EMPTY_0000590))
 Declaration(Class(obo:EMPTY_0000591))
 Declaration(Class(obo:EMPTY_0000595))
 Declaration(Class(obo:EMPTY_0000596))
+Declaration(Class(obo:EMPTY_0000598))
 Declaration(Class(obo:MCO_0000030))
 Declaration(Class(obo:MCO_0000059))
 Declaration(Class(obo:NCBITaxon_637912))
@@ -5166,5 +5167,12 @@ AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000596 "A parameter that names th
 AnnotationAssertion(rdfs:comment obo:EMPTY_0000596 "The variable whose values are the filter designs in the NDI term registry: Butterworth filter (wikidata:Q1018162), Chebyshev type I filter (EMPTY:0000387), Chebyshev type II filter (EMPTY:0000388), elliptic filter (wikidata:Q1051541), Bessel filter (wikidata:Q830123) and finite impulse response filter (wikidata:Q117785). It names the anti-aliasing filter of a pyramid level made by anti-aliased decimation (EMPTY:0000595), in that level's data body conditions; any other filter is the method of its own statement. It is not filter band (EMPTY:0000389), which says which frequencies a filter passes. No ontology term found (OLS4, 2026-12-21; queries filter type, filter design, filter order: NCIT Reconstruction Filter Type (C106564) is about image reconstruction; NCIT Filter (C45801) is a programming function); Wikidata (2026-12-21, wbsearchentities; queries filter type, filter design): Filter design (Q5449227) is the process of designing a filter, not a filter's design; no term in the NDI term registry has the meaning. Under parameter, as filter band and filter order. Source: did-schema did_v2_go_forward_class_audit.md [anti-aliased decimation is a reduction] (Jess Haley, 2026-12-22): \"for decimation the filter type, order and cutoff\". Tracked in did-schema #628.")
 AnnotationAssertion(rdfs:label obo:EMPTY_0000596 "filter type"@en)
 SubClassOf(obo:EMPTY_0000596 obo:EMPTY_0000080)
+
+# Class: obo:EMPTY_0000598 (spherical treadmill)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000598 "An air-supported ball an animal walks on, whose rotation records the animal's movement.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000598 "A device kind: the apparatus on which a tethered animal, such as a fruit fly, walks while its rotation records the animal's movement, for example the walking fly of the did-schema web library's comparison examples. No ontology term found (OLS4, 2026-12-22, all ontologies; queries spherical treadmill, ball treadmill, air-supported ball, air cushioned ball, floating ball, styrofoam ball, locomotion compensator, trackball, treadmill): NCIT Treadmill (C88163) is exercise equipment for walking or running for cardiovascular training or testing; NCIT Trackball Device (C50224) is an electronic pointing device; the NDI term registry has none. Under OBI device (0000968), as the other device kinds (EMPTY:0000413-0000415). Source: did-schema did_v2_go_forward_class_audit.md [terms for the library's comparison examples] (Jess Haley, 2026-12-22). Tracked in did-schema #605.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000598 "spherical treadmill"@en)
+SubClassOf(obo:EMPTY_0000598 obo:OBI_0000968)
 
 )
