@@ -7,26 +7,38 @@ Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 
 
 Ontology(<http://purl.obolibrary.org/obo/empty/imports/chebi_import.owl>
-<http://purl.obolibrary.org/obo/empty/releases/2026-11-09/imports/chebi_import.owl>
-Annotation(<http://purl.org/dc/elements/1.1/source> <http://purl.obolibrary.org/obo/chebi/257/chebi_lite.owl>)
-Annotation(owl:versionInfo "2026-11-09")
+<http://purl.obolibrary.org/obo/empty/releases/2026-12-22/imports/chebi_import.owl>
+Annotation(<http://purl.org/dc/elements/1.1/source> <http://purl.obolibrary.org/obo/chebi/258/chebi_lite.owl>)
+Annotation(owl:versionInfo "2026-12-22")
 
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_10545>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_131527>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_138103>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_138675>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_13941>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_15339>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_16134>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_16670>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_17891>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_18367>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_22221>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_22314>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_22563>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_22695>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_228364>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_23004>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_23019>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_231911>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_23357>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_23367>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_23449>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_23888>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_23906>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_23924>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_24431>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_24432>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_24433>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_24533>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_24651>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_24833>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_24834>))
@@ -37,8 +49,13 @@ Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_24867>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_24870>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_25212>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_25213>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_25367>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_25414>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_25555>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_25585>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_25696>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_25697>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_25699>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_25741>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_25805>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_25806>))
@@ -49,19 +66,33 @@ Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_26082>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_26216>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_26217>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_26218>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_27207>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_27369>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_27594>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_28616>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_28659>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_28938>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_29067>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_29103>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_29337>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_29340>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_32988>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33232>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33233>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33238>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33241>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33242>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33246>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33247>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33249>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33250>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33252>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33253>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33256>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33259>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33273>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33284>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33285>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33286>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33287>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33296>))
@@ -69,6 +100,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33300>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33302>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33303>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33304>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33306>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33318>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33408>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33457>))
@@ -78,17 +110,37 @@ Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33504>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33521>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33559>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33560>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33575>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33579>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33582>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33608>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33674>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33675>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33692>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33702>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33703>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33708>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33709>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33893>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33937>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_35106>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_35107>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_35222>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_35225>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_35352>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_35406>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_35469>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_35470>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_35471>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_35479>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_35526>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_35554>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_35605>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_35610>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_35674>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_35705>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_35780>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_35881>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_36338>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_36339>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_36340>))
@@ -100,35 +152,85 @@ Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_36357>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_36358>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_36359>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_36360>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_36586>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_36587>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_36914>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_36915>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_36916>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_36962>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_36963>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_37022>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_37176>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_37247>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_37527>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_37577>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_37622>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_37838>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_38070>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_39141>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_39142>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_39144>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_39745>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_43176>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_43474>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_46629>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_46787>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_46883>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_49637>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_50047>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_50267>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_50312>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_50313>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_50846>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_50860>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_50906>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_50910>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_51086>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_51143>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_51151>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_51371>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_51372>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_51422>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_51446>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_51447>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_52206>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_52209>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_52211>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_52217>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_53784>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_58942>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_59698>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_59740>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_60242>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_60466>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_64708>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_64709>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_64766>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_64767>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_64769>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_64775>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_64898>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_64909>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_65023>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_67079>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_72695>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_747204>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_75763>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_75767>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_75768>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_75771>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_75772>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_75787>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_76759>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_76764>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_76807>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_76946>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_76969>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_76971>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_77746>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_77941>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_78295>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_78433>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_79387>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_79388>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_79389>))
@@ -137,7 +239,10 @@ Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/BFO_0000051>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0000087>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0018033>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0018034>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0018036>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0018037>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0018038>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0018040>))
 Declaration(AnnotationProperty(<http://purl.obolibrary.org/obo/IAO_0000115>))
 Declaration(AnnotationProperty(<http://purl.org/dc/elements/1.1/source>))
 Declaration(AnnotationProperty(<http://purl.org/dc/terms/description>))
@@ -194,9 +299,22 @@ InverseObjectProperties(<http://purl.obolibrary.org/obo/RO_0018033> <http://purl
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0018034> "is conjugate acid of")
 
+# Object Property: <http://purl.obolibrary.org/obo/RO_0018036> (is tautomer of)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0018036> "is tautomer of")
+TransitiveObjectProperty(<http://purl.obolibrary.org/obo/RO_0018036>)
+
+# Object Property: <http://purl.obolibrary.org/obo/RO_0018037> (is substituent group from)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0018037> "is substituent group from")
+
 # Object Property: <http://purl.obolibrary.org/obo/RO_0018038> (has functional parent)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0018038> "has functional parent")
+
+# Object Property: <http://purl.obolibrary.org/obo/RO_0018040> (has parent hydride)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0018040> "has parent hydride")
 
 
 
@@ -225,6 +343,50 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_138103> "inorganic acid")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_138103> <http://purl.obolibrary.org/obo/CHEBI_39141>)
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_138675> (gas molecular entity)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_138675> "Any main group molecular entity that is gaseous at standard temperature and pressure (STP; 0°C and 100 kPa).")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_138675> "gas molecular entity")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_138675> <http://purl.obolibrary.org/obo/CHEBI_33579>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_13941> (carbamate)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_13941> "carbamate")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_13941> <http://purl.obolibrary.org/obo/CHEBI_37022>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_13941> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018033> <http://purl.obolibrary.org/obo/CHEBI_28616>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_15339> (acceptor)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_15339> "A molecular entity that can accept an electron, a pair of electrons, an atom or a group from another molecular entity.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_15339> "acceptor")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_15339> <http://purl.obolibrary.org/obo/CHEBI_51086>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_16134> (ammonia)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_16134> "An azane that consists of a single nitrogen atom covelently bonded to three hydrogen atoms.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_16134> "ammonia")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_16134> <http://purl.obolibrary.org/obo/CHEBI_138675>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_16134> <http://purl.obolibrary.org/obo/CHEBI_35107>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_16134> <http://purl.obolibrary.org/obo/CHEBI_37176>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_16134> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_228364>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_16134> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_25212>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_16134> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_50910>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_16134> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_59740>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_16134> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_75771>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_16134> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_77941>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_16134> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_78433>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_16134> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018033> <http://purl.obolibrary.org/obo/CHEBI_28938>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_16134> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018034> <http://purl.obolibrary.org/obo/CHEBI_29337>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_16670> (peptide)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_16670> "Amide derived from two or more amino carboxylic acid molecules (the same or different) by formation of a covalent bond from the carbonyl carbon of one to the nitrogen atom of another with formal loss of water. The term is usually applied to structures formed from α-amino acids, but it includes those derived from any amino carboxylic acid. X = OH, OR, NH2, NHR, etc.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_16670> "peptide")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_16670> <http://purl.obolibrary.org/obo/CHEBI_37622>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_16670> <http://purl.obolibrary.org/obo/CHEBI_50047>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_16670> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <http://purl.obolibrary.org/obo/CHEBI_33708>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_16670> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018036> <http://purl.obolibrary.org/obo/CHEBI_60466>))
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_17891> (donor)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_17891> "A molecular entity that can transfer (\"donate\") an electron, a pair of electrons, an atom or a group to another molecular entity.")
@@ -239,6 +401,12 @@ SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_18367> <http://purl.obolibrary.
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_18367> <http://purl.obolibrary.org/obo/CHEBI_79387>)
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_18367> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018033> <http://purl.obolibrary.org/obo/CHEBI_43474>))
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_22221> (acyl group)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_22221> "An organic group formed by removing one or more hydroxy groups from an oxoacid that has the general structure R<small><sub><em>k</em></sub></small>E(=O)<small><sub><em>l</em></sub></small>(OH)<small><sub><em>m</em></sub></small> (<em>l</em> ≠ 0). Although the term is almost always applied to organic compounds, with carboxylic acid as the oxoacid, acyl groups can in principle be derived from other types of acids such as sulfonic acids or phosphonic acids.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_22221> "acyl group")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_22221> <http://purl.obolibrary.org/obo/CHEBI_33247>)
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_22314> (alkali metal atom)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_22314> "alkali metal atom")
@@ -252,11 +420,29 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_22563> "anion")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_22563> <http://purl.obolibrary.org/obo/CHEBI_24870>)
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_22695> (base)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_22695> "A molecular entity having an available pair of electrons capable of forming a covalent bond with a hydron (Brønsted base) or with the vacant orbital of some other molecular entity (Lewis base).")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_22695> "base")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_22695> <http://purl.obolibrary.org/obo/CHEBI_51086>)
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_228364> (NMR chemical shift reference compound)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_228364> "Any compound that produces a peak used as reference frequency in the δ chemical shift scale.")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_228364> "NMR chemical shift reference compound")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_228364> <http://purl.obolibrary.org/obo/CHEBI_747204>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_23004> (carbamoyl group)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_23004> "The univalent carboacyl group formed by loss of -OH from the carboxy group of carbamic acid.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_23004> "carbamoyl group")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_23004> <http://purl.obolibrary.org/obo/CHEBI_27207>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_23004> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018037> <http://purl.obolibrary.org/obo/CHEBI_28616>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_23019> (carbonyl group)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_23019> "carbonyl group")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_23019> <http://purl.obolibrary.org/obo/CHEBI_51422>)
 
 # Class: <http://purl.obolibrary.org/obo/CHEBI_231911> (renoprotective agent)
 
@@ -276,6 +462,11 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_23367> "molecular entity")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_23367> <http://purl.obolibrary.org/obo/CHEBI_24431>)
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_23449> (cyclic peptide)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_23449> "cyclic peptide")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_23449> <http://purl.obolibrary.org/obo/CHEBI_16670>)
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_23888> (drug)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_23888> "Any substance which when absorbed into a living organism may modify one or more of its functions. The term is generally accepted for a substance taken for a therapeutic purpose, but is also commonly used for abused substances.")
@@ -287,6 +478,13 @@ SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_23888> <http://purl.obolibrary.
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_23906> "monoatomic cation")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_23906> <http://purl.obolibrary.org/obo/CHEBI_24867>)
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_23906> <http://purl.obolibrary.org/obo/CHEBI_36916>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_23924> (enzyme inhibitor)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_23924> "A compound or agent that combines with an enzyme in such a manner as to prevent the normal substrate-enzyme combination and the catalytic reaction.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_23924> "enzyme inhibitor")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_23924> <http://purl.obolibrary.org/obo/CHEBI_35222>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_23924> <http://purl.obolibrary.org/obo/CHEBI_52206>)
 
 # Class: <http://purl.obolibrary.org/obo/CHEBI_24431> (chemical entity)
 
@@ -305,6 +503,12 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_24433> "group")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_24433> <http://purl.obolibrary.org/obo/CHEBI_24431>)
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_24433> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <http://purl.obolibrary.org/obo/CHEBI_33250>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_24533> (heterodetic cyclic peptide)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_24533> "A heterodetic cyclic peptide is a peptide consisting only of amino-acid residues, but in which the linkages forming the ring are not solely peptide bonds; one or more is an isopeptide, disulfide, ester, or other bond.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_24533> "heterodetic cyclic peptide")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_24533> <http://purl.obolibrary.org/obo/CHEBI_23449>)
 
 # Class: <http://purl.obolibrary.org/obo/CHEBI_24651> (hydroxides)
 
@@ -373,15 +577,48 @@ AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_25213> "met
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_25213> <http://purl.obolibrary.org/obo/CHEBI_23906>)
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_25213> <http://purl.obolibrary.org/obo/CHEBI_36915>)
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_25367> (molecule)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_25367> "Any polyatomic entity that is an electrically neutral entity consisting of more than one atom.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_25367> "molecule")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_25367> <http://purl.obolibrary.org/obo/CHEBI_36357>)
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_25414> (monoatomic monocation)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_25414> "monoatomic monocation")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_25414> <http://purl.obolibrary.org/obo/CHEBI_23906>)
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_25555> (nitrogen atom)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_25555> "nitrogen atom")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_25555> <http://purl.obolibrary.org/obo/CHEBI_25585>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_25555> <http://purl.obolibrary.org/obo/CHEBI_33300>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_25555> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_33937>))
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_25585> (nonmetal atom)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_25585> "nonmetal atom")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_25585> <http://purl.obolibrary.org/obo/CHEBI_33250>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_25696> (organic anion)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_25696> "Any organic ion with a net negative charge.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_25696> "organic anion")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_25696> <http://purl.obolibrary.org/obo/CHEBI_22563>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_25696> <http://purl.obolibrary.org/obo/CHEBI_25699>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_25697> (organic cation)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_25697> "Any organic ion with a net positive charge.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_25697> "organic cation")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_25697> <http://purl.obolibrary.org/obo/CHEBI_25699>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_25697> <http://purl.obolibrary.org/obo/CHEBI_36916>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_25699> (organic ion)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_25699> "organic ion")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_25699> <http://purl.obolibrary.org/obo/CHEBI_24870>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_25699> <http://purl.obolibrary.org/obo/CHEBI_50860>)
 
 # Class: <http://purl.obolibrary.org/obo/CHEBI_25741> (oxide)
 
@@ -457,12 +694,69 @@ SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_26218> <http://purl.obolibrary.
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_26218> <http://purl.obolibrary.org/obo/CHEBI_35479>)
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_26218> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <http://purl.obolibrary.org/obo/CHEBI_29103>))
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_27207> (univalent carboacyl group)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_27207> "A univalent carboacyl group is a group formed by loss of OH from the carboxy group of a carboxylic acid.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_27207> "univalent carboacyl group")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_27207> <http://purl.obolibrary.org/obo/CHEBI_37838>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_27369> (zwitterion)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_27369> "A neutral compound having formal unit electrical charges of opposite sign on non-adjacent atoms. Sometimes referred to as inner salts, dipolar ions (a misnomer).")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_27369> "zwitterion")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_27369> <http://purl.obolibrary.org/obo/CHEBI_51151>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_27594> (carbon atom)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_27594> "carbon atom")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_27594> <http://purl.obolibrary.org/obo/CHEBI_25585>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_27594> <http://purl.obolibrary.org/obo/CHEBI_33306>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_27594> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_33937>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_27594> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_35469>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_27594> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_35526>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_27594> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_35610>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_27594> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_35705>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_27594> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_53784>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_27594> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_65023>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_27594> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_67079>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_28616> (carbamic acid)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_28616> "A one-carbon compound that is ammonia in which one of the hydrogens is replaced by a carboxy group. Although carbamic acid derivatives are common, carbamic acid itself has never been synthesised.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_28616> "carbamic acid")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_28616> <http://purl.obolibrary.org/obo/CHEBI_35352>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_28616> <http://purl.obolibrary.org/obo/CHEBI_35605>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_28616> <http://purl.obolibrary.org/obo/CHEBI_64708>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_28616> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_76971>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_28616> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018034> <http://purl.obolibrary.org/obo/CHEBI_13941>))
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_28659> (phosphorus atom)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_28659> "phosphorus atom")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_28659> <http://purl.obolibrary.org/obo/CHEBI_25585>)
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_28659> <http://purl.obolibrary.org/obo/CHEBI_33300>)
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_28659> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_33937>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_28938> (ammonium)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_28938> "An onium cation obtained by protonation of ammonia.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_28938> "ammonium")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_28938> <http://purl.obolibrary.org/obo/CHEBI_35106>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_28938> <http://purl.obolibrary.org/obo/CHEBI_50313>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_28938> <http://purl.obolibrary.org/obo/CHEBI_60242>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_28938> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_23357>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_28938> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_75772>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_28938> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_76971>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_28938> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_77746>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_28938> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018034> <http://purl.obolibrary.org/obo/CHEBI_16134>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_29067> (carboxylic acid anion)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_29067> "The conjugate base formed when the carboxy group of a carboxylic acid is deprotonated.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_29067> "carboxylic acid anion")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_29067> <http://purl.obolibrary.org/obo/CHEBI_25696>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_29067> <http://purl.obolibrary.org/obo/CHEBI_35406>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_29067> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018033> <http://purl.obolibrary.org/obo/CHEBI_33575>))
 
 # Class: <http://purl.obolibrary.org/obo/CHEBI_29103> (potassium(1+))
 
@@ -474,6 +768,28 @@ SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_29103> <http://purl.obolibrary.
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_29103> <http://purl.obolibrary.org/obo/CHEBI_60242>)
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_29103> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_23357>))
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_29103> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_77746>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_29337> (azanide)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_29337> "azanide")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_29337> <http://purl.obolibrary.org/obo/CHEBI_35106>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_29337> <http://purl.obolibrary.org/obo/CHEBI_79389>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_29337> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018033> <http://purl.obolibrary.org/obo/CHEBI_16134>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_29337> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018034> <http://purl.obolibrary.org/obo/CHEBI_29340>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_29340> (hydridonitrate(2-))
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_29340> "A divalent inorganic anion resulting from the removal of two protons from ammonia.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_29340> "hydridonitrate(2-)")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_29340> <http://purl.obolibrary.org/obo/CHEBI_35106>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_29340> <http://purl.obolibrary.org/obo/CHEBI_79388>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_29340> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018033> <http://purl.obolibrary.org/obo/CHEBI_29337>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_32988> (amide)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_32988> "An amide is a derivative of an oxoacid R<small><sub><em>k</em></sub></small>E(=O)<small><sub><em>l</em></sub></small>(OH)<small><sub><em>m</em></sub></small> (<em>l</em> ≠ 0) in which an acidic hydroxy group has been replaced by an amino or substituted amino group.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_32988> "amide")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_32988> <http://purl.obolibrary.org/obo/CHEBI_51143>)
 
 # Class: <http://purl.obolibrary.org/obo/CHEBI_33232> (application)
 
@@ -499,11 +815,31 @@ AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33241> "oxo
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33241> <http://purl.obolibrary.org/obo/CHEBI_37577>)
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33241> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018038> <http://purl.obolibrary.org/obo/CHEBI_24833>))
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_33242> (inorganic hydride)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33242> "inorganic hydride")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33242> <http://purl.obolibrary.org/obo/CHEBI_24835>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33242> <http://purl.obolibrary.org/obo/CHEBI_33692>)
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_33246> (inorganic group)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_33246> "Any substituent group which does not contain carbon.")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33246> "inorganic group")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33246> <http://purl.obolibrary.org/obo/CHEBI_24433>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_33247> (organic group)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_33247> "Any substituent group or skeleton containing carbon.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33247> "organic group")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33247> <http://purl.obolibrary.org/obo/CHEBI_24433>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33247> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018033> <http://purl.obolibrary.org/obo/CHEBI_64769>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33247> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018034> <http://purl.obolibrary.org/obo/CHEBI_64775>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_33249> (organyl group)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_33249> "Any organic substituent group, regardless of functional type, having one free valence at a carbon atom.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33249> "organyl group")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33249> <http://purl.obolibrary.org/obo/CHEBI_51447>)
 
 # Class: <http://purl.obolibrary.org/obo/CHEBI_33250> (atom)
 
@@ -527,6 +863,12 @@ AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33253> "nuc
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33253> <http://purl.obolibrary.org/obo/CHEBI_36339>)
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33253> <http://purl.obolibrary.org/obo/CHEBI_36347>)
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_33256> (primary amide)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_33256> "A derivative of an oxoacid R<small><sub><em>k</em></sub></small>E(=O)<small><sub><em>l</em></sub></small>(OH)<small><sub><em>m</em></sub></small> (<em>l</em> ≠ 0) in which an acidic hydroxy group has been replaced by an amino or substituted amino group.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33256> "primary amide")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33256> <http://purl.obolibrary.org/obo/CHEBI_32988>)
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_33259> (elemental molecular entity)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_33259> "A molecular entity all atoms of which have the same atomic number.")
@@ -545,6 +887,12 @@ SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33273> <http://purl.obolibrary.
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_33284> "A nutrient is a food component that an organism uses to survive and grow.")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33284> "nutrient")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33284> <http://purl.obolibrary.org/obo/CHEBI_78295>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_33285> (heteroorganic entity)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_33285> "A heteroorganic entity is an organic molecular entity in which carbon atoms or organic groups are bonded directly to one or more heteroatoms.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33285> "heteroorganic entity")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33285> <http://purl.obolibrary.org/obo/CHEBI_50860>)
 
 # Class: <http://purl.obolibrary.org/obo/CHEBI_33286> (agrochemical)
 
@@ -590,6 +938,11 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33304> "chalcogen molecular entity")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33304> <http://purl.obolibrary.org/obo/CHEBI_33675>)
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33304> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <http://purl.obolibrary.org/obo/CHEBI_33303>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_33306> (carbon group element atom)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33306> "carbon group element atom")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33306> <http://purl.obolibrary.org/obo/CHEBI_33560>)
 
 # Class: <http://purl.obolibrary.org/obo/CHEBI_33318> (main group element atom)
 
@@ -646,12 +999,28 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33560> "p-block element atom")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33560> <http://purl.obolibrary.org/obo/CHEBI_33318>)
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_33575> (carboxylic acid)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_33575> "A carbon oxoacid acid carrying at least one ‒C(=O)OH group and having the structure RC(=O)OH, where R is any any monovalent functional group. Carboxylic acids are the most common type of organic acid.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33575> "carboxylic acid")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33575> <http://purl.obolibrary.org/obo/CHEBI_35605>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33575> <http://purl.obolibrary.org/obo/CHEBI_36586>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33575> <http://purl.obolibrary.org/obo/CHEBI_64709>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33575> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <http://purl.obolibrary.org/obo/CHEBI_46883>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33575> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018034> <http://purl.obolibrary.org/obo/CHEBI_29067>))
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_33579> (main group molecular entity)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_33579> "A molecular entity containing one or more atoms from any of groups 1, 2, 13, 14, 15, 16, 17, and 18 of the periodic table.")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33579> "main group molecular entity")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33579> <http://purl.obolibrary.org/obo/CHEBI_23367>)
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33579> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <http://purl.obolibrary.org/obo/CHEBI_33318>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_33582> (carbon group molecular entity)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33582> "carbon group molecular entity")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33582> <http://purl.obolibrary.org/obo/CHEBI_33675>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33582> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <http://purl.obolibrary.org/obo/CHEBI_33306>))
 
 # Class: <http://purl.obolibrary.org/obo/CHEBI_33608> (hydrogen molecular entity)
 
@@ -673,17 +1042,87 @@ AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33675> "p-b
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33675> <http://purl.obolibrary.org/obo/CHEBI_33579>)
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33675> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <http://purl.obolibrary.org/obo/CHEBI_33560>))
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_33692> (hydrides)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_33692> "Hydrides are chemical compounds of hydrogen with other chemical elements.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33692> "hydrides")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33692> <http://purl.obolibrary.org/obo/CHEBI_33608>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33692> <http://purl.obolibrary.org/obo/CHEBI_37577>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_33702> (polyatomic cation)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_33702> "A cation consisting of more than one atom.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33702> "polyatomic cation")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33702> <http://purl.obolibrary.org/obo/CHEBI_36358>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33702> <http://purl.obolibrary.org/obo/CHEBI_36916>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_33703> (amino-acid cation)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33703> "amino-acid cation")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33703> <http://purl.obolibrary.org/obo/CHEBI_25697>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33703> <http://purl.obolibrary.org/obo/CHEBI_33702>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33703> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018034> <http://purl.obolibrary.org/obo/CHEBI_33709>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_33708> (amino-acid residue)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_33708> "When two or more amino acids combine to form a peptide, the elements of water are removed, and what remains of each amino acid is called an amino-acid residue.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33708> "amino-acid residue")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33708> <http://purl.obolibrary.org/obo/CHEBI_33247>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33708> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018033> <http://purl.obolibrary.org/obo/CHEBI_58942>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33708> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018034> <http://purl.obolibrary.org/obo/CHEBI_64898>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33708> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018037> <http://purl.obolibrary.org/obo/CHEBI_33709>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_33709> (amino acid)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_33709> "A carboxylic acid containing one or more amino groups.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33709> "amino acid")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33709> <http://purl.obolibrary.org/obo/CHEBI_33575>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33709> <http://purl.obolibrary.org/obo/CHEBI_50047>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33709> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018033> <http://purl.obolibrary.org/obo/CHEBI_33703>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33709> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018034> <http://purl.obolibrary.org/obo/CHEBI_37022>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_33893> (reagent)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_33893> "A substance used in a chemical reaction to detect, measure, examine, or produce other substances.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33893> "reagent")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33893> <http://purl.obolibrary.org/obo/CHEBI_33232>)
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_33937> (macronutrient)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_33937> "Any nutrient required in large quantities by organisms throughout their life in order to orchestrate a range of physiological functions. Macronutrients are usually chemical elements (carbon, hydrogen, nitrogen, oxygen, phosphorus and sulfur) that humans consume in the largest quantities. Calcium, sodium, magnesium and potassium are sometimes included as macronutrients because they are required in relatively large quantities compared with other vitamins and minerals.")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33937> "macronutrient")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33937> <http://purl.obolibrary.org/obo/CHEBI_33284>)
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_35106> (nitrogen hydride)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_35106> "nitrogen hydride")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35106> <http://purl.obolibrary.org/obo/CHEBI_35881>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35106> <http://purl.obolibrary.org/obo/CHEBI_51143>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_35107> (azane)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_35107> "Saturated acyclic nitrogen hydrides having the general formula N<small><sub><em>n</em></sub></small>H<small><sub><em>n</em>+2</sub></small>.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_35107> "azane")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35107> <http://purl.obolibrary.org/obo/CHEBI_35106>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_35222> (inhibitor)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_35222> "A substance that diminishes the rate of a chemical reaction.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_35222> "inhibitor")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35222> <http://purl.obolibrary.org/obo/CHEBI_24432>)
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_35225> (buffer)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_35225> "Any substance or mixture of substances that, in solution (typically aqueous), resists change in pH upon addition of small amounts of acid or base.")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_35225> "buffer")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35225> <http://purl.obolibrary.org/obo/CHEBI_51086>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_35352> (organonitrogen compound)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_35352> "Any heteroorganic entity containing at least one carbon-nitrogen bond.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_35352> "organonitrogen compound")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35352> <http://purl.obolibrary.org/obo/CHEBI_33285>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35352> <http://purl.obolibrary.org/obo/CHEBI_51143>)
 
 # Class: <http://purl.obolibrary.org/obo/CHEBI_35406> (oxoanion)
 
@@ -692,11 +1131,35 @@ AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_35406> "oxo
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35406> <http://purl.obolibrary.org/obo/CHEBI_25741>)
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35406> <http://purl.obolibrary.org/obo/CHEBI_33273>)
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_35469> (antidepressant)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_35469> "Antidepressants are mood-stimulating drugs used primarily in the treatment of affective disorders and related conditions.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_35469> "antidepressant")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35469> <http://purl.obolibrary.org/obo/CHEBI_35471>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_35470> (central nervous system drug)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_35470> "A class of drugs producing both physiological and psychological effects through a variety of mechanisms involving the central nervous system.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_35470> "central nervous system drug")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35470> <http://purl.obolibrary.org/obo/CHEBI_23888>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_35471> (psychotropic drug)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_35471> "A loosely defined grouping of drugs that have effects on psychological function.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_35471> "psychotropic drug")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35471> <http://purl.obolibrary.org/obo/CHEBI_35470>)
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_35479> (alkali metal salt)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_35479> "alkali metal salt")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35479> <http://purl.obolibrary.org/obo/CHEBI_24866>)
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35479> <http://purl.obolibrary.org/obo/CHEBI_33296>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_35526> (hypoglycemic agent)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_35526> "A drug which lowers the blood glucose level.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_35526> "hypoglycemic agent")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35526> <http://purl.obolibrary.org/obo/CHEBI_23888>)
 
 # Class: <http://purl.obolibrary.org/obo/CHEBI_35554> (cardiovascular drug)
 
@@ -704,11 +1167,29 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_35554> "cardiovascular drug")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35554> <http://purl.obolibrary.org/obo/CHEBI_23888>)
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_35605> (carbon oxoacid)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_35605> "carbon oxoacid")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35605> <http://purl.obolibrary.org/obo/CHEBI_24833>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35605> <http://purl.obolibrary.org/obo/CHEBI_36963>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_35610> (antineoplastic agent)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_35610> "A substance that inhibits or prevents the proliferation of neoplasms.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_35610> "antineoplastic agent")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35610> <http://purl.obolibrary.org/obo/CHEBI_23888>)
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_35674> (antihypertensive agent)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_35674> "Any drug used in the treatment of acute or chronic vascular hypertension regardless of pharmacological mechanism.")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_35674> "antihypertensive agent")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35674> <http://purl.obolibrary.org/obo/CHEBI_35554>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_35705> (immunosuppressive agent)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_35705> "An agent that suppresses immune function by one of several mechanisms of action. Classical cytotoxic immunosuppressants act by inhibiting DNA synthesis. Others may act through activation of T-cells or by inhibiting the activation of helper cells. In addition, an immunosuppressive agent is a role played by a compound which is exhibited by a capability to diminish the extent and/or voracity of an immune response.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_35705> "immunosuppressive agent")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35705> <http://purl.obolibrary.org/obo/CHEBI_50846>)
 
 # Class: <http://purl.obolibrary.org/obo/CHEBI_35780> (phosphate ion)
 
@@ -717,6 +1198,12 @@ AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_35780> "pho
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35780> <http://purl.obolibrary.org/obo/CHEBI_33461>)
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35780> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_77746>))
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35780> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018033> <http://purl.obolibrary.org/obo/CHEBI_26078>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_35881> (pnictogen hydride)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_35881> "pnictogen hydride")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35881> <http://purl.obolibrary.org/obo/CHEBI_33242>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_35881> <http://purl.obolibrary.org/obo/CHEBI_33302>)
 
 # Class: <http://purl.obolibrary.org/obo/CHEBI_36338> (lepton)
 
@@ -787,6 +1274,21 @@ SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_36359> ObjectSomeValuesFrom(<ht
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_36360> "phosphorus oxoacids and derivatives")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_36360> <http://purl.obolibrary.org/obo/CHEBI_26082>)
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_36586> (carbonyl compound)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_36586> "Any compound containing the carbonyl group, C=O. The term is commonly used in the restricted sense of aldehydes and ketones, although it actually includes carboxylic acids and derivatives.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_36586> "carbonyl compound")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_36586> <http://purl.obolibrary.org/obo/CHEBI_36587>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_36586> <http://purl.obolibrary.org/obo/CHEBI_36963>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_36586> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <http://purl.obolibrary.org/obo/CHEBI_23019>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_36587> (organic oxo compound)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_36587> "Organic compounds containing an oxygen atom, =O, doubly bonded to carbon or another element.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_36587> "organic oxo compound")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_36587> <http://purl.obolibrary.org/obo/CHEBI_72695>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_36587> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <http://purl.obolibrary.org/obo/CHEBI_46629>))
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_36914> (inorganic ion)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_36914> "inorganic ion")
@@ -805,6 +1307,32 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_36916> "cation")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_36916> <http://purl.obolibrary.org/obo/CHEBI_24870>)
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_36962> (organochalcogen compound)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_36962> "An organochalcogen compound is a compound containing at least one carbon-chalcogen bond.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_36962> "organochalcogen compound")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_36962> <http://purl.obolibrary.org/obo/CHEBI_33285>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_36962> <http://purl.obolibrary.org/obo/CHEBI_33304>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_36963> (organooxygen compound)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_36963> "An organochalcogen compound containing at least one carbon-oxygen bond.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_36963> "organooxygen compound")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_36963> <http://purl.obolibrary.org/obo/CHEBI_25806>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_36963> <http://purl.obolibrary.org/obo/CHEBI_36962>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_37022> (amino-acid anion)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_37022> "amino-acid anion")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_37022> <http://purl.obolibrary.org/obo/CHEBI_29067>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_37022> <http://purl.obolibrary.org/obo/CHEBI_35352>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_37022> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018033> <http://purl.obolibrary.org/obo/CHEBI_33709>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_37176> (mononuclear parent hydride)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_37176> "mononuclear parent hydride")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_37176> <http://purl.obolibrary.org/obo/CHEBI_33692>)
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_37247> (elemental potassium)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_37247> "elemental potassium")
@@ -822,6 +1350,22 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_37577> "heteroatomic molecular entity")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_37577> <http://purl.obolibrary.org/obo/CHEBI_36357>)
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_37622> (carboxamide)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_37622> "An amide of a carboxylic acid, having the structure RC(=O)NR<small><sub>2</sub></small>. The term is used as a suffix in systematic name formation to denote the ‒C(=O)NH<small><sub>2</sub></small> group including its carbon atom.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_37622> "carboxamide")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_37622> <http://purl.obolibrary.org/obo/CHEBI_33256>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_37622> <http://purl.obolibrary.org/obo/CHEBI_35352>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_37622> <http://purl.obolibrary.org/obo/CHEBI_36963>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_37622> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <http://purl.obolibrary.org/obo/CHEBI_23004>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_37838> (carboacyl group)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_37838> "A carboacyl group is a group formed by loss of at least one OH from the carboxy group of a carboxylic acid.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_37838> "carboacyl group")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_37838> <http://purl.obolibrary.org/obo/CHEBI_22221>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_37838> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018037> <http://purl.obolibrary.org/obo/CHEBI_33575>))
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_38070> (anti-arrhythmia drug)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_38070> "A drug used for the treatment or prevention of cardiac arrhythmias. Anti-arrhythmia drugs may affect the polarisation-repolarisation phase of the action potential, its excitability or refractoriness, or impulse conduction or membrane responsiveness within cardiac fibres.")
@@ -834,6 +1378,20 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_39141> "Bronsted acid")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_39141> <http://purl.obolibrary.org/obo/CHEBI_17891>)
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_39141> <http://purl.obolibrary.org/obo/CHEBI_37527>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_39142> (Bronsted base)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_39142> "A molecular entity capable of accepting a hydron from a donor (Brønsted acid).")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_39142> "Bronsted base")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_39142> <http://purl.obolibrary.org/obo/CHEBI_15339>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_39142> <http://purl.obolibrary.org/obo/CHEBI_22695>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_39144> (Lewis base)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_39144> "A molecular entity able to provide a pair of electrons and thus capable of forming a covalent bond with an electron-pair acceptor (Lewis acid), thereby producing a Lewis adduct.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_39144> "Lewis base")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_39144> <http://purl.obolibrary.org/obo/CHEBI_17891>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_39144> <http://purl.obolibrary.org/obo/CHEBI_22695>)
 
 # Class: <http://purl.obolibrary.org/obo/CHEBI_39745> (dihydrogenphosphate)
 
@@ -860,12 +1418,22 @@ SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_43474> ObjectSomeValuesFrom(<ht
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_43474> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018033> <http://purl.obolibrary.org/obo/CHEBI_39745>))
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_43474> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018034> <http://purl.obolibrary.org/obo/CHEBI_18367>))
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_46629> (oxo group)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_46629> "oxo group")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_46629> <http://purl.obolibrary.org/obo/CHEBI_33246>)
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_46787> (solvent)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_46787> "A substance that dissolves other substances (solutes) to form a solution without any change in their chemical composition.")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_46787> "solvent")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_46787> <http://purl.obolibrary.org/obo/CHEBI_33232>)
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_46787> <http://purl.obolibrary.org/obo/CHEBI_51086>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_46883> (carboxy group)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_46883> "carboxy group")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_46883> <http://purl.obolibrary.org/obo/CHEBI_33249>)
 
 # Class: <http://purl.obolibrary.org/obo/CHEBI_49637> (hydrogen atom)
 
@@ -875,16 +1443,57 @@ SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_49637> <http://purl.obolibrary.
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_49637> <http://purl.obolibrary.org/obo/CHEBI_33559>)
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_49637> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_33937>))
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_50047> (organic amino compound)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_50047> "A compound formally derived from ammonia by replacing one, two or three hydrogen atoms by organyl groups.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_50047> "organic amino compound")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_50047> <http://purl.obolibrary.org/obo/CHEBI_35352>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_50047> <http://purl.obolibrary.org/obo/CHEBI_50860>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_50047> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/CHEBI_39142>))
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_50047> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018040> <http://purl.obolibrary.org/obo/CHEBI_16134>))
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_50267> (protective agent)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_50267> "Synthetic or natural substance which is given to prevent a disease or disorder or are used in the process of treating a disease or injury due to a poisonous agent.")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_50267> "protective agent")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_50267> <http://purl.obolibrary.org/obo/CHEBI_23888>)
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_50312> (onium compound)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_50312> "onium compound")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_50312> <http://purl.obolibrary.org/obo/CHEBI_37577>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_50313> (onium cation)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_50313> "Mononuclear cations derived by addition of a hydron to a mononuclear parent hydride of the pnictogen, chalcogen and halogen families.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_50313> "onium cation")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_50313> <http://purl.obolibrary.org/obo/CHEBI_50312>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_50846> (immunomodulator)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_50846> "Biologically active substance whose activity affects or plays a role in the functioning of the immune system.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_50846> "immunomodulator")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_50846> <http://purl.obolibrary.org/obo/CHEBI_23888>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_50846> <http://purl.obolibrary.org/obo/CHEBI_24432>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_50860> (organic molecular entity)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_50860> "Any molecular entity that contains carbon.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_50860> "organic molecular entity")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_50860> <http://purl.obolibrary.org/obo/CHEBI_33582>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_50860> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <http://purl.obolibrary.org/obo/CHEBI_27594>))
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_50906> (role)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_50906> "A role is particular behaviour which a material entity may exhibit.")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_50906> "role")
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_50910> (neurotoxin)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_50910> "A poison that interferes with the functions of the nervous system.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_50910> "neurotoxin")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_50910> <http://purl.obolibrary.org/obo/CHEBI_52209>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_50910> <http://purl.obolibrary.org/obo/CHEBI_64909>)
 
 # Class: <http://purl.obolibrary.org/obo/CHEBI_51086> (chemical role)
 
@@ -892,11 +1501,57 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_51086> "chemical role")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_51086> <http://purl.obolibrary.org/obo/CHEBI_50906>)
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_51143> (nitrogen molecular entity)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_51143> "nitrogen molecular entity")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_51143> <http://purl.obolibrary.org/obo/CHEBI_33302>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_51143> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <http://purl.obolibrary.org/obo/CHEBI_25555>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_51151> (dipolar compound)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_51151> "An  organic molecule that is electrically neutral carrying a positive and a negative charge in one of its major canonical descriptions. In most dipolar compounds the charges are delocalized; however the term is also applied to species where this is not the case.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_51151> "dipolar compound")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_51151> <http://purl.obolibrary.org/obo/CHEBI_72695>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_51371> (muscle relaxant)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_51371> "A drug used to produce muscle relaxation (excepting neuromuscular blocking agents). Its primary clinical and therapeutic use is the treatment of muscle spasm and immobility associated with strains, sprains, and injuries of the back and, to a lesser degree, injuries to the neck. Also used for the treatment of a variety of clinical conditions that have in common only the presence of skeletal muscle hyperactivity, for example, the muscle spasms that can occur in multiple sclerosis.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_51371> "muscle relaxant")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_51371> <http://purl.obolibrary.org/obo/CHEBI_51372>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_51372> (neuromuscular agent)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_51372> "A drug used for its actions on skeletal muscle.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_51372> "neuromuscular agent")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_51372> <http://purl.obolibrary.org/obo/CHEBI_23888>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_51422> (organodiyl group)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_51422> "Any organic substituent group, regardless of functional type, having two free valences at carbon atom(s).")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_51422> "organodiyl group")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_51422> <http://purl.obolibrary.org/obo/CHEBI_51446>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_51446> (organic divalent group)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_51446> "organic divalent group")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_51446> <http://purl.obolibrary.org/obo/CHEBI_33247>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_51447> (organic univalent group)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_51447> "organic univalent group")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_51447> <http://purl.obolibrary.org/obo/CHEBI_33247>)
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_52206> (biochemical role)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_52206> "A biological role played by the molecular entity or part thereof within a biochemical context.")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_52206> "biochemical role")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_52206> <http://purl.obolibrary.org/obo/CHEBI_24432>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_52209> (aetiopathogenetic role)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_52209> "A role played by the molecular entity or part thereof which causes the development of a pathological process.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_52209> "aetiopathogenetic role")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_52209> <http://purl.obolibrary.org/obo/CHEBI_24432>)
 
 # Class: <http://purl.obolibrary.org/obo/CHEBI_52211> (physiological role)
 
@@ -910,17 +1565,114 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_52217> "pharmaceutical")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_52217> <http://purl.obolibrary.org/obo/CHEBI_33232>)
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_53784> (antispasmodic drug)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_53784> "A drug that suppresses spasms. These are usually caused by smooth muscle contraction, especially in tubular organs. The effect is to prevent spasms of the stomach, intestine or urinary bladder.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_53784> "antispasmodic drug")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_53784> <http://purl.obolibrary.org/obo/CHEBI_51371>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_58942> (cationic amino-acid residue)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_58942> "An amino-acid residue protonated on nitrogen.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_58942> "cationic amino-acid residue")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_58942> <http://purl.obolibrary.org/obo/CHEBI_64769>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_58942> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018034> <http://purl.obolibrary.org/obo/CHEBI_33708>))
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_59698> (phosphoric acids)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_59698> "Compounds containing one or more phosphoric acid units.")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_59698> "phosphoric acids")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_59698> <http://purl.obolibrary.org/obo/CHEBI_33457>)
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_59740> (nucleophilic reagent)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_59740> "A reagent that forms a bond to its reaction partner (the electrophile) by donating both bonding electrons.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_59740> "nucleophilic reagent")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_59740> <http://purl.obolibrary.org/obo/CHEBI_33893>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_59740> <http://purl.obolibrary.org/obo/CHEBI_39144>)
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_60242> (monovalent inorganic cation)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_60242> "An atom or small molecule with a positive charge that does not contain carbon in covalent linkage, with a valency of one.")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_60242> "monovalent inorganic cation")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_60242> <http://purl.obolibrary.org/obo/CHEBI_36915>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_60466> (peptide zwitterion)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_60466> "Zwitterionic form of any peptide where, in general, the amino terminus is positively charged and the carboxy terminus is negatively charged.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_60466> "peptide zwitterion")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_60466> <http://purl.obolibrary.org/obo/CHEBI_27369>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_60466> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018036> <http://purl.obolibrary.org/obo/CHEBI_16670>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_64708> (one-carbon compound)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_64708> "An organic molecular entity containing a single carbon atom (C<small><sub>1</sub></small>).")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_64708> "one-carbon compound")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_64708> <http://purl.obolibrary.org/obo/CHEBI_50860>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_64709> (organic acid)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_64709> "Any organic molecular entity that is acidic and contains carbon in covalent linkage.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_64709> "organic acid")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_64709> <http://purl.obolibrary.org/obo/CHEBI_50860>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_64766> (cationic group)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_64766> "A group that carries an overall positive charge.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_64766> "cationic group")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_64766> <http://purl.obolibrary.org/obo/CHEBI_24433>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_64767> (anionic group)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_64767> "A group that carries an overall negative charge.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_64767> "anionic group")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_64767> <http://purl.obolibrary.org/obo/CHEBI_24433>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_64769> (organic cationic group)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_64769> "A cationic group that contains carbon.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_64769> "organic cationic group")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_64769> <http://purl.obolibrary.org/obo/CHEBI_64766>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_64769> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018034> <http://purl.obolibrary.org/obo/CHEBI_33247>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_64775> (organic anionic group)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_64775> "An anionic group that contains carbon.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_64775> "organic anionic group")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_64775> <http://purl.obolibrary.org/obo/CHEBI_64767>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_64775> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018033> <http://purl.obolibrary.org/obo/CHEBI_33247>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_64898> (anionic amino-acid residue)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_64898> "An amino-acid residue carrying an overall negative charge.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_64898> "anionic amino-acid residue")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_64898> <http://purl.obolibrary.org/obo/CHEBI_64775>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_64898> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0018033> <http://purl.obolibrary.org/obo/CHEBI_33708>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_64909> (poison)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_64909> "Any substance that causes disturbance to organisms by chemical reaction or other activity on the molecular scale, when a sufficient quantity is absorbed by the organism.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_64909> "poison")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_64909> <http://purl.obolibrary.org/obo/CHEBI_24432>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_65023> (anti-asthmatic agent)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_65023> "Any compound that has anti-asthmatic effects.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_65023> "anti-asthmatic agent")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_65023> <http://purl.obolibrary.org/obo/CHEBI_33232>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_67079> (anti-inflammatory agent)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_67079> "Any compound that has anti-inflammatory effects.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_67079> "anti-inflammatory agent")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_67079> <http://purl.obolibrary.org/obo/CHEBI_33232>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_72695> (organic molecule)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_72695> "Any molecule that consists of at least one carbon atom as part of the electrically neutral entity.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_72695> "organic molecule")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_72695> <http://purl.obolibrary.org/obo/CHEBI_25367>)
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_72695> <http://purl.obolibrary.org/obo/CHEBI_50860>)
 
 # Class: <http://purl.obolibrary.org/obo/CHEBI_747204> (reference compound)
 
@@ -947,11 +1699,41 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_75768> "mammalian metabolite")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_75768> <http://purl.obolibrary.org/obo/CHEBI_75767>)
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_75771> (mouse metabolite)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_75771> "Any mammalian metabolite produced during a metabolic reaction in a mouse (<em>Mus musculus</em>).")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_75771> "mouse metabolite")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_75771> <http://purl.obolibrary.org/obo/CHEBI_75768>)
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_75772> (Saccharomyces cerevisiae metabolite)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_75772> "Any  fungal metabolite produced during a metabolic reaction in Baker's yeast (<em>Saccharomyces cerevisiae </em>).")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_75772> "Saccharomyces cerevisiae metabolite")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_75772> <http://purl.obolibrary.org/obo/CHEBI_76946>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_75787> (prokaryotic metabolite)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_75787> "Any metabolite produced during a metabolic reaction in prokaryotes, the taxon that include members of domains such as the bacteria and archaea.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_75787> "prokaryotic metabolite")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_75787> <http://purl.obolibrary.org/obo/CHEBI_25212>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_76759> (EC 3.* (hydrolase) inhibitor)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_76759> "Any enzyme inhibitor that interferes with the action of a hydrolase (EC 3.*.*.*).")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_76759> "EC 3.* (hydrolase) inhibitor")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_76759> <http://purl.obolibrary.org/obo/CHEBI_23924>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_76764> (EC 3.5.* (hydrolases acting on non-peptide C-N bonds) inhibitor)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_76764> "Any hydrolase inhibitor that interferes with the action of a hydrolase acting on C-N bonds, other than peptide bonds (EC 3.5.*.*).")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_76764> "EC 3.5.* (hydrolases acting on non-peptide C-N bonds) inhibitor")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_76764> <http://purl.obolibrary.org/obo/CHEBI_76759>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_76807> (EC 3.5.1.* (non-peptide linear amide C-N hydrolase) inhibitor)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_76807> "An EC 3.5.* (hydrolases acting on non-peptide C-N bonds) inhibitor that interferes with the action of any non-peptide linear amide C-N hydrolase (EC 3.5.1.*).")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_76807> "EC 3.5.1.* (non-peptide linear amide C-N hydrolase) inhibitor")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_76807> <http://purl.obolibrary.org/obo/CHEBI_76764>)
 
 # Class: <http://purl.obolibrary.org/obo/CHEBI_76946> (fungal metabolite)
 
@@ -959,17 +1741,41 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_76946> "fungal metabolite")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_76946> <http://purl.obolibrary.org/obo/CHEBI_75763>)
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_76969> (bacterial metabolite)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_76969> "Any prokaryotic metabolite produced during a metabolic reaction in bacteria.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_76969> "bacterial metabolite")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_76969> <http://purl.obolibrary.org/obo/CHEBI_75787>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_76971> (Escherichia coli metabolite)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_76971> "Any bacterial metabolite produced during a metabolic reaction in <em>Escherichia coli</em>.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_76971> "Escherichia coli metabolite")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_76971> <http://purl.obolibrary.org/obo/CHEBI_76969>)
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_77746> (human metabolite)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_77746> "Any mammalian metabolite  produced during a metabolic reaction in humans (<em>Homo sapiens</em>).")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_77746> "human metabolite")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_77746> <http://purl.obolibrary.org/obo/CHEBI_75768>)
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_77941> (EC 3.5.1.4 (amidase) inhibitor)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_77941> "An EC 3.5.1.* (non-peptide linear amide C-N hydrolase) inhibitor that interferes with the action of amidase (EC 3.5.1.4).")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_77941> "EC 3.5.1.4 (amidase) inhibitor")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_77941> <http://purl.obolibrary.org/obo/CHEBI_76807>)
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_78295> (food component)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_78295> "A physiological role played by any substance that is distributed in foodstuffs. It includes materials derived from plants or animals, such as vitamins or minerals, as well as environmental contaminants.")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_78295> "food component")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_78295> <http://purl.obolibrary.org/obo/CHEBI_52211>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_78433> (refrigerant)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_78433> "A substance used in a thermodynamic heat pump cycle or refrigeration cycle that undergoes a phase change from a gas to a liquid and back. Refrigerants are used in air-conditioning systems and freezers or refrigerators and are assigned a \"R\" number (by ASHRAE - formerly the American Society of Heating, Refrigerating and Air Conditioning Engineers), which is determined systematically according to their molecular structure.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_78433> "refrigerant")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_78433> <http://purl.obolibrary.org/obo/CHEBI_33232>)
 
 # Class: <http://purl.obolibrary.org/obo/CHEBI_79387> (trivalent inorganic anion)
 
