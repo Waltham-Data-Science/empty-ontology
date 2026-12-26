@@ -626,6 +626,7 @@ Declaration(Class(obo:EMPTY_0000595))
 Declaration(Class(obo:EMPTY_0000596))
 Declaration(Class(obo:EMPTY_0000597))
 Declaration(Class(obo:EMPTY_0000598))
+Declaration(Class(obo:EMPTY_0000599))
 Declaration(Class(obo:MCO_0000030))
 Declaration(Class(obo:MCO_0000059))
 Declaration(Class(obo:NCBITaxon_637912))
@@ -5183,5 +5184,12 @@ AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000598 "An air-supported ball an 
 AnnotationAssertion(rdfs:comment obo:EMPTY_0000598 "A device kind: the apparatus on which a tethered animal, such as a fruit fly, walks while its rotation records the animal's movement, for example the walking fly of the did-schema web library's comparison examples. No ontology term found (OLS4, 2026-12-22, all ontologies; queries spherical treadmill, ball treadmill, air-supported ball, air cushioned ball, floating ball, styrofoam ball, locomotion compensator, trackball, treadmill): NCIT Treadmill (C88163) is exercise equipment for walking or running for cardiovascular training or testing; NCIT Trackball Device (C50224) is an electronic pointing device; the NDI term registry has none. Under OBI device (0000968), as the other device kinds (EMPTY:0000413-0000415). Source: did-schema did_v2_go_forward_class_audit.md [terms for the library's comparison examples] (Jess Haley, 2026-12-22). Tracked in did-schema #605.")
 AnnotationAssertion(rdfs:label obo:EMPTY_0000598 "spherical treadmill"@en)
 SubClassOf(obo:EMPTY_0000598 obo:OBI_0000968)
+
+# Class: obo:EMPTY_0000599 (contrast sensitivity)
+
+AnnotationAssertion(obo:IAO_0000115 obo:EMPTY_0000599 "The reciprocal of the threshold contrast: one divided by the lowest contrast at which a response reaches a criterion.")
+AnnotationAssertion(rdfs:comment obo:EMPTY_0000599 "The variable of a contrast sensitivity calculation (did-schema contrast_sensitivity_calculation; NDIcalc-vis-matlab ndi.calc.vis.contrast_sensitivity, whose sensitivity values are 1/Cthreshold of a Naka-Rushton fit, one per criterion of 1 to 10 standard deviations of the control response); the criterion and the fits stay in the document (T19). No ontology term with this meaning found (OLS4, 2026-12-26, all ontologies; queries contrast sensitivity, contrast threshold, reciprocal contrast threshold): MeSH Contrast Sensitivity (D015350), SNOMED CT Contrast sensitivity (251686008) and the HP reduced contrast sensitivity terms mean an organism's ability to perceive contrast, not a neuron's 1/threshold contrast; the NDI term registry has neural response (EMPTY:0000398), the general variable this calculation used before, which names the response, not the sensitivity. Under PATO quality (PATO:0000001), as neural response (EMPTY:0000398). Source: did-schema did_v2_go_forward_class_audit.md [contrast sensitivity is its own variable] (Jess Haley, 2026-12-26), which refines [shared variables are split by measurement] (Jess Haley, 2026-12-26). Tracked in did-schema #644.")
+AnnotationAssertion(rdfs:label obo:EMPTY_0000599 "contrast sensitivity"@en)
+SubClassOf(obo:EMPTY_0000599 obo:PATO_0000001)
 
 )
