@@ -1,0 +1,98 @@
+# Publish the ontology when a term change merges (empty-ontology #69).
+#
+# did-schema docs/plans/did_v2_go_forward_class_audit.md:
+# - [term suggestions go through NDI Cloud] (Jess Haley, 2026-12-21): "when
+#   the empty-ontology PR merges, a release workflow publishes the ontology";
+# - [the ontology releases from V2 until V2 merges] (Jess Haley, 2026-12-21):
+#   "Until the V2 branches merge to `main`, the release workflow builds from
+#   empty-ontology's `V2` and tags pre-releases; then it builds from `main`."
+#   The answer on #69 gives the example tag `v0.2.0-v2.1`.
+#
+# On a push to V2 that changes src/ontology/empty-edit.owl (a merged term
+# pull request), or by hand, this runs the ODK release with the imports as
+# they are committed (prepare_release_fast: IMP=false PAT=false MIR=false
+# COMP=false; imports are refreshed only by refresh-imports.yml), commits the
+# regenerated published files at the top of the repository to V2, tags the
+# commit v0.2.0-v2.<n> (n one more than the highest such tag) and makes a
+# GitHub pre-release of it.
+#
+# The first run also rebuilds V2's published files, last rebuilt 2026-04-04.
+# When V2 merges to main, change the branch below to main (and the tag).
+#
+# The commit is pushed with GITHUB_TOKEN, so it does not start this or any
+# other workflow again.
+
+name: Release
+
+on:
+  push:
+    branches: [ V2 ]
+    paths: [ "src/ontology/empty-edit.owl" ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    container: obolibrary/odkfull:v1.6
+    timeout-minutes: 120
+    env:
+      BRANCH: V2
+      TAG_PREFIX: v0.2.0-v2.
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: V2
+          fetch-depth: 0
+
+      - name: Trust the checkout
+        run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+
+      - name: Build the release files (ODK)
+        working-directory: src/ontology
+        run: make ROBOT_ENV='ROBOT_JAVA_ARGS=-Xmx6G' prepare_release_fast
+
+      - name: Commit the published files, tag and make the pre-release
+        run: |
+          set -eu
+          git fetch --tags --quiet origin
+          n=$(git tag -l "${TAG_PREFIX}*" | sed "s/^${TAG_PREFIX}//" | grep -E '^[0-9]+$' | sort -n | tail -1)
+          n=$(( ${n:-0} + 1 ))
+          tag="${TAG_PREFIX}${n}"
+          # the published files are the tracked files at the top: empty.owl,
+          # .obo, .json and the base, full and simple variants
+          files=$(git ls-files -- 'empty.*' 'empty-*.*')
+          echo "DENOMINATOR: $(echo "$files" | wc -w) published file(s) tracked at the top"
+          git add -- $files
+          git diff --cached --stat
+          if git diff --cached --quiet; then
+            echo "The published files did not change; tagging the current commit."
+          else
+            git -c user.name='github-actions[bot]' \
+                -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+                commit -m "Release $tag (ODK v1.6, run $GITHUB_RUN_ID)"
+            git push origin "HEAD:$BRANCH"
+          fi
+          sha=$(git rev-parse HEAD)
+          git tag "$tag" "$sha"
+          git push origin "refs/tags/$tag"
+          python3 - "$tag" "$sha" <<'PY'
+          import json, os, sys, urllib.request
+          tag, sha = sys.argv[1], sys.argv[2]
+          body = {"tag_name": tag, "target_commitish": sha, "name": tag, "prerelease": True,
+                  "generate_release_notes": True}
+          req = urllib.request.Request(
+              f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/releases",
+              method="POST", data=json.dumps(body).encode())
+          req.add_header("Authorization", f"Bearer {os.environ['GITHUB_TOKEN']}")
+          req.add_header("Accept", "application/vnd.github+json")
+          with urllib.request.urlopen(req) as r:
+              print(json.loads(r.read().decode())["html_url"])
+          PY

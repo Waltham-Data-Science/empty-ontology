@@ -1,0 +1,60 @@
+name: New EMPTY term
+description: Suggest a new EMPTY term. Most suggestions come through NDI Cloud; use this form if you have a GitHub account.
+title: "New EMPTY term: "
+labels: ["term-suggestion"]
+assignees: ["jesshaley"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before you suggest a term, read the [term conventions](https://github.com/Waltham-Data-Science/empty-ontology/blob/V2/docs/conventions.md).
+        A new EMPTY term is the last choice (rule 1): first a term already used in an NDI dataset, then a term in an existing ontology ([OLS](https://www.ebi.ac.uk/ols4/)).
+
+        Only Jess Haley accepts a term into empty-ontology. When she adds the `accepted` label, a workflow opens the pull request that adds the term.
+
+        This issue is public. Write nothing from an unpublished dataset that you may not share.
+  - type: textarea
+    id: table
+    attributes:
+      label: Terms
+      description: One row per term, for reading. The block below is what the accept step reads.
+      value: |
+        | # | label | definition | parent | synonyms |
+        |---|---|---|---|---|
+        | 1 |  |  |  |  |
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Machine-readable block
+      description: |
+        The same rows as JSON. Per term: `label` (lower case except proper names and acronyms), `definition` (genus and differentia, no units), `parent` (a CURIE such as NCIT:C25616, or empty), `synonyms` (a list; each `{"text": ..., "scope": "exact" or "related", "type": "abbreviation" or "previous name" or empty}`), and `comment`: the OLS search that found nothing and why near terms do not fit, and where the term is used. Keep `"ontology": "EMPTY"` and `"node": ""`.
+      render: json
+      value: |
+        {
+          "format": "ndi-term-suggestion",
+          "version": 2,
+          "source": "issue-form",
+          "terms": [
+            {
+              "row": 1,
+              "label": "",
+              "ontology": "EMPTY",
+              "node": "",
+              "definition": "",
+              "parent": "",
+              "synonyms": [],
+              "comment": ""
+            }
+          ]
+        }
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: This suggestion contains no protected health information and nothing I may not make public.
+          required: true
