@@ -62,6 +62,19 @@ Request a new term _via_ the GitHub [Issue Tracker](https://github.com/Waltham-D
 It is important to remember that it takes a lot of time for curators to process issues submitted to the tracker.
 To make this work easier, please always use issue templates if they are available (https://github.com/Waltham-Data-Science/empty-ontology/issues/new/choose).
 
+For a new term, use the **New EMPTY term** form (`.github/ISSUE_TEMPLATE/term-suggestion.yml`). Most suggestions
+arrive through NDI Cloud instead, which files an issue of the same shape. How a suggestion is accepted and published:
+
+1. Only Jess Haley accepts a term (did-schema `did_v2_go_forward_class_audit.md` [only Jess Haley accepts terms into
+   the registry]). She may first comment a review block (`"format": "ndi-term-review"`) that keeps or rejects each row,
+   with a reason, and fills in what an NDI Cloud issue does not carry (definition, parent, synonyms, comment).
+2. She adds the `accepted` label. `.github/workflows/accept-term-suggestion.yml` honours it only from her, and opens a
+   pull request to `V2` adding the kept terms to `src/ontology/empty-edit.owl` with the next ids. If a kept row lacks
+   what the [term conventions](docs/conventions.md) need, it writes nothing and says what is missing.
+   `src/scripts/accept_term_suggestion.py` says exactly what it reads.
+3. When that pull request merges, `.github/workflows/release.yml` rebuilds the published files and tags a pre-release
+   (`v0.2.0-v2.<n>`; did-schema [the ontology releases from V2 until V2 merges]).
+
 For how to write a good term request, please read the [best practices carefully](#great-issues).
 
 <a id="adding-terms"></a>

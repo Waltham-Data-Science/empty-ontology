@@ -1,0 +1,6 @@
+# Only Jess Haley accepts a term into empty-ontology (did-schema
+# docs/plans/did_v2_go_forward_class_audit.md [only Jess Haley accepts terms
+# into the registry], 2026-12-21): her review is required on the edit file.
+# CODEOWNERS is enforced only where branch protection requires code-owner
+# review on the target branch.
+/src/ontology/empty-edit.owl @jesshaley

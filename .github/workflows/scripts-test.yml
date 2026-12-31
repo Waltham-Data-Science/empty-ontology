@@ -1,0 +1,23 @@
+# Unit tests for the Python scripts under src/scripts (the term-suggestion
+# accept step, empty-ontology #69). The ontology QC is qc.yml.
+name: Script tests
+
+on:
+  push:
+    branches: [ main, V2 ]
+    paths: [ "src/scripts/**", ".github/workflows/scripts-test.yml", "src/ontology/empty-edit.owl" ]
+  pull_request:
+    branches: [ main, V2 ]
+    paths: [ "src/scripts/**", ".github/workflows/scripts-test.yml", "src/ontology/empty-edit.owl" ]
+  workflow_dispatch:
+
+jobs:
+  unittest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - run: python3 -m unittest discover -s src/scripts -v
